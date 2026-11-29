@@ -398,6 +398,366 @@
    ]
   },
   {
+   "id": "lifting_ceja",
+   "nombre": "Lifting de ceja",
+   "titulo": "Recomendaciones postoperatorias — Lifting de ceja y tercio superior",
+   "coincide": [
+    "lifting de ceja",
+    "levantamiento de ceja",
+    "lifting de cejas",
+    "tercio superior endoscopico",
+    "tercio superior endoscópico",
+    "browlift",
+    "brow lift",
+    "lifting frontal"
+   ],
+   "entrada": "Esta hoja contiene todas las indicaciones que debe seguir en casa. Léala con calma en casa junto con su acompañante y consérvela hasta su alta definitiva. Si algo no está escrito aquí, no lo haga sin consultarlo antes.",
+   "bloques": [
+    {
+     "t": "h",
+     "x": "1. Primeras 72 horas: lo más importante"
+    },
+    {
+     "t": "p",
+     "x": "El riesgo principal de estos días es el hematoma (acumulación de sangre bajo la piel). Se previene manteniendo la presión arterial baja y estable."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Reposo relativo. Permanezca en casa. Camine dentro de casa 5 minutos cada 2 horas mientras esté despierta; esto previene coágulos en las piernas.",
+      "No se agache, no cargue nada de más de 2 kg y no puje. Si tiene estreñimiento, tome el laxante indicado en su receta.",
+      "No grite, no ría a carcajadas y evite discusiones o situaciones de estrés.",
+      "Posición: duerma y descanse boca arriba, con la cabeza elevada a 45° (dos almohadas firmes o un reclinable). Mantenga esta posición 14 días. No duerma de lado ni boca abajo.",
+      "Cuello: manténgalo recto. Para voltear, gire los hombros junto con la cabeza. No flexione el cuello hacia el pecho.",
+      "Frío local: compresas frías o gel frío envueltos en un paño delgado, 15 minutos cada hora mientras esté despierta, sobre mejillas y cuello. Nunca aplique hielo directo sobre la piel. Suspenda el frío a las 72 horas.",
+      "Venda: se queda puesta toda la primera semana. No se la quite, no la afloje y no la moje. En sus citas se la abrimos para revisarla y hacer lo que toque, y se la volvemos a poner nosotros: eso es parte del tratamiento y no significa que algo vaya mal. Si se le afloja o se le recorre en casa, no intente acomodarla usted: avísenos.",
+      "Faja facial: empieza el día 8, al retirarse la venda. Úsela las 24 horas del día durante toda la segunda semana —sólo se la quita para bañarse—. La tercera semana úsela únicamente para dormir, y al terminar el día 21 se suspende. La compresión no se suelta cuando se retira la venda: ahí es cuando más se necesita.",
+      "Presión arterial: si usted es hipertensa, tome su medicamento para la presión exactamente a su hora, incluido el día de la cirugía.",
+      "Acompañante: debe estar acompañada por un adulto las primeras 72 horas, día y noche."
+     ]
+    },
+    {
+     "t": "h2",
+     "x": "Toma de presión arterial en casa (días 1 a 10)"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Mida su presión con un baumanómetro digital cada 2 horas mientras esté despierta, sentada y después de 5 minutos de reposo.",
+      "Anote cada medición (fecha, hora y cifras).",
+      "Reporte de inmediato por WhatsApp al 55 7215 5958 —seguimiento postoperatorio— si la presión sistólica (el número de arriba) es mayor de 130 o menor de 90 mmHg."
+     ]
+    },
+    {
+     "t": "h2",
+     "x": "Sus dos medicamentos para la presión"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Su receta incluye DOS medicamentos para la presión: amlodipino y metoprolol. No son opcionales y no se toman «si la siente alta»: se toman a sus horas los 10 días completos, aunque su presión salga normal. Mantenerla baja y estable es lo que evita que se acumule sangre bajo la piel.",
+      "El amlodipino empieza la mañana anterior a su cirugía.",
+      "El metoprolol empieza el día de su alta.",
+      "Mídase la presión como dice el apartado de aquí abajo y anote cada cifra. Los dos medicamentos se manejan con esos números, no con cómo se siente.",
+      "SI LA CIFRA DE ARRIBA BAJA DE 90: suspenda primero el metoprolol y siga con el amlodipino. Si en la siguiente toma sigue por debajo de 90, suspenda también el amlodipino. En los dos casos avísenos el mismo día.",
+      "SI LA CIFRA DE ARRIBA SE MANTIENE ARRIBA DE 130 a pesar de los dos: coloque una tableta de captopril 25 mg debajo de la lengua —viene en su receta, para eso es— y vuelva a medirse a los 30 minutos. Puede repetirla una sola vez. Si después de la segunda sigue alta, llámenos.",
+      "Si tiene mareo al ponerse de pie, levántese despacio y en dos tiempos. Si se marea estando acostada, se siente muy débil o nota el corazón muy lento, llámenos."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "2. Medicamentos"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Tome exclusivamente los medicamentos de su receta, en las dosis y horarios indicados, hasta terminarlos. El control del dolor viene indicado en su receta; no agregue ningún otro analgésico por su cuenta."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Prohibidos durante 14 días después de la cirugía (aumentan el riesgo de sangrado):"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Aspirina y cualquier producto que la contenga (Alka-Seltzer, Aspirina Protect, etc.).",
+      "Ibuprofeno, naproxeno, diclofenaco y cualquier otro antiinflamatorio que no esté en su receta.",
+      "Vitamina E, omega 3 / aceite de pescado, ginkgo biloba, ginseng, ajo en cápsulas, cúrcuma y tés o suplementos herbolarios."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Tabaco, vapeador y nicotina (incluidos parches y chicles): prohibidos durante 4 semanas. La nicotina reduce la circulación de la piel y puede provocar pérdida de piel y cicatrices anormales."
+    },
+    {
+     "t": "p",
+     "x": "Alcohol: prohibido durante 14 días y mientras tome analgésicos o antibióticos."
+    },
+    {
+     "t": "p",
+     "x": "Manejar: no maneje durante 7 días ni mientras tome analgésicos que den sueño."
+    },
+    {
+     "t": "h",
+     "x": "3. Cuidados diarios"
+    },
+    {
+     "t": "h2",
+     "x": "Baño y cabello"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Mientras traiga la venda —toda la primera semana— báñese de la cintura para abajo y no se moje la cabeza. El baño completo y el lavado de cabello empiezan el día 8, al retirarse la venda, con agua tibia —nunca caliente— y champú de bebé. No frote las incisiones; deje correr el agua y seque con toques suaves con una toalla limpia.",
+      "Secadora solo con aire frío durante 4 semanas. No use plancha ni tenazas de cabello durante 4 semanas.",
+      "Tinte, decoloración, keratina o permanente: no antes de 6 semanas."
+     ]
+    },
+    {
+     "t": "h2",
+     "x": "Incisiones"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Mientras traiga la venda no toque las incisiones ni meta nada debajo: las revisamos y las curamos nosotros en cada cita. A partir del día 8, al retirarse la venda, límpielas usted 2 veces al día con agua y jabón neutro, seque con gasa y aplique una capa delgada del ungüento indicado en su receta, hasta el retiro de todos los puntos.",
+      "No aplique cremas, aceites, remedios caseros ni maquillaje sobre las incisiones hasta que su médico lo autorice en consulta.",
+      "No retire costras; se caen solas.",
+      "A partir de su cita del mes 1 inicie gel o parches de silicona sobre las cicatrices, 2 veces al día, durante 3 meses."
+     ]
+    },
+    {
+     "t": "h2",
+     "x": "Ropa y accesorios"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Use prendas que se abotonen o cierren por delante durante 14 días; no se ponga ropa que tenga que pasar por la cabeza.",
+      "No use aretes durante 6 semanas.",
+      "Puede usar lentes desde el día 1, colocándolos y retirándolos con cuidado sin presionar detrás de las orejas.",
+      "Maquillaje en el rostro (fuera de las incisiones): a partir del día 14."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "4. Calendario de actividades"
+    },
+    {
+     "t": "tabla",
+     "cols": [
+      "Actividad",
+      "Cuándo puede retomarla"
+     ],
+     "x": [
+      [
+       "Caminar dentro de casa",
+       "Día 1"
+      ],
+      [
+       "Caminar fuera de casa (paseo tranquilo)",
+       "Día 4"
+      ],
+      [
+       "Drenaje linfático manual facial (con terapeuta autorizado por el consultorio)",
+       "Día 7 — 10 sesiones, 2 a 3 por semana"
+      ],
+      [
+       "Manejar",
+       "Día 8, sin analgésicos que den sueño"
+      ],
+      [
+       "Viajar en avión",
+       "Día 10"
+      ],
+      [
+       "Trabajo de oficina y vida social",
+       "Día 14"
+      ],
+      [
+       "Relaciones sexuales",
+       "Día 14, sin esfuerzo intenso"
+      ],
+      [
+       "Cardio ligero (caminadora, bicicleta fija suave)",
+       "Semana 3"
+      ],
+      [
+       "Alberca y mar",
+       "Semana 4"
+      ],
+      [
+       "Pesas, yoga, pilates, correr, deportes y ejercicio de impacto",
+       "Semana 6"
+      ],
+      [
+       "Sauna, vapor, temazcal, jacuzzi",
+       "Semana 6"
+      ],
+      [
+       "Exposición directa al sol",
+       "Semana 6, siempre con protector solar"
+      ],
+      [
+       "Tratamientos faciales (toxina botulínica, rellenos, láser, peelings, radiofrecuencia)",
+       "Mes 3, solo con autorización del Dr. Soto"
+      ],
+      [
+       "Masajes faciales fuera del drenaje indicado",
+       "Mes 3"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Protección solar: protector FPS 50+ en rostro, cuello y cicatrices todos los días durante 12 meses, reaplicando cada 3 horas si está al aire libre. Use sombrero de ala ancha al salir durante las primeras 6 semanas."
+    },
+    {
+     "t": "h",
+     "x": "5. Citas de seguimiento"
+    },
+    {
+     "t": "p",
+     "x": "Éste es un procedimiento ambulatorio: usted se va a su casa el mismo día, acompañada, sin drenajes y sin nada que haya que retirarle en la clínica. Si algo no se ve bien en esas primeras horas, no espere a su cita: llámenos."
+    },
+    {
+     "t": "p",
+     "x": "Todas son obligatorias. Recepción agenda y confirma cada cita con usted por WhatsApp. Acuda con la venda puesta a la cita en que toque retirarla, y con un acompañante a las citas de las primeras 2 semanas."
+    },
+    {
+     "t": "citas",
+     "cols": [
+      "Cita",
+      "Qué se hace",
+      "Fecha asignada"
+     ],
+     "x": [
+      {
+       "cita": "Día 7",
+       "que": "Retiro de puntos y revisión de las incisiones del cuero cabelludo"
+      },
+      {
+       "cita": "Mes 1",
+       "que": "Revisión de cicatrices, inicio de silicona y fotografías"
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "x": "6. Lo que es normal y no debe preocuparle"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Inflamación y moretones en mejillas, cuello y alrededor de los ojos. Aumentan hasta el día 3 y disminuyen de forma progresiva. El 80% desaparece en 3 semanas; el resto, en 3 a 6 meses.",
+      "Inflamación ligeramente distinta entre un lado y otro, siempre que sea blanda y sin dolor intenso.",
+      "Sensación de tirantez en rostro y cuello durante 4 a 6 semanas.",
+      "Adormecimiento de mejillas, orejas y cuello. Se recupera poco a poco entre 3 y 12 meses.",
+      "Zonas endurecidas o con pequeños bordes bajo la piel. Se suavizan en 2 a 3 meses con el drenaje linfático.",
+      "Sonrisa o movimiento de un lado del labio o la frente algo más débil en los primeros días. Suele ser temporal y recuperarse sola; avíselo al Dr. Soto en su siguiente cita.",
+      "Caída de cabello cerca de las incisiones durante 2 a 3 meses; vuelve a crecer.",
+      "Cambios de ánimo (tristeza o impaciencia) en las primeras 2 semanas, mientras baja la inflamación.",
+      "Resultado final: entre 6 y 12 meses.",
+      "Ansiedad, llanto fácil o la sensación de que algo malo va a pasar en los primeros días. Es frecuente después de una cirugía y se pasa. Su receta trae unas gotas para los momentos malos; úselas sólo si las necesita."
+     ]
+    },
+    {
+     "t": "h2",
+     "x": "Molestia de garganta",
+     "si": {
+      "tubo": true
+     }
+    },
+    {
+     "t": "p",
+     "x": "Durante la anestesia se coloca un tubo o una mascarilla en la vía aérea para que usted respire. Es normal que los 2 o 3 días siguientes sienta la garganta irritada, con ardor, molestia al pasar saliva o la voz ronca. Cede sola y no tiene nada que ver con su cirugía ni con su resultado.",
+     "si": {
+      "tubo": true
+     }
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Aplique 4 atomizaciones del spray para la garganta que viene en su receta (bencidamina, Vantal®), dirigidas al fondo de la garganta, 4 veces al día, mientras tenga molestia.",
+      "Lo frío alivia: gelatina fría, yogur natural, papaya, purés tibios o fríos y agua fresca a sorbos.",
+      "Puede tomar una cucharada de miel sola o en té tibio, nunca caliente.",
+      "Puede usar pastillas para la garganta o caramelos sin azúcar si le alivian, además del spray.",
+      "Tome agua a pequeños sorbos con frecuencia: una garganta seca duele más.",
+      "Use un humidificador en su habitación por las noches, sobre todo si está respirando por la boca.",
+      "Hable poco las primeras 24 a 48 horas. No grite, y tampoco susurre: susurrar fuerza las cuerdas vocales más que hablar en voz baja.",
+      "Las bebidas muy calientes y la comida picante irritan más una garganta lastimada: evítelas mientras le moleste. El alcohol y el tabaco ya están suspendidos por su cirugía, con los plazos que vienen en esta hoja."
+     ],
+     "si": {
+      "tubo": true
+     }
+    },
+    {
+     "t": "nota",
+     "x": "Avísenos por el WhatsApp de seguimiento (55 7215 5958) si la ronquera dura más de 3 días o si el dolor de garganta empeora en lugar de mejorar. Si siente dificultad para respirar o un ruido agudo al respirar, llame de inmediato al teléfono de urgencias: eso no espera.",
+     "alarma": true,
+     "si": {
+      "tubo": true
+     }
+    },
+    {
+     "t": "h",
+     "x": "7. Signos de alarma: llame de inmediato al teléfono de urgencias",
+     "alarma": true
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Presión sistólica mayor de 130 o menor de 90 mmHg (repórtela por WhatsApp al 55 7215 5958, seguimiento postoperatorio).",
+      "Inflamación de un solo lado que aumenta rápidamente, se siente dura o tensa, o se acompaña de dolor intenso.",
+      "Dolor que no cede con los medicamentos de su receta.",
+      "Sangrado que empapa la gasa o el vendaje.",
+      "Piel de color morado oscuro, negro o muy pálida, sobre todo detrás de las orejas.",
+      "Fiebre de 38 °C o más.",
+      "Enrojecimiento que se extiende, calor local, salida de pus o mal olor en las incisiones.",
+      "Dificultad para respirar o para tragar.",
+      "Debilidad de un lado de la cara que aparece después del día 2 o que empeora.",
+      "Dolor, inflamación o enrojecimiento en una pantorrilla, o falta de aire repentina."
+     ],
+     "alarma": true
+    },
+    {
+     "t": "nota",
+     "x": "Llámenos a cualquier hora, de día o de noche: su cirugía la resolvemos nosotros, que sabemos exactamente cómo quedó. No acuda a otro servicio ni se automedique sin avisarnos antes. Si no contestamos a la primera, insista y escriba también al WhatsApp del consultorio. Y si tiene dificultad para respirar o para tragar, llame y póngase en camino al mismo tiempo: le decimos en ese momento a dónde llegar.",
+     "alarma": true
+    },
+    {
+     "t": "h",
+     "x": "8. Constancia de entrega"
+    },
+    {
+     "t": "p",
+     "x": "Recibí esta hoja de indicaciones y mi receta."
+    },
+    {
+     "t": "firmas",
+     "x": [
+      "Paciente",
+      "Acompañante responsable",
+      "Médico que entrega"
+     ]
+    }
+   ],
+   "version": "6c010542",
+   "preguntas": [
+    {
+     "id": "tubo",
+     "etiqueta": "La anestesia fue con tubo o mascarilla laríngea",
+     "tipo": "sino",
+     "obligatoria": true,
+     "enPie": true,
+     "pieSi": "anestesia general con vía aérea instrumentada",
+     "pieNo": "sin vía aérea instrumentada",
+     "ayuda": "Decide si se imprime la sección de molestia de garganta y si la receta lleva el spray. Con sedación sin tubo ni mascarilla, esa molestia no aplica y el texto sobraría."
+    }
+   ]
+  },
+  {
    "id": "lipoescultura",
    "nombre": "Lipoescultura Body360",
    "titulo": "Recomendaciones postoperatorias — Lipoescultura",
@@ -5409,6 +5769,988 @@
    ]
   },
   {
+   "id": "implantes_pomulo",
+   "nombre": "Implantes de pómulo",
+   "titulo": "Recomendaciones postoperatorias — Implantes de pómulo",
+   "coincide": [
+    "implantes de pomulo",
+    "implantes de pómulo",
+    "implante malar",
+    "implantes malares",
+    "aumento de pomulos",
+    "aumento de pómulos"
+   ],
+   "entrada": "Su recuperación forma parte del resultado. Estas indicaciones son generales; si alguna difiere de lo que el Dr. Soto le indicó en persona, siga siempre la indicación personal.",
+   "bloques": [
+    {
+     "t": "h2",
+     "x": "Datos del procedimiento"
+    },
+    {
+     "t": "tabla",
+     "cols": [
+      "Campo",
+      "Dato"
+     ],
+     "x": [
+      [
+       "Procedimiento",
+       "Implantes de pómulo (abordaje intraoral)"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Primeras 72 horas"
+    },
+    {
+     "t": "p",
+     "x": "Cabeza elevada, frío sobre la zona y no presionar ni golpear el implante son las tres medidas más importantes de los primeros días. El implante queda colocado en una bolsa hecha a su medida sobre el hueso: lo que lo mantiene en su sitio mientras cicatriza es que nada lo empuje."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Cabeza elevada a 30–45° día y noche (dos o tres almohadas o un respaldo), durante 1–2 semanas. Duerma boca arriba; no de lado ni boca abajo.",
+      "Compresas frías sobre la zona operada: gasas humedecidas en agua fría o chícharos congelados envueltos en una tela delgada, 15–20 minutos cada hora mientras esté despierta, durante las primeras 48–72 horas. Nunca hielo directo sobre la piel.",
+      "No presione, no se recargue ni se dé masaje sobre la zona del implante, y no deje que se la toquen. Nada de cubrebocas apretados, antifaces para dormir, ni cargar niños o mascotas que puedan golpearle la cara.",
+      "No se agache con la cabeza por debajo del corazón ni haga esfuerzos (cargar, pujar).",
+      "Camine dentro de casa varias veces al día, acompañada las primeras 24 horas."
+     ]
+    },
+    {
+     "t": "h2",
+     "x": "Sus dos medicamentos para la presión"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Su receta incluye DOS medicamentos para la presión: amlodipino y metoprolol. No son opcionales y no se toman «si la siente alta»: se toman a sus horas los 10 días completos, aunque su presión salga normal. Mantenerla baja y estable es lo que evita que se acumule sangre bajo la piel.",
+      "El amlodipino empieza la mañana anterior a su cirugía.",
+      "El metoprolol empieza el día de su alta.",
+      "Mídase la presión como dice el apartado de aquí abajo y anote cada cifra. Los dos medicamentos se manejan con esos números, no con cómo se siente.",
+      "SI LA CIFRA DE ARRIBA BAJA DE 90: suspenda primero el metoprolol y siga con el amlodipino. Si en la siguiente toma sigue por debajo de 90, suspenda también el amlodipino. En los dos casos avísenos el mismo día.",
+      "SI LA CIFRA DE ARRIBA SE MANTIENE ARRIBA DE 130 a pesar de los dos: coloque una tableta de captopril 25 mg debajo de la lengua —viene en su receta, para eso es— y vuelva a medirse a los 30 minutos. Puede repetirla una sola vez. Si después de la segunda sigue alta, llámenos.",
+      "Si tiene mareo al ponerse de pie, levántese despacio y en dos tiempos. Si se marea estando acostada, se siente muy débil o nota el corazón muy lento, llámenos."
+     ]
+    },
+    {
+     "t": "h2",
+     "x": "Toma de presión arterial en casa (días 1 a 10)"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Mida su presión con un baumanómetro digital cada 2 horas mientras esté despierta, sentada y después de 5 minutos de reposo.",
+      "Anote cada medición (fecha, hora y cifras).",
+      "Reporte de inmediato por WhatsApp al 55 7215 5958 —seguimiento postoperatorio— si la presión sistólica (el número de arriba) es mayor de 130 o menor de 90 mmHg."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Cuidados de las heridas y de la zona del implante"
+    },
+    {
+     "t": "p",
+     "x": "Su herida va por DENTRO DE LA BOCA, y eso cambia el cuidado: la boca cicatriza rápido pero está llena de bacterias, así que la higiene de esos días es parte del tratamiento y no una recomendación."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Enjuague con clorhexidina al 0.12 %: haga buches suaves durante 30 segundos y escupa, dos veces al día, después del desayuno y antes de dormir. No lo diluya y no coma ni beba en la media hora siguiente.",
+      "Cepíllese los dientes desde el primer día, con cepillo suave, EVITANDO la zona de la herida. No use irrigador a presión.",
+      "No se levante el labio para verse la herida, no la toque con la lengua ni con el dedo, y no se asome a revisarla jalando el labio: es la forma más común de abrir los puntos.",
+      "Los puntos de dentro de la boca suelen caerse solos; no los jale.",
+      "No use popote durante 14 días, no escupa con fuerza y no se enjuague fuerte: la succión y la presión abren la herida.",
+      "Por fuera, si trae cintas o apósito, manténgalos secos. Puede bañarse a partir de las 24–48 horas.",
+      "No presione, no se recargue ni se dé masaje sobre los pómulos, y no deje que se los toquen."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Alimentación e hidratación"
+    },
+    {
+     "t": "p",
+     "x": "Su dieta es blanda durante 14 DÍAS, y eso no es una recomendación: la herida está dentro de la boca y masticar fuerte la abre."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Días 1 a 14: dieta blanda. Purés, caldos tibios, huevo, pescado o pollo desmenuzado, pasta, yogur natural, plátano, papaya, avena. Nada que obligue a morder fuerte ni a abrir mucho la boca.",
+      "Evite: manzana entera, elote, carne dura, pan con corteza, nueces, frituras, hielo y cualquier cosa que pueda clavarse en la herida.",
+      "Temperatura: tibia o fría; evite bebidas y comidas muy calientes los primeros 3 días.",
+      "Enjuáguese la boca con agua después de cada comida, con buches suaves, además de la clorhexidina.",
+      "Líquidos: 2 litros al día de agua natural, sin popote.",
+      "Sal: reduzca embutidos, enlatados, comida rápida, botanas y salsas.",
+      "Estreñimiento: coma fibra (fruta, verdura, avena); pujar aumenta la presión en la cara.",
+      "Alcohol: ninguno por al menos 2 semanas.",
+      "Tabaco y vapeador: ninguno por al menos 4 semanas; en un implante colocado por la boca el tabaco es la primera causa de que la herida se abra y el implante se exponga.",
+      "Desde el día 15 puede regresar a su dieta normal, aumentando poco a poco la consistencia."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Calendario de actividades"
+    },
+    {
+     "t": "p",
+     "x": "La mayoría de las pacientes vuelve a trabajo de oficina en 7–10 días y al ejercicio completo a las 4–6 semanas."
+    },
+    {
+     "t": "tabla",
+     "x": [
+      [
+       "Caminar dentro de casa",
+       "Día 0",
+       "Varias veces al día"
+      ],
+      [
+       "Trabajo de escritorio / home office",
+       "Día 7–10",
+       ""
+      ],
+      [
+       "Manejar",
+       "Día 7–10",
+       "Sin analgésicos que den sueño"
+      ],
+      [
+       "Viaje en avión",
+       "Semana 2",
+       "Avísenos antes"
+      ],
+      [
+       "Ejercicio ligero (caminata)",
+       "Semana 2",
+       "Sin agacharse ni cargar"
+      ],
+      [
+       "Ejercicio completo (pesas, correr, yoga invertido)",
+       "Semana 4–6",
+       ""
+      ],
+      [
+       "Nadar, alberca, mar",
+       "Semana 4–6",
+       ""
+      ],
+      [
+       "Deportes de contacto o con pelota",
+       "Semana 8–12",
+       "Un golpe puede mover el implante"
+      ],
+      [
+       "Dormir de lado",
+       "Semana 2",
+       ""
+      ],
+      [
+       "Dormir boca abajo",
+       "Semana 6",
+       ""
+      ],
+      [
+       "Sol directo",
+       "Semana 4",
+       "Siempre con protector FPS 50"
+      ],
+      [
+       "Tratamientos faciales, depilación o láser sobre la zona",
+       "Semana 6–8",
+       "Sólo con autorización"
+      ],
+      [
+       "Masajes faciales y aparatos sobre la zona",
+       "Mes 3",
+       "Sólo con autorización"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Qué es normal"
+    },
+    {
+     "t": "p",
+     "x": "La forma final tarda: la mayor parte de la inflamación baja en 4 a 6 semanas, y el contorno termina de asentarse entre los 3 y los 6 meses. Antes de eso no se puede juzgar el resultado."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Inflamación y moretones en la cara y el cuello, mayores entre el día 2 y 3. La mayor parte desaparece en 2 semanas.",
+      "Asimetría mientras baja la inflamación: un lado se desinflama antes que el otro. No la mida ni la fotografíe para compararla estos días.",
+      "La zona del implante se siente dura, abultada y adormecida. La sensibilidad regresa en semanas a meses.",
+      "Sensación de cuerpo extraño o de que «algo está puesto»: desaparece conforme se desinflama.",
+      "Dificultad para sonreír o para gesticular con naturalidad las primeras semanas.",
+      "Dolor leve y sensación de presión. Mejora de forma clara a partir del día 2–3.",
+      "Dificultad para abrir mucho la boca y molestia al masticar las primeras semanas.",
+      "Mal sabor de boca los primeros días, y los dientes manchados por la clorhexidina: la mancha se quita con limpieza dental después."
+     ]
+    },
+    {
+     "t": "h2",
+     "x": "Molestia de garganta",
+     "si": {
+      "tubo": true
+     }
+    },
+    {
+     "t": "p",
+     "x": "Durante la anestesia se coloca un tubo o una mascarilla en la vía aérea para que usted respire. Es normal que los 2 o 3 días siguientes sienta la garganta irritada, con ardor, molestia al pasar saliva o la voz ronca. Cede sola y no tiene nada que ver con su cirugía ni con su resultado.",
+     "si": {
+      "tubo": true
+     }
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Aplique 4 atomizaciones del spray para la garganta que viene en su receta (bencidamina, Vantal®), dirigidas al fondo de la garganta, 4 veces al día, mientras tenga molestia.",
+      "Lo frío alivia: nieve, paletas de hielo, gelatina fría o agua fresca. Los primeros días prefiera sabores no ácidos —vainilla, coco, fresa, mango—: el limón y los cítricos arden en una garganta irritada.",
+      "Puede tomar una cucharada de miel sola o en té tibio, nunca caliente.",
+      "Puede chupar caramelos o pastillas para la garganta.",
+      "Tome agua a pequeños sorbos con frecuencia: una garganta seca duele más.",
+      "Use un humidificador en su habitación por las noches, sobre todo si está respirando por la boca.",
+      "Hable poco las primeras 24 a 48 horas. No grite, y tampoco susurre: susurrar fuerza las cuerdas vocales más que hablar en voz baja.",
+      "Las bebidas muy calientes y la comida picante irritan más una garganta lastimada: evítelas mientras le moleste. El alcohol y el tabaco ya están suspendidos por su cirugía, con los plazos que vienen en esta hoja."
+     ],
+     "si": {
+      "tubo": true
+     }
+    },
+    {
+     "t": "nota",
+     "x": "Avísenos por el WhatsApp de seguimiento (55 7215 5958) si la ronquera dura más de 3 días o si el dolor de garganta empeora en lugar de mejorar. Si siente dificultad para respirar o un ruido agudo al respirar, llame de inmediato al teléfono de urgencias: eso no espera.",
+     "alarma": true,
+     "si": {
+      "tubo": true
+     }
+    },
+    {
+     "t": "h",
+     "x": "Signos de alarma",
+     "alarma": true
+    },
+    {
+     "t": "p",
+     "x": "Ante cualquiera de estos síntomas llámenos al teléfono de urgencias del consultorio, a cualquier hora."
+    },
+    {
+     "t": "h2",
+     "x": "Llámenos de inmediato, sin esperar"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Falta de aire, dolor en el pecho o desmayo.",
+      "Sangrado que no se detiene con presión suave después de 15 minutos.",
+      "Golpe fuerte sobre la zona del implante.",
+      "Pérdida o disminución repentina de la visión.",
+      "Inflamación que crece rápido y de un solo lado, con la piel tensa, brillante y muy dolorosa."
+     ],
+     "alarma": true
+    },
+    {
+     "t": "h2",
+     "x": "Llámenos el mismo día"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Fiebre de 38 °C o más.",
+      "Dolor que empeora en lugar de mejorar y no cede con sus medicamentos.",
+      "Enrojecimiento que se extiende, calor, pus o mal olor en la herida.",
+      "Una herida que se abre o deja ver tejido, por fuera o por dentro de la boca.",
+      "Que el implante se sienta movido, se note un borde nuevo o la forma cambie de un día para otro.",
+      "Piel sobre el implante que se torna oscura, morada o con ampollas.",
+      "Pérdida de sensibilidad que en vez de mejorar va empeorando.",
+      "Náusea o vómito que no le permite tomar líquidos."
+     ],
+     "alarma": true
+    },
+    {
+     "t": "h",
+     "x": "Citas y constancia de entrega"
+    },
+    {
+     "t": "p",
+     "x": "Sus citas de control se coordinan con recepción."
+    },
+    {
+     "t": "p",
+     "x": "Recibí y entendí estas indicaciones."
+    },
+    {
+     "t": "firmas",
+     "x": [
+      "Paciente"
+     ]
+    }
+   ],
+   "version": "5df41379",
+   "preguntas": [
+    {
+     "id": "tubo",
+     "etiqueta": "La anestesia fue con tubo o mascarilla laríngea",
+     "tipo": "sino",
+     "obligatoria": true,
+     "enPie": true,
+     "pieSi": "anestesia general con vía aérea instrumentada",
+     "pieNo": "sin vía aérea instrumentada",
+     "ayuda": "Decide si se imprime la sección de molestia de garganta y si la receta lleva el spray. Con sedación sin tubo ni mascarilla, esa molestia no aplica y el texto sobraría."
+    }
+   ]
+  },
+  {
+   "id": "aloplastia",
+   "nombre": "Aloplastía",
+   "titulo": "Recomendaciones postoperatorias — Aloplastía",
+   "coincide": [
+    "aloplastia",
+    "aloplastía",
+    "aloplastia facial",
+    "implante facial aloplastico",
+    "implante facial aloplástico"
+   ],
+   "entrada": "Su recuperación forma parte del resultado. Estas indicaciones son generales; si alguna difiere de lo que el Dr. Soto le indicó en persona, siga siempre la indicación personal.",
+   "bloques": [
+    {
+     "t": "h2",
+     "x": "Datos del procedimiento"
+    },
+    {
+     "t": "tabla",
+     "cols": [
+      "Campo",
+      "Dato"
+     ],
+     "x": [
+      [
+       "Procedimiento",
+       "Aloplastía facial con implante (abordaje extraoral)"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Primeras 72 horas"
+    },
+    {
+     "t": "p",
+     "x": "Cabeza elevada, frío sobre la zona y no presionar ni golpear el implante son las tres medidas más importantes de los primeros días. El implante queda colocado en una bolsa hecha a su medida sobre el hueso: lo que lo mantiene en su sitio mientras cicatriza es que nada lo empuje."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Cabeza elevada a 30–45° día y noche (dos o tres almohadas o un respaldo), durante 1–2 semanas. Duerma boca arriba; no de lado ni boca abajo.",
+      "Compresas frías sobre la zona operada: gasas humedecidas en agua fría o chícharos congelados envueltos en una tela delgada, 15–20 minutos cada hora mientras esté despierta, durante las primeras 48–72 horas. Nunca hielo directo sobre la piel.",
+      "No presione, no se recargue ni se dé masaje sobre la zona del implante, y no deje que se la toquen. Nada de cubrebocas apretados, antifaces para dormir, ni cargar niños o mascotas que puedan golpearle la cara.",
+      "No se agache con la cabeza por debajo del corazón ni haga esfuerzos (cargar, pujar).",
+      "Camine dentro de casa varias veces al día, acompañada las primeras 24 horas."
+     ]
+    },
+    {
+     "t": "h2",
+     "x": "Sus dos medicamentos para la presión"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Su receta incluye DOS medicamentos para la presión: amlodipino y metoprolol. No son opcionales y no se toman «si la siente alta»: se toman a sus horas los 10 días completos, aunque su presión salga normal. Mantenerla baja y estable es lo que evita que se acumule sangre bajo la piel.",
+      "El amlodipino empieza la mañana anterior a su cirugía.",
+      "El metoprolol empieza el día de su alta.",
+      "Mídase la presión como dice el apartado de aquí abajo y anote cada cifra. Los dos medicamentos se manejan con esos números, no con cómo se siente.",
+      "SI LA CIFRA DE ARRIBA BAJA DE 90: suspenda primero el metoprolol y siga con el amlodipino. Si en la siguiente toma sigue por debajo de 90, suspenda también el amlodipino. En los dos casos avísenos el mismo día.",
+      "SI LA CIFRA DE ARRIBA SE MANTIENE ARRIBA DE 130 a pesar de los dos: coloque una tableta de captopril 25 mg debajo de la lengua —viene en su receta, para eso es— y vuelva a medirse a los 30 minutos. Puede repetirla una sola vez. Si después de la segunda sigue alta, llámenos.",
+      "Si tiene mareo al ponerse de pie, levántese despacio y en dos tiempos. Si se marea estando acostada, se siente muy débil o nota el corazón muy lento, llámenos."
+     ]
+    },
+    {
+     "t": "h2",
+     "x": "Toma de presión arterial en casa (días 1 a 10)"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Mida su presión con un baumanómetro digital cada 2 horas mientras esté despierta, sentada y después de 5 minutos de reposo.",
+      "Anote cada medición (fecha, hora y cifras).",
+      "Reporte de inmediato por WhatsApp al 55 7215 5958 —seguimiento postoperatorio— si la presión sistólica (el número de arriba) es mayor de 130 o menor de 90 mmHg."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Cuidados de las heridas y de la zona del implante"
+    },
+    {
+     "t": "p",
+     "x": "Sus heridas van por fuera. Lo que se cuida aquí son dos cosas distintas: la herida, que es superficial, y la posición del implante, que depende de que nada lo empuje durante las primeras semanas."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Cintas o apósito: manténgalos secos. Si una orilla se despega, no la jale ni la vuelva a pegar; llámenos.",
+      "Baño: puede bañarse a partir de las 24–48 horas. Lave la cara con una toallita húmeda evitando la herida, y seque a toques.",
+      "A partir de que le retiremos las cintas, limpie la herida 2 veces al día con agua y jabón neutro, seque con gasa y aplique una capa delgada del ungüento indicado en su receta, hasta el retiro de los puntos.",
+      "No retire costras; se caen solas. No aplique cremas, aceites, alcohol, remedios caseros ni maquillaje sobre la herida hasta que se lo autoricemos en consulta.",
+      "Sol: use protector FPS 50 sobre la cicatriz todos los días durante 6 meses; la cicatriz nueva se mancha con facilidad.",
+      "Nada de masaje ni de aparatos sobre la zona (radiofrecuencia, ultrasonido, drenaje) salvo que el Dr. Soto lo indique."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Alimentación e hidratación"
+    },
+    {
+     "t": "p",
+     "x": "Coma alimentos blandos y a temperatura tibia la primera semana, y reduzca la sal para bajar la inflamación."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Primera semana: alimentos blandos que no obliguen a masticar mucho ni a abrir mucho la boca (purés, caldos, huevo, pescado, pasta). Masticar fuerte mueve la zona operada y duele.",
+      "Temperatura: tibia o fría; evite bebidas y comidas muy calientes los primeros 3 días.",
+      "Líquidos: 2 litros al día de agua natural.",
+      "Sal: reduzca embutidos, enlatados, comida rápida, botanas y salsas.",
+      "Estreñimiento: coma fibra (fruta, verdura, avena); pujar aumenta la presión en la cara.",
+      "Alcohol: ninguno por al menos 2 semanas.",
+      "Tabaco y vapeador: ninguno por al menos 4 semanas; retrasan la cicatrización y aumentan el riesgo de que el implante se infecte."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Calendario de actividades"
+    },
+    {
+     "t": "p",
+     "x": "La mayoría de las pacientes vuelve a trabajo de oficina en 7–10 días y al ejercicio completo a las 4–6 semanas."
+    },
+    {
+     "t": "tabla",
+     "x": [
+      [
+       "Caminar dentro de casa",
+       "Día 0",
+       "Varias veces al día"
+      ],
+      [
+       "Trabajo de escritorio / home office",
+       "Día 7–10",
+       ""
+      ],
+      [
+       "Manejar",
+       "Día 7–10",
+       "Sin analgésicos que den sueño"
+      ],
+      [
+       "Viaje en avión",
+       "Semana 2",
+       "Avísenos antes"
+      ],
+      [
+       "Ejercicio ligero (caminata)",
+       "Semana 2",
+       "Sin agacharse ni cargar"
+      ],
+      [
+       "Ejercicio completo (pesas, correr, yoga invertido)",
+       "Semana 4–6",
+       ""
+      ],
+      [
+       "Nadar, alberca, mar",
+       "Semana 4–6",
+       ""
+      ],
+      [
+       "Deportes de contacto o con pelota",
+       "Semana 8–12",
+       "Un golpe puede mover el implante"
+      ],
+      [
+       "Dormir de lado",
+       "Semana 2",
+       ""
+      ],
+      [
+       "Dormir boca abajo",
+       "Semana 6",
+       ""
+      ],
+      [
+       "Sol directo",
+       "Semana 4",
+       "Siempre con protector FPS 50"
+      ],
+      [
+       "Tratamientos faciales, depilación o láser sobre la zona",
+       "Semana 6–8",
+       "Sólo con autorización"
+      ],
+      [
+       "Masajes faciales y aparatos sobre la zona",
+       "Mes 3",
+       "Sólo con autorización"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Qué es normal"
+    },
+    {
+     "t": "p",
+     "x": "La forma final tarda: la mayor parte de la inflamación baja en 4 a 6 semanas, y el contorno termina de asentarse entre los 3 y los 6 meses. Antes de eso no se puede juzgar el resultado."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Inflamación y moretones en la cara y el cuello, mayores entre el día 2 y 3. La mayor parte desaparece en 2 semanas.",
+      "Asimetría mientras baja la inflamación: un lado se desinflama antes que el otro. No la mida ni la fotografíe para compararla estos días.",
+      "La zona del implante se siente dura, abultada y adormecida. La sensibilidad regresa en semanas a meses.",
+      "Sensación de cuerpo extraño o de que «algo está puesto»: desaparece conforme se desinflama.",
+      "Dificultad para sonreír o para gesticular con naturalidad las primeras semanas.",
+      "Dolor leve y sensación de presión. Mejora de forma clara a partir del día 2–3."
+     ]
+    },
+    {
+     "t": "h2",
+     "x": "Molestia de garganta",
+     "si": {
+      "tubo": true
+     }
+    },
+    {
+     "t": "p",
+     "x": "Durante la anestesia se coloca un tubo o una mascarilla en la vía aérea para que usted respire. Es normal que los 2 o 3 días siguientes sienta la garganta irritada, con ardor, molestia al pasar saliva o la voz ronca. Cede sola y no tiene nada que ver con su cirugía ni con su resultado.",
+     "si": {
+      "tubo": true
+     }
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Aplique 4 atomizaciones del spray para la garganta que viene en su receta (bencidamina, Vantal®), dirigidas al fondo de la garganta, 4 veces al día, mientras tenga molestia.",
+      "Lo frío alivia: nieve, paletas de hielo, gelatina fría o agua fresca. Los primeros días prefiera sabores no ácidos —vainilla, coco, fresa, mango—: el limón y los cítricos arden en una garganta irritada.",
+      "Puede tomar una cucharada de miel sola o en té tibio, nunca caliente.",
+      "Puede chupar caramelos o pastillas para la garganta.",
+      "Tome agua a pequeños sorbos con frecuencia: una garganta seca duele más.",
+      "Use un humidificador en su habitación por las noches, sobre todo si está respirando por la boca.",
+      "Hable poco las primeras 24 a 48 horas. No grite, y tampoco susurre: susurrar fuerza las cuerdas vocales más que hablar en voz baja.",
+      "Las bebidas muy calientes y la comida picante irritan más una garganta lastimada: evítelas mientras le moleste. El alcohol y el tabaco ya están suspendidos por su cirugía, con los plazos que vienen en esta hoja."
+     ],
+     "si": {
+      "tubo": true
+     }
+    },
+    {
+     "t": "nota",
+     "x": "Avísenos por el WhatsApp de seguimiento (55 7215 5958) si la ronquera dura más de 3 días o si el dolor de garganta empeora en lugar de mejorar. Si siente dificultad para respirar o un ruido agudo al respirar, llame de inmediato al teléfono de urgencias: eso no espera.",
+     "alarma": true,
+     "si": {
+      "tubo": true
+     }
+    },
+    {
+     "t": "h",
+     "x": "Signos de alarma",
+     "alarma": true
+    },
+    {
+     "t": "p",
+     "x": "Ante cualquiera de estos síntomas llámenos al teléfono de urgencias del consultorio, a cualquier hora."
+    },
+    {
+     "t": "h2",
+     "x": "Llámenos de inmediato, sin esperar"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Falta de aire, dolor en el pecho o desmayo.",
+      "Sangrado que no se detiene con presión suave después de 15 minutos.",
+      "Golpe fuerte sobre la zona del implante.",
+      "Pérdida o disminución repentina de la visión.",
+      "Inflamación que crece rápido y de un solo lado, con la piel tensa, brillante y muy dolorosa."
+     ],
+     "alarma": true
+    },
+    {
+     "t": "h2",
+     "x": "Llámenos el mismo día"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Fiebre de 38 °C o más.",
+      "Dolor que empeora en lugar de mejorar y no cede con sus medicamentos.",
+      "Enrojecimiento que se extiende, calor, pus o mal olor en la herida.",
+      "Una herida que se abre o deja ver tejido, por fuera o por dentro de la boca.",
+      "Que el implante se sienta movido, se note un borde nuevo o la forma cambie de un día para otro.",
+      "Piel sobre el implante que se torna oscura, morada o con ampollas.",
+      "Pérdida de sensibilidad que en vez de mejorar va empeorando.",
+      "Náusea o vómito que no le permite tomar líquidos."
+     ],
+     "alarma": true
+    },
+    {
+     "t": "h",
+     "x": "Citas y constancia de entrega"
+    },
+    {
+     "t": "p",
+     "x": "Sus citas de control se coordinan con recepción."
+    },
+    {
+     "t": "p",
+     "x": "Recibí y entendí estas indicaciones."
+    },
+    {
+     "t": "firmas",
+     "x": [
+      "Paciente"
+     ]
+    }
+   ],
+   "version": "13a28b31",
+   "preguntas": [
+    {
+     "id": "tubo",
+     "etiqueta": "La anestesia fue con tubo o mascarilla laríngea",
+     "tipo": "sino",
+     "obligatoria": true,
+     "enPie": true,
+     "pieSi": "anestesia general con vía aérea instrumentada",
+     "pieNo": "sin vía aérea instrumentada",
+     "ayuda": "Decide si se imprime la sección de molestia de garganta y si la receta lleva el spray. Con sedación sin tubo ni mascarilla, esa molestia no aplica y el texto sobraría."
+    }
+   ]
+  },
+  {
+   "id": "mentoplastia",
+   "nombre": "Mentoplastía",
+   "titulo": "Recomendaciones postoperatorias — Mentoplastía",
+   "coincide": [
+    "mentoplastia",
+    "mentoplastía",
+    "implante de menton",
+    "implante de mentón",
+    "genioplastia de aumento"
+   ],
+   "entrada": "Su recuperación forma parte del resultado. Estas indicaciones son generales; si alguna difiere de lo que el Dr. Soto le indicó en persona, siga siempre la indicación personal.",
+   "bloques": [
+    {
+     "t": "h2",
+     "x": "Datos del procedimiento"
+    },
+    {
+     "t": "tabla",
+     "cols": [
+      "Campo",
+      "Dato"
+     ],
+     "x": [
+      [
+       "Procedimiento",
+       "Mentoplastía con implante (abordaje extraoral)"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Primeras 72 horas"
+    },
+    {
+     "t": "p",
+     "x": "Cabeza elevada, frío sobre la zona y no presionar ni golpear el implante son las tres medidas más importantes de los primeros días. El implante queda colocado en una bolsa hecha a su medida sobre el hueso: lo que lo mantiene en su sitio mientras cicatriza es que nada lo empuje."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Cabeza elevada a 30–45° día y noche (dos o tres almohadas o un respaldo), durante 1–2 semanas. Duerma boca arriba; no de lado ni boca abajo.",
+      "Compresas frías sobre la zona operada: gasas humedecidas en agua fría o chícharos congelados envueltos en una tela delgada, 15–20 minutos cada hora mientras esté despierta, durante las primeras 48–72 horas. Nunca hielo directo sobre la piel.",
+      "No presione, no se recargue ni se dé masaje sobre la zona del implante, y no deje que se la toquen. Nada de cubrebocas apretados, antifaces para dormir, ni cargar niños o mascotas que puedan golpearle la cara.",
+      "No se agache con la cabeza por debajo del corazón ni haga esfuerzos (cargar, pujar).",
+      "Camine dentro de casa varias veces al día, acompañada las primeras 24 horas."
+     ]
+    },
+    {
+     "t": "h2",
+     "x": "Sus dos medicamentos para la presión"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Su receta incluye DOS medicamentos para la presión: amlodipino y metoprolol. No son opcionales y no se toman «si la siente alta»: se toman a sus horas los 10 días completos, aunque su presión salga normal. Mantenerla baja y estable es lo que evita que se acumule sangre bajo la piel.",
+      "El amlodipino empieza la mañana anterior a su cirugía.",
+      "El metoprolol empieza el día de su alta.",
+      "Mídase la presión como dice el apartado de aquí abajo y anote cada cifra. Los dos medicamentos se manejan con esos números, no con cómo se siente.",
+      "SI LA CIFRA DE ARRIBA BAJA DE 90: suspenda primero el metoprolol y siga con el amlodipino. Si en la siguiente toma sigue por debajo de 90, suspenda también el amlodipino. En los dos casos avísenos el mismo día.",
+      "SI LA CIFRA DE ARRIBA SE MANTIENE ARRIBA DE 130 a pesar de los dos: coloque una tableta de captopril 25 mg debajo de la lengua —viene en su receta, para eso es— y vuelva a medirse a los 30 minutos. Puede repetirla una sola vez. Si después de la segunda sigue alta, llámenos.",
+      "Si tiene mareo al ponerse de pie, levántese despacio y en dos tiempos. Si se marea estando acostada, se siente muy débil o nota el corazón muy lento, llámenos."
+     ]
+    },
+    {
+     "t": "h2",
+     "x": "Toma de presión arterial en casa (días 1 a 10)"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Mida su presión con un baumanómetro digital cada 2 horas mientras esté despierta, sentada y después de 5 minutos de reposo.",
+      "Anote cada medición (fecha, hora y cifras).",
+      "Reporte de inmediato por WhatsApp al 55 7215 5958 —seguimiento postoperatorio— si la presión sistólica (el número de arriba) es mayor de 130 o menor de 90 mmHg."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Cuidados de las heridas y de la zona del implante"
+    },
+    {
+     "t": "p",
+     "x": "Sus heridas van por fuera. Lo que se cuida aquí son dos cosas distintas: la herida, que es superficial, y la posición del implante, que depende de que nada lo empuje durante las primeras semanas."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Cintas o apósito: manténgalos secos. Si una orilla se despega, no la jale ni la vuelva a pegar; llámenos.",
+      "Baño: puede bañarse a partir de las 24–48 horas. Lave la cara con una toallita húmeda evitando la herida, y seque a toques.",
+      "A partir de que le retiremos las cintas, limpie la herida 2 veces al día con agua y jabón neutro, seque con gasa y aplique una capa delgada del ungüento indicado en su receta, hasta el retiro de los puntos.",
+      "No retire costras; se caen solas. No aplique cremas, aceites, alcohol, remedios caseros ni maquillaje sobre la herida hasta que se lo autoricemos en consulta.",
+      "Sol: use protector FPS 50 sobre la cicatriz todos los días durante 6 meses; la cicatriz nueva se mancha con facilidad.",
+      "Nada de masaje ni de aparatos sobre la zona (radiofrecuencia, ultrasonido, drenaje) salvo que el Dr. Soto lo indique."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Alimentación e hidratación"
+    },
+    {
+     "t": "p",
+     "x": "Coma alimentos blandos y a temperatura tibia la primera semana, y reduzca la sal para bajar la inflamación."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Primera semana: alimentos blandos que no obliguen a masticar mucho ni a abrir mucho la boca (purés, caldos, huevo, pescado, pasta). Masticar fuerte mueve la zona operada y duele.",
+      "Temperatura: tibia o fría; evite bebidas y comidas muy calientes los primeros 3 días.",
+      "Líquidos: 2 litros al día de agua natural.",
+      "Sal: reduzca embutidos, enlatados, comida rápida, botanas y salsas.",
+      "Estreñimiento: coma fibra (fruta, verdura, avena); pujar aumenta la presión en la cara.",
+      "Alcohol: ninguno por al menos 2 semanas.",
+      "Tabaco y vapeador: ninguno por al menos 4 semanas; retrasan la cicatrización y aumentan el riesgo de que el implante se infecte."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Calendario de actividades"
+    },
+    {
+     "t": "p",
+     "x": "La mayoría de las pacientes vuelve a trabajo de oficina en 7–10 días y al ejercicio completo a las 4–6 semanas."
+    },
+    {
+     "t": "tabla",
+     "x": [
+      [
+       "Caminar dentro de casa",
+       "Día 0",
+       "Varias veces al día"
+      ],
+      [
+       "Trabajo de escritorio / home office",
+       "Día 7–10",
+       ""
+      ],
+      [
+       "Manejar",
+       "Día 7–10",
+       "Sin analgésicos que den sueño"
+      ],
+      [
+       "Viaje en avión",
+       "Semana 2",
+       "Avísenos antes"
+      ],
+      [
+       "Ejercicio ligero (caminata)",
+       "Semana 2",
+       "Sin agacharse ni cargar"
+      ],
+      [
+       "Ejercicio completo (pesas, correr, yoga invertido)",
+       "Semana 4–6",
+       ""
+      ],
+      [
+       "Nadar, alberca, mar",
+       "Semana 4–6",
+       ""
+      ],
+      [
+       "Deportes de contacto o con pelota",
+       "Semana 8–12",
+       "Un golpe puede mover el implante"
+      ],
+      [
+       "Dormir de lado",
+       "Semana 2",
+       ""
+      ],
+      [
+       "Dormir boca abajo",
+       "Semana 6",
+       ""
+      ],
+      [
+       "Sol directo",
+       "Semana 4",
+       "Siempre con protector FPS 50"
+      ],
+      [
+       "Tratamientos faciales, depilación o láser sobre la zona",
+       "Semana 6–8",
+       "Sólo con autorización"
+      ],
+      [
+       "Masajes faciales y aparatos sobre la zona",
+       "Mes 3",
+       "Sólo con autorización"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Qué es normal"
+    },
+    {
+     "t": "p",
+     "x": "La forma final tarda: la mayor parte de la inflamación baja en 4 a 6 semanas, y el contorno termina de asentarse entre los 3 y los 6 meses. Antes de eso no se puede juzgar el resultado."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Inflamación y moretones en la cara y el cuello, mayores entre el día 2 y 3. La mayor parte desaparece en 2 semanas.",
+      "Asimetría mientras baja la inflamación: un lado se desinflama antes que el otro. No la mida ni la fotografíe para compararla estos días.",
+      "La zona del implante se siente dura, abultada y adormecida. La sensibilidad regresa en semanas a meses.",
+      "Sensación de cuerpo extraño o de que «algo está puesto»: desaparece conforme se desinflama.",
+      "Dificultad para sonreír o para gesticular con naturalidad las primeras semanas.",
+      "Dolor leve y sensación de presión. Mejora de forma clara a partir del día 2–3."
+     ]
+    },
+    {
+     "t": "h2",
+     "x": "Molestia de garganta",
+     "si": {
+      "tubo": true
+     }
+    },
+    {
+     "t": "p",
+     "x": "Durante la anestesia se coloca un tubo o una mascarilla en la vía aérea para que usted respire. Es normal que los 2 o 3 días siguientes sienta la garganta irritada, con ardor, molestia al pasar saliva o la voz ronca. Cede sola y no tiene nada que ver con su cirugía ni con su resultado.",
+     "si": {
+      "tubo": true
+     }
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Aplique 4 atomizaciones del spray para la garganta que viene en su receta (bencidamina, Vantal®), dirigidas al fondo de la garganta, 4 veces al día, mientras tenga molestia.",
+      "Lo frío alivia: nieve, paletas de hielo, gelatina fría o agua fresca. Los primeros días prefiera sabores no ácidos —vainilla, coco, fresa, mango—: el limón y los cítricos arden en una garganta irritada.",
+      "Puede tomar una cucharada de miel sola o en té tibio, nunca caliente.",
+      "Puede chupar caramelos o pastillas para la garganta.",
+      "Tome agua a pequeños sorbos con frecuencia: una garganta seca duele más.",
+      "Use un humidificador en su habitación por las noches, sobre todo si está respirando por la boca.",
+      "Hable poco las primeras 24 a 48 horas. No grite, y tampoco susurre: susurrar fuerza las cuerdas vocales más que hablar en voz baja.",
+      "Las bebidas muy calientes y la comida picante irritan más una garganta lastimada: evítelas mientras le moleste. El alcohol y el tabaco ya están suspendidos por su cirugía, con los plazos que vienen en esta hoja."
+     ],
+     "si": {
+      "tubo": true
+     }
+    },
+    {
+     "t": "nota",
+     "x": "Avísenos por el WhatsApp de seguimiento (55 7215 5958) si la ronquera dura más de 3 días o si el dolor de garganta empeora en lugar de mejorar. Si siente dificultad para respirar o un ruido agudo al respirar, llame de inmediato al teléfono de urgencias: eso no espera.",
+     "alarma": true,
+     "si": {
+      "tubo": true
+     }
+    },
+    {
+     "t": "h",
+     "x": "Signos de alarma",
+     "alarma": true
+    },
+    {
+     "t": "p",
+     "x": "Ante cualquiera de estos síntomas llámenos al teléfono de urgencias del consultorio, a cualquier hora."
+    },
+    {
+     "t": "h2",
+     "x": "Llámenos de inmediato, sin esperar"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Falta de aire, dolor en el pecho o desmayo.",
+      "Sangrado que no se detiene con presión suave después de 15 minutos.",
+      "Golpe fuerte sobre la zona del implante.",
+      "Pérdida o disminución repentina de la visión.",
+      "Inflamación que crece rápido y de un solo lado, con la piel tensa, brillante y muy dolorosa."
+     ],
+     "alarma": true
+    },
+    {
+     "t": "h2",
+     "x": "Llámenos el mismo día"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Fiebre de 38 °C o más.",
+      "Dolor que empeora en lugar de mejorar y no cede con sus medicamentos.",
+      "Enrojecimiento que se extiende, calor, pus o mal olor en la herida.",
+      "Una herida que se abre o deja ver tejido, por fuera o por dentro de la boca.",
+      "Que el implante se sienta movido, se note un borde nuevo o la forma cambie de un día para otro.",
+      "Piel sobre el implante que se torna oscura, morada o con ampollas.",
+      "Pérdida de sensibilidad que en vez de mejorar va empeorando.",
+      "Náusea o vómito que no le permite tomar líquidos."
+     ],
+     "alarma": true
+    },
+    {
+     "t": "h",
+     "x": "Citas y constancia de entrega"
+    },
+    {
+     "t": "p",
+     "x": "Sus citas de control se coordinan con recepción."
+    },
+    {
+     "t": "p",
+     "x": "Recibí y entendí estas indicaciones."
+    },
+    {
+     "t": "firmas",
+     "x": [
+      "Paciente"
+     ]
+    }
+   ],
+   "version": "5ccad2c9",
+   "preguntas": [
+    {
+     "id": "tubo",
+     "etiqueta": "La anestesia fue con tubo o mascarilla laríngea",
+     "tipo": "sino",
+     "obligatoria": true,
+     "enPie": true,
+     "pieSi": "anestesia general con vía aérea instrumentada",
+     "pieNo": "sin vía aérea instrumentada",
+     "ayuda": "Decide si se imprime la sección de molestia de garganta y si la receta lleva el spray. Con sedación sin tubo ni mascarilla, esa molestia no aplica y el texto sobraría."
+    }
+   ]
+  },
+  {
    "id": "blefaroplastia",
    "nombre": "Blefaroplastia",
    "titulo": "Recomendaciones postoperatorias — Blefaroplastia",
@@ -10106,7 +11448,7 @@
    "version": "cb41c7a5"
   }
  ],
- "version": "168cc0698f2e8db5",
+ "version": "83f68d749db8c32f",
  "generado": "2026-11-29",
  "contacto": {
   "whatsapp_seguimiento": "55 7215 5958"
