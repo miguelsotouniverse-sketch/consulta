@@ -16,9 +16,11 @@
        que no le tocaba.
      · QUE EL RENGLÓN DEL «NO MASAJE» ESTÉ ESCRITO. Media internet lo
        recomienda y otras pacientes se lo van a decir: el silencio no basta.
-     · QUE LA RESTRICCIÓN DE LOS GLÚTEOS ESTÉ COMPLETA Y SIN PLAZO INVENTADO.
-       La hoja de lipoescultura remitía a «la indicación específica de no
-       apoyarse sobre ellos» y esa indicación no existía en ninguna parte.
+     · QUE LA RESTRICCIÓN DE LOS GLÚTEOS ESTÉ COMPLETA Y CON SU PLAZO. La
+       hoja de lipoescultura remitía a «la indicación específica de no
+       apoyarse sobre ellos» y esa indicación no existía en ninguna parte. El
+       29-nov-2026 él fijó el plazo: ocho semanas, y sentarse únicamente
+       sobre el cojín de BBL.
      · QUE LAS DE CONSULTORIO NO ARRASTREN NADA DE QUIRÓFANO: ni los
        medicamentos para la presión, ni la faja, ni el spray de la garganta,
        que supone una intubación que ahí no hubo.
@@ -108,14 +110,20 @@ const tG = JSON.stringify(G);
 revisa('la de glúteos ya no remite a una indicación que no existe',
   !/siga la indicación específica/.test(tG), '');
 for (const [clave, que] of [
-  ['cojín firme debajo de los MUSLOS', 'cómo sentarse'],
+  ['COJÍN DE BBL', 'que el único asiento permitido es el cojín de BBL'],
   ['Duerma boca abajo o de lado', 'cómo dormir'],
-  ['hasta que el Dr. Soto se lo autorice', 'hasta cuándo']]){
+  ['DURANTE 8 SEMANAS', 'cuánto dura la restricción'],
+  ['OCHO SEMANAS', 'el plazo otra vez, en la nota destacada']]){
   revisa('  y dice ' + que, tG.indexOf(clave) >= 0, '');
 }
-revisa('  sin inventarle un plazo en semanas',
-  !/(durante|por)\s+\d+\s+semanas?[^.]{0,40}(gl[úu]teo|sentar|injerto)/i.test(tG),
-  'alguien le puso un número que el médico no fijó');
+/* El plazo es de él, no mío. Si un día alguien lo mueve, que rompa aquí. */
+revisa('  el plazo sigue siendo de 8 semanas',
+  /8 SEMANAS/.test(tG) &&
+  !/\b(?:4|6|12)\s+semanas[^.]{0,30}(?:sentar|gl[úu]teo)/i.test(tG),
+  'el plazo que él fijó cambió sin avisar');
+revisa('  y ya no remite el plazo a la consulta',
+  !/hasta que el Dr\. Soto se lo autorice/.test(tG),
+  'eso era de cuando él no había fijado el plazo');
 
 /* --- las dos de consultorio --- */
 const C = H['cellfina'] || {}, I = H['infiltracion_cicatrices'] || {};
