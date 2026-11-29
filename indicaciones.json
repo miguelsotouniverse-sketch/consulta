@@ -1371,17 +1371,18 @@
     {
      "t": "ul",
      "x": [
-      "No se siente directamente sobre los glúteos. Para sentarse, coloque un cojín firme debajo de los MUSLOS, de modo que los glúteos queden en el aire; una almohada blanda no sirve porque se hunde.",
-      "Para comer o trabajar, siéntese así el menor tiempo posible y levántese cada 20 minutos.",
+      "DURANTE 8 SEMANAS no se siente directamente sobre los glúteos. El único asiento permitido en ese tiempo es el COJÍN DE BBL, que deja los glúteos en el aire y la apoya en los muslos. Una almohada común no sirve: se hunde y la grasa queda aplastada igual.",
+      "Lleve el cojín con usted a todos lados —al coche, al trabajo, a casa de quien la reciba—. El día que no lo trae es el día que se sienta en una silla cualquiera.",
+      "Aun con el cojín, levántese cada 20 minutos y camine un poco.",
       "Duerma boca abajo o de lado, nunca boca arriba.",
-      "En el coche, viaje de lado o boca abajo en el asiento trasero, con el cinturón puesto. Si el trayecto es largo, deténgase cada hora y camine.",
+      "En el coche, viaje sobre el cojín, o de lado o boca abajo en el asiento trasero, con el cinturón puesto. Si el trayecto es largo, deténgase cada hora y camine.",
       "No se dé masaje en los glúteos ni permita que se lo den, y no use la faja apretada sobre ellos: la faja comprime la zona donadora, no el injerto.",
       "No se meta a tina, alberca, jacuzzi, mar ni vapor mientras se lo hayamos prohibido para las heridas."
      ]
     },
     {
      "t": "nota",
-     "x": "CUÁNTO TIEMPO: hasta que el Dr. Soto se lo autorice en consulta. El plazo no es igual para todas —depende de cuánta grasa se injertó y de cómo esté prendiendo—, y por eso no lleva una fecha impresa. Pregunte en CADA cita si ya puede sentarse normal, y no lo dé por hecho antes de que se lo digamos."
+     "x": "OCHO SEMANAS, contadas desde el día de su cirugía. No las acorte porque ya no le duela ni porque se vea bien: lo que se aplasta en este tiempo no se recupera después, y la pérdida se nota meses más tarde, cuando ya no hay nada que hacer. Si tiene que estar sentada muchas horas por su trabajo, dígannoslo y lo resolvemos con usted."
     },
     {
      "t": "p",
@@ -1505,7 +1506,7 @@
      ]
     }
    ],
-   "version": "58a00745",
+   "version": "bdffd021",
    "preguntas": [
     {
      "id": "tubo",
@@ -11448,7 +11449,7 @@
    "version": "cb41c7a5"
   }
  ],
- "version": "83f68d749db8c32f",
+ "version": "6b6209381774539b",
  "generado": "2026-11-29",
  "contacto": {
   "whatsapp_seguimiento": "55 7215 5958"
