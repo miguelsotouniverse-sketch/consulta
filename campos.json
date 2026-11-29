@@ -1739,6 +1739,7 @@
     "Paciente confinado a cama (más de 72 horas)",
     "Yeso o férula inmovilizadora (menos de 1 mes)",
     "Acceso venoso central",
+    "Cirugía artroscópica",
     "Edad mayor de 75 años",
     "Antecedente de trombosis venosa profunda o tromboembolia pulmonar",
     "Antecedente familiar de trombosis",
@@ -1752,7 +1753,8 @@
     "Fractura de miembro inferior, pelvis o cadera (menos de 1 mes)",
     "Enfermedad vascular cerebral (menos de 1 mes)",
     "Traumatismo múltiple (menos de 1 mes)",
-    "Lesión aguda de médula espinal con parálisis (menos de 1 mes)"
+    "Lesión aguda de médula espinal con parálisis (menos de 1 mes)",
+    "Artroplastia electiva de cadera o rodilla"
    ],
    "pista": "",
    "sistema": "App expediente",
@@ -3395,6 +3397,7 @@
    "Paciente confinado a cama (más de 72 horas)",
    "Yeso o férula inmovilizadora (menos de 1 mes)",
    "Acceso venoso central",
+   "Cirugía artroscópica",
    "Edad mayor de 75 años",
    "Antecedente de trombosis venosa profunda o tromboembolia pulmonar",
    "Antecedente familiar de trombosis",
@@ -3408,7 +3411,8 @@
    "Fractura de miembro inferior, pelvis o cadera (menos de 1 mes)",
    "Enfermedad vascular cerebral (menos de 1 mes)",
    "Traumatismo múltiple (menos de 1 mes)",
-   "Lesión aguda de médula espinal con parálisis (menos de 1 mes)"
+   "Lesión aguda de médula espinal con parálisis (menos de 1 mes)",
+   "Artroplastia electiva de cadera o rodilla"
   ]
  },
  "puntos_caprini": {
@@ -3446,7 +3450,9 @@
   "Fractura de miembro inferior, pelvis o cadera (menos de 1 mes)": 5,
   "Enfermedad vascular cerebral (menos de 1 mes)": 5,
   "Traumatismo múltiple (menos de 1 mes)": 5,
-  "Lesión aguda de médula espinal con parálisis (menos de 1 mes)": 5
+  "Lesión aguda de médula espinal con parálisis (menos de 1 mes)": 5,
+  "Cirugía artroscópica": 2,
+  "Artroplastia electiva de cadera o rodilla": 5
  },
  "guiones": {
   "historia": [
@@ -4849,6 +4855,6 @@
    "izenta": "dehiscente"
   }
  },
- "version": "03ce4f3f7e78769b",
+ "version": "e04a436b330252c9",
  "generado": "2026-11-29"
 }

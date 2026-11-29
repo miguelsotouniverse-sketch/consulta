@@ -431,7 +431,6 @@
       "Cuello: manténgalo recto. Para voltear, gire los hombros junto con la cabeza. No flexione el cuello hacia el pecho.",
       "Frío local: compresas frías o gel frío envueltos en un paño delgado, 15 minutos cada hora mientras esté despierta, sobre mejillas y cuello. Nunca aplique hielo directo sobre la piel. Suspenda el frío a las 72 horas.",
       "Venda: se queda puesta toda la primera semana. No se la quite, no la afloje y no la moje. En sus citas se la abrimos para revisarla y hacer lo que toque, y se la volvemos a poner nosotros: eso es parte del tratamiento y no significa que algo vaya mal. Si se le afloja o se le recorre en casa, no intente acomodarla usted: avísenos.",
-      "Faja facial: empieza el día 8, al retirarse la venda. Úsela las 24 horas del día durante toda la segunda semana —sólo se la quita para bañarse—. La tercera semana úsela únicamente para dormir, y al terminar el día 21 se suspende. La compresión no se suelta cuando se retira la venda: ahí es cuando más se necesita.",
       "Presión arterial: si usted es hipertensa, tome su medicamento para la presión exactamente a su hora, incluido el día de la cirugía.",
       "Acompañante: debe estar acompañada por un adulto las primeras 72 horas, día y noche."
      ]
@@ -560,10 +559,6 @@
        "Día 4"
       ],
       [
-       "Drenaje linfático manual facial (con terapeuta autorizado por el consultorio)",
-       "Día 7 — 10 sesiones, 2 a 3 por semana"
-      ],
-      [
        "Manejar",
        "Día 8, sin analgésicos que den sueño"
       ],
@@ -654,7 +649,7 @@
       "Inflamación ligeramente distinta entre un lado y otro, siempre que sea blanda y sin dolor intenso.",
       "Sensación de tirantez en rostro y cuello durante 4 a 6 semanas.",
       "Adormecimiento de mejillas, orejas y cuello. Se recupera poco a poco entre 3 y 12 meses.",
-      "Zonas endurecidas o con pequeños bordes bajo la piel. Se suavizan en 2 a 3 meses con el drenaje linfático.",
+      "Zonas endurecidas o con pequeños bordes bajo la piel. Se suavizan solas en 2 a 3 meses.",
       "Sonrisa o movimiento de un lado del labio o la frente algo más débil en los primeros días. Suele ser temporal y recuperarse sola; avíselo al Dr. Soto en su siguiente cita.",
       "Caída de cabello cerca de las incisiones durante 2 a 3 meses; vuelve a crecer.",
       "Cambios de ánimo (tristeza o impaciencia) en las primeras 2 semanas, mientras baja la inflamación.",
@@ -743,7 +738,7 @@
      ]
     }
    ],
-   "version": "6c010542",
+   "version": "6cf4d41d",
    "preguntas": [
     {
      "id": "tubo",
@@ -11449,7 +11444,7 @@
    "version": "cb41c7a5"
   }
  ],
- "version": "6b6209381774539b",
+ "version": "3899fd76ac300a89",
  "generado": "2026-11-29",
  "contacto": {
   "whatsapp_seguimiento": "55 7215 5958"

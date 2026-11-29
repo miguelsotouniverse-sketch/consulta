@@ -4208,6 +4208,12 @@ function calculaCaprini(){
   var marcados = (VALORES['caprini_factores'] || '').split(' · ').filter(Boolean);
   if (!marcados.length){
     delete VALORES['caprini_total']; delete VALORES['caprini_riesgo'];
+    /* Si lo que había en profilaxis era una propuesta nuestra, se va con el
+       puntaje: una conducta sin puntaje que la sostenga queda huérfana en el
+       papel. Lo que el médico escribió a mano se queda. */
+    if (CAPRINI.some(function(n){
+          return n.conducta === (VALORES['caprini_profilaxis'] || '').trim();
+        })) delete VALORES['caprini_profilaxis'];
     muestraCaprini(null, null);
     return;
   }
@@ -4216,7 +4222,24 @@ function calculaCaprini(){
   var nivel = CAPRINI.filter(function(n){ return total <= n.max; })[0];
   VALORES['caprini_total']  = String(total);
   VALORES['caprini_riesgo'] = nivel.riesgo;
-  ['caprini_total','caprini_riesgo'].forEach(function(id){
+
+  /* LA PROFILAXIS TAMBIÉN SE PROPONE, no sólo se enseña (29-nov-2026).
+
+     Las dosis llevaban meses escritas en la conducta de cada nivel, pero sólo
+     salían en el recuadro de la pantalla: el campo que SÍ se imprime quedaba
+     vacío, así que el documento acababa diciendo el puntaje y el riesgo y
+     callando qué hacer con ellos. Es el renglón que lee quien recibe a la
+     paciente en quirófano.
+
+     Se propone, no se impone: si el médico ya escribió algo propio, no se le
+     pisa. Sólo se reescribe cuando el campo está vacío o cuando trae la
+     conducta de otro nivel —es decir, la que esta misma función propuso antes
+     de que cambiara el puntaje—. */
+  var yaEscrito = (VALORES['caprini_profilaxis'] || '').trim();
+  var propuesto = CAPRINI.some(function(n){ return n.conducta === yaEscrito; });
+  if (!yaEscrito || propuesto) VALORES['caprini_profilaxis'] = nivel.conducta;
+
+  ['caprini_total','caprini_riesgo','caprini_profilaxis'].forEach(function(id){
     var el = document.querySelector('[data-campo="' + id + '"]');
     if (el && 'value' in el) el.value = VALORES[id];
   });
