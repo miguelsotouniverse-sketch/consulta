@@ -58,7 +58,7 @@ function solarDe(id){
 /* «cierre» si el papel espera a que la piel cierre; «mañana» si arranca al
    día siguiente. Lo que se compara es esto, no las palabras. */
 function arranque(t){
-  if (/completamente cerrada/i.test(t)) return 'cierre';
+  if (/D[ÍI]A 15|día 15/i.test(t)) return 'día 15';
   if (/desde mañana|día siguiente al tratamiento/i.test(t)) return 'mañana';
   return 'sin arranque';
 }
@@ -93,21 +93,35 @@ TODOS.forEach(id => {
 });
 
 /* ---- 3. la espera al cierre, donde debe y sólo donde debe ---- */
+/* El 29-nov-2026 el médico cambió la regla: «no puede ser adivinanza. Se
+   utiliza protector solar a partir del día 15». Lo que se defiende ahora es
+   que la fecha esté, y que no vuelva la frase que obligaba a la paciente a
+   juzgar si su piel ya había cerrado. */
 ABIERTA.forEach(id => {
-  revisa(id + ': la hoja espera al cierre de la piel, que ahí sí se abre',
-    /completamente cerrada/i.test(textoHoja(id)), '');
+  revisa(id + ': LA HOJA DA UNA FECHA, NO UNA ADIVINANZA',
+    /DÍA 15/.test(textoHoja(id)), 'volvió el «cuando la piel cierre»');
   const s = solarDe(id)[0];
-  revisa(id + ': la receta también espera al cierre',
-    !!s && /completamente cerrada/i.test(s.indicacion || ''),
-    s ? s.indicacion : '');
-  revisa(id + ': y mientras tanto manda sombra y gorra, no protector',
+  revisa(id + ': la receta dice la misma fecha',
+    !!s && /DÍA 15/.test(s.indicacion || ''), s ? s.indicacion : '');
+  revisa(id + ': y antes del día 15 manda sombra y gorra, no protector',
     !!s && /sombra y gorra/i.test(s.indicacion || ''), '');
+  /* Se mira SÓLO el renglón del protector: «completamente cerradas» sigue
+     siendo correcto en otros renglones —el maquillaje sobre las heridas de
+     los párpados, por ejemplo— y no hay que borrarlo de ahí. */
+  const renSolar = (H[id].bloques || []).filter(b => b.t === 'ul')
+    .reduce((a, b) => a.concat(b.x), [])
+    .filter(y => /^Protector solar/.test(y));
+  revisa(id + ': el renglón del protector ya no habla de cierre',
+    renSolar.length === 1 && !/completamente cerrada/i.test(renSolar[0]),
+    renSolar.join(' | ').slice(0, 120));
 });
 
 CERRADA.forEach(id => {
   revisa(id.toUpperCase() + ': LA HOJA NO ESPERA UN CIERRE QUE NO EXISTE',
     !/completamente cerrada/i.test(textoHoja(id)),
     'la piel no se abre en este tratamiento');
+  revisa(id + ': y tampoco espera al día 15, que es del láser ablativo',
+    !/DÍA 15/.test(textoHoja(id)), '');
   const s = solarDe(id)[0];
   revisa(id.toUpperCase() + ': LA RECETA TAMPOCO',
     !!s && !/completamente cerrada/i.test(s.indicacion || ''),
