@@ -1225,6 +1225,250 @@ var DOCUMENTOS = [
         (h ? ', con ingreso a la unidad a las ' + menosHoras_(h, INGRESO_ANTES) + ' h,' : ',') +
         ' y durante su recuperación inmediata, por lo que necesita ausentarse ' +
         'de sus actividades ese día.';
+    } },
+
+  /* ==========================================================================
+     LOS NUEVE FORMATOS DE LA NOM-004 QUE FALTABAN  (29-nov-2026)
+
+     Ocho de ellos son para el día que algo sale del cauce ordinario: una
+     paciente que se va contra opinión médica, un tejido que hay que mandar a
+     patología, un expediente que un abogado pide por escrito. Ese es justo el
+     día en que improvisar un documento sale caro.
+
+     El noveno, el RESUMEN CLÍNICO, es de uso diario y se venía supliendo con
+     la nota médica de texto libre. La diferencia es que la norma le fija un
+     contenido mínimo y la nota libre no obliga a nada: un resumen sin
+     pronóstico o sin estudios no le sirve al médico de la institución que
+     tiene que resolver la incapacidad, y la paciente regresa.
+
+     Todos declaran su lista de campos por nombre. Es a propósito: así se ve
+     de un vistazo qué sale impreso en cada uno, y un campo nuevo del
+     Diccionario no se cuela en un documento que la paciente firma.
+     ========================================================================== */
+
+  { id:'resumen_clinico',    nombre:'Resumen clínico',         grupo:'firma',
+    icono:'expediente', dictado:true, firmaDigital:true,
+    etiquetas:['Resumen clínico'],
+    campos:['res_destinatario', 'res_periodo',
+            'proc_nombre', 'proc_fecha',
+            'pa_evolucion', 'diagnosticos', 'plan_tratamiento',
+            'evolucion_cuadro', 'estudios_resultados', 'pronostico',
+            'res_reposo', 'res_reposo_dias', 'res_reposo_del',
+            'res_reposo_al'],
+    aviso:'<b>Éste es el documento de la incapacidad.</b> La licencia la ' +
+          'expide el médico del IMSS o del ISSSTE, no el consultorio; lo que ' +
+          'la paciente lleva para que allá se la resuelvan es este resumen. ' +
+          'La NOM-004 le exige como mínimo <b>padecimiento, diagnósticos, ' +
+          'tratamiento, evolución, pronóstico y estudios</b> — los seis están ' +
+          'abajo. Si indica reposo, ponga los días <b>y entre qué fechas</b>: ' +
+          'sin fechas el médico de la institución no tiene con qué resolver.',
+    tituloImpreso:function(){ return 'Resumen clínico'; },
+    preambulo:function(){
+      var a = txt('res_destinatario');
+      var p = txt('res_periodo');
+      return (a ? a : 'A quien corresponda') + ': por este medio hago constar ' +
+        'que la paciente arriba identificada ha recibido atención médica en ' +
+        'este consultorio' + (p ? ', ' + p.toLowerCase() : '') + ', y expido ' +
+        'el presente resumen clínico a su petición, para los fines que a ella ' +
+        'convengan. Quedo a sus órdenes en los datos del encabezado para ' +
+        'cualquier aclaración.';
+    } },
+
+  { id:'ci_consultorio',     nombre:'CI procedimiento en consultorio', grupo:'firma',
+    icono:'jeringa', dictado:true,
+    etiquetas:['CI de consultorio'],
+    campos:['proc_nombre', 'diagnosticos', 'proc_anestesia', 'cic_sesiones',
+            'ci_beneficios', 'ci_riesgos_particulares', 'ci_alternativas',
+            'cic_cuidados',
+            'representante_nombre', 'representante_parentesco',
+            'ci_testigo1', 'ci_testigo2'],
+    aviso:'Para lo que se hace <b>fuera de quirófano</b> y no es toxina ni ' +
+          'relleno: láser, Morpheus8, endolifting, infiltración de ' +
+          'cicatrices, bioestimuladores. Los de toxina y rellenos siguen ' +
+          'siendo los suyos.',
+    preambulo:function(){
+      var s = txt('cic_sesiones');
+      return 'Manifiesto que el Dr. Miguel Ángel Soto Miranda me explicó, en ' +
+        'lenguaje que comprendí, en qué consiste el procedimiento que se me ' +
+        'va a realizar en el consultorio, para qué sirve, qué resultados ' +
+        'puedo esperar y cuáles no, qué riesgos tiene y qué alternativas ' +
+        'existen, incluida la de no hacerme nada. ' +
+        (s ? 'Entiendo que el tratamiento está previsto en ' + s.toLowerCase() +
+             ' y que el resultado depende de completarlo. ' : '') +
+        'Pregunté lo que quise y mis preguntas fueron respondidas. Sé que ' +
+        'puedo retirar este consentimiento en cualquier momento antes de que ' +
+        'el procedimiento inicie, sin que eso afecte mi atención.';
+    } },
+
+  { id:'nota_interconsulta', nombre:'Nota de interconsulta',   grupo:'captura',
+    icono:'expediente', dictado:true,
+    etiquetas:['Interconsulta'],
+    campos:['ic_especialidad', 'ic_medico', 'ic_motivo',
+            'diagnosticos', 'app_cronicos', 'app_medicamentos_actuales',
+            'app_alergicos', 'estudios_resultados',
+            'ic_plan_estudios', 'ic_sugerencias'],
+    aviso:'La NOM-004 (6.3) le pide a esta nota <b>criterios diagnósticos, ' +
+          'plan de estudios y sugerencias diagnósticas y de tratamiento</b>. ' +
+          'Las sugerencias se llenan al recibir la respuesta del ' +
+          'especialista; mientras tanto el renglón puede quedarse vacío.',
+    preambulo:function(){
+      var esp = txt('ic_especialidad');
+      var med = txt('ic_medico');
+      return (med ? med : 'A quien corresponda') +
+        (esp ? ', ' + esp.toLowerCase() : '') +
+        ': solicito su valoración de la paciente arriba identificada, por lo ' +
+        'que a continuación se expone. Agradeceré me haga llegar su opinión ' +
+        'por escrito a los datos del encabezado.';
+    } },
+
+  { id:'nota_referencia',    nombre:'Referencia y traslado',   grupo:'captura',
+    icono:'pulso', dictado:true,
+    etiquetas:['Referencia y traslado'],
+    /* El orden es el de quien RECIBE a la paciente, que lee de arriba hacia
+       abajo con prisa: a dónde va y por qué, qué tiene, cómo está ahorita,
+       qué se le puso ya —esto es lo que evita que le repitan una dosis—, y
+       al final cómo viaja y con quién. */
+    campos:['ref_establecimiento', 'ref_medico', 'ref_motivo',
+            'diagnosticos', 'evolucion_cuadro',
+            'sv_ta', 'sv_fc', 'sv_fr', 'sv_temp', 'sv_sato2',
+            'app_alergicos', 'ref_terapeutica',
+            'ref_medio', 'ref_acompana',
+            'urgencia_nombre', 'urgencia_telefono'],
+    aviso:'<b>La terapéutica empleada no es opcional.</b> Quien la recibe no ' +
+          'puede repetir a ciegas lo que usted ya le puso: escriba qué, ' +
+          'cuánto y a qué hora. La NOM-004 (6.4) la exige junto con el motivo ' +
+          'del envío y la impresión diagnóstica.',
+    preambulo:function(){
+      var e2 = txt('ref_establecimiento');
+      var m = txt('ref_medico');
+      return (m ? m : 'Al médico que recibe') +
+        (e2 ? ', de ' + e2 : '') + ': envío a su valoración y atención a la ' +
+        'paciente arriba identificada, con el resumen de su estado que se ' +
+        'detalla. Quedo localizable en los datos del encabezado para ampliar ' +
+        'cualquier punto.';
+    } },
+
+  { id:'servicios_auxiliares', nombre:'Servicios auxiliares',  grupo:'firma',
+    icono:'gota', dictado:true, firmaDigital:true,
+    etiquetas:['Servicios auxiliares'],
+    /* La que de verdad faltaba es PATOLOGÍA. Lo que se extirpa se manda a
+       estudio histopatológico, y hasta hoy no había con qué mandarlo ni
+       dónde asentar el resultado cuando regresa. Las solicitudes de
+       laboratorio y de gabinete siguen siendo documentos aparte. */
+    campos:['aux_tipo', 'aux_estudio', 'aux_muestra', 'aux_problema',
+            'diagnosticos', 'proc_nombre', 'proc_fecha',
+            'estudios_resultados'],
+    aviso:'Para <b>patología, citología, cultivos</b> y cualquier estudio que ' +
+          'no sea laboratorio preoperatorio ni gabinete, que tienen su propia ' +
+          'solicitud. Al describir la pieza diga <b>cómo viene marcada y en ' +
+          'qué está fijada</b>: una pieza sin orientación no se puede ' +
+          'informar por lados. El resultado se asienta aquí mismo cuando ' +
+          'regresa.',
+    preambulo:function(){
+      var t = txt('aux_tipo');
+      return 'Solicito a quien corresponda la realización del ' +
+        (t ? t.toLowerCase() : 'estudio') + ' que se detalla, en la muestra ' +
+        'obtenida de la paciente arriba identificada. Agradeceré entregar el ' +
+        'informe por escrito y remitir copia a este consultorio' +
+        (CONSTANTES['seg_telefono'] ? ', al ' + CONSTANTES['seg_telefono'] : '') +
+        '.';
+    } },
+
+  { id:'registro_fotografico', nombre:'Registro fotográfico clínico', grupo:'captura',
+    icono:'camara', dictado:false,
+    /* La etiqueta lleva «clínico» a propósito. «Registro fotográfico», a
+       secas, ya es la etiqueta del Consentimiento de imagen, que saca sus
+       campos de la columna del Diccionario: sin el apellido, estos campos se
+       habrían colado dentro del documento que firma la paciente. */
+    etiquetas:['Registro fotográfico clínico'],
+    campos:['foto_etapa', 'foto_regiones', 'foto_numero',
+            'proc_nombre', 'proc_fecha',
+            'foto_consentimiento', 'imagen_usos', 'foto_resguardo'],
+    aviso:'Esto es el <b>registro</b>, no el consentimiento: el ' +
+          'consentimiento de imagen es otro documento y va firmado por la ' +
+          'paciente. Lo que hace que una foto clínica sea parte del ' +
+          'expediente y no un archivo suelto en un teléfono es que conste ' +
+          'qué se fotografió, en qué etapa y dónde quedó resguardada.',
+    preambulo:function(){
+      var et = txt('foto_etapa');
+      return 'Se asienta el registro fotográfico clínico' +
+        (et ? ' en etapa ' + et.toLowerCase() : '') + ' de la paciente arriba ' +
+        'identificada, practicado como parte de su atención médica y ' +
+        'resguardado conforme se detalla.';
+    } },
+
+  { id:'egreso_voluntario',  nombre:'Egreso voluntario y negativa', grupo:'firma',
+    icono:'escudo', dictado:true,
+    etiquetas:['Egreso voluntario'],
+    campos:['egr_tipo', 'diagnosticos', 'egr_indicado', 'egr_riesgos',
+            'egr_motivo', 'egr_puerta_abierta',
+            'representante_nombre', 'representante_parentesco',
+            'ci_testigo1', 'ci_testigo2'],
+    aviso:'<b>Este documento vale por los riesgos que consta que se ' +
+          'explicaron, no por la firma.</b> Escríbalos concretos y en lenguaje ' +
+          'que ella entendió. Van dos testigos (NOM-004 10.2). Y deje dicho ' +
+          'que puede volver: una negativa de hoy no cierra la puerta, y que ' +
+          'conste por escrito es lo que hace que regresen.',
+    preambulo:function(){
+      var t = txt('egr_tipo');
+      return 'Manifiesto que el Dr. Miguel Ángel Soto Miranda me explicó, en ' +
+        'lenguaje que comprendí, lo que me indicó y las razones médicas por ' +
+        'las que me lo indicó, así como los riesgos a los que me expongo al ' +
+        'no seguirlo, que se detallan a continuación. Aun así decido, por mi ' +
+        'propia voluntad y bajo mi responsabilidad, ' +
+        (/negativa/i.test(t) ? 'no aceptar lo indicado'
+                             : 'no continuar bajo su atención en este momento') +
+        '. Firmo libremente y en presencia de dos testigos.';
+    } },
+
+  { id:'notificacion_mp',    nombre:'Notificación al Ministerio Público', grupo:'firma',
+    icono:'firma', dictado:true,
+    etiquetas:['Ministerio Público'],
+    /* El médico describe; no califica el hecho ni presume quién lo cometió.
+       Por eso los hechos van como ELLA los refiere y las lesiones como una
+       descripción física —sitio, forma, tamaño—, sin adjetivar la causa. */
+    campos:['mp_agencia', 'mp_hechos', 'mp_lesiones', 'ef_regional',
+            'diagnosticos', 'mp_atencion',
+            'mp_hora_aviso', 'mp_quien_recibe'],
+    aviso:'Obligación del artículo 10.3 de la NOM-004 cuando se atiende una ' +
+          'lesión que pudiera ser consecuencia de un hecho delictivo. ' +
+          '<b>Describa, no califique:</b> los hechos como la paciente los ' +
+          'refiere, y las lesiones por sitio, forma y tamaño. Determinar si ' +
+          'hubo delito y quién lo cometió no le toca al médico.',
+    preambulo:function(){
+      var ag = txt('mp_agencia');
+      var h = txt('mp_hora_aviso');
+      return 'C. Agente del Ministerio Público' + (ag ? ' de ' + ag : '') +
+        ': en cumplimiento de lo dispuesto por la Norma Oficial Mexicana ' +
+        'NOM-004-SSA3-2012, numeral 10.3, hago de su conocimiento la atención ' +
+        'médica otorgada a la persona arriba identificada, por lesiones que ' +
+        'pudieran ser consecuencia de un hecho probablemente delictivo' +
+        (h ? ', aviso que se dio a las ' + h + ' h' : '') + '. Lo que sigue es ' +
+        'la descripción de lo observado y de la atención prestada; la ' +
+        'calificación de los hechos corresponde a esa autoridad.';
+    } },
+
+  { id:'acceso_expediente',  nombre:'Acceso al expediente',    grupo:'firma',
+    icono:'identidad', dictado:false,
+    etiquetas:['Acceso al expediente'],
+    campos:['acc_solicitante', 'acc_caracter', 'acc_identificacion',
+            'acc_documentos', 'acc_forma_entrega', 'acc_fecha_entrega',
+            'acc_recibe'],
+    aviso:'El expediente se entrega <b>a la paciente, a su representante ' +
+          'legal o a la autoridad</b> (NOM-004 5.5). A nadie más, aunque ' +
+          'insista y aunque sea de la familia. Sin acreditar identidad no se ' +
+          'entrega: ese renglón es el que la protege a ella. La vía ordinaria ' +
+          'es el resumen clínico.',
+    preambulo:function(){
+      var q = txt('acc_solicitante');
+      var c = txt('acc_caracter');
+      return 'Se deja constancia de la solicitud de acceso al expediente ' +
+        'clínico de la paciente arriba identificada, presentada por ' +
+        (q || '_____________________') +
+        (c ? ', en su carácter de ' + c.toLowerCase() : '') + ', quien ' +
+        'acreditó su identidad en los términos que se detallan. La entrega se ' +
+        'realiza conforme a la Norma Oficial Mexicana NOM-004-SSA3-2012, ' +
+        'numeral 5.5.';
     } }
 ];
 
