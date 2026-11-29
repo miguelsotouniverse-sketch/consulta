@@ -190,18 +190,32 @@ revisa('y ahí la casilla sí aparece', r.gabineteCasillaVisible, '');
 revisa('en la receta también', r.recetaCasillaVisible, '');
 revisa('ningún documento del expediente permite firma digital',
   r.expedienteSinFirma.length === 0, r.expedienteSinFirma.join(', '));
-/* Seis, y cada uno sale del consultorio en digital: las dos recetas, la
+/* Ocho, y cada uno sale del consultorio en digital: las dos recetas, la
    solicitud de gabinete, la orden y la constancia que se mandan por correo,
-   y —desde el 28-nov-2026, a petición expresa del médico— la nota médica de
-   texto libre, que nació de una constancia para un trámite y se manda igual.
-   Si algún día son siete, que sea a propósito y no por descuido. */
+   —desde el 28-nov-2026, a petición expresa del médico— la nota médica de
+   texto libre, que nació de una constancia para un trámite y se manda igual,
+   y —desde el 29-nov-2026, con los nueve formatos de la NOM-004— el resumen
+   clínico y la solicitud de servicios auxiliares, que viajan por correo a la
+   institución y al laboratorio de patología.
+
+   Los otros siete formatos nuevos NO están aquí, y es a propósito: la
+   interconsulta, la referencia y el registro fotográfico son notas del
+   expediente, y el consentimiento de consultorio, el egreso voluntario, la
+   notificación al Ministerio Público y el acuse del expediente llevan firma
+   de la paciente o de testigos sobre el papel. La regla no se movió.
+
+   Si algún día son nueve, que sea a propósito y no por descuido. */
+const DEBEN_LLEVARLA = ['receta', 'receta_post', 'estudios_gabinete',
+  'orden_internamiento', 'constancia_acompanante', 'nota_libre',
+  'resumen_clinico', 'servicios_auxiliares'];
 revisa('la lista de los que sí es corta y explícita',
-  r.conFirma.length === 6 &&
-  r.conFirma.indexOf('receta') >= 0 && r.conFirma.indexOf('receta_post') >= 0 &&
-  r.conFirma.indexOf('estudios_gabinete') >= 0 &&
-  r.conFirma.indexOf('orden_internamiento') >= 0 &&
-  r.conFirma.indexOf('constancia_acompanante') >= 0 &&
-  r.conFirma.indexOf('nota_libre') >= 0,
+  r.conFirma.length === DEBEN_LLEVARLA.length &&
+  DEBEN_LLEVARLA.every(id => r.conFirma.indexOf(id) >= 0),
+  r.conFirma.join(', '));
+revisa('y los formatos nuevos que se firman a mano no se colaron en ella',
+  !['ci_consultorio', 'egreso_voluntario', 'notificacion_mp',
+    'acceso_expediente', 'nota_interconsulta', 'nota_referencia',
+    'registro_fotografico'].some(id => r.conFirma.indexOf(id) >= 0),
   r.conFirma.join(', '));
 
 await nav.close();
