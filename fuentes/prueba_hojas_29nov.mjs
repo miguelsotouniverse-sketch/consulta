@@ -59,7 +59,9 @@ const NUEVAS = ['mamoplastia_aumento', 'reduccion_mamaria',
                 'lipotransferencia_gluteos', 'cellfina',
                 'infiltracion_cicatrices'];
 
-revisa('el catálogo llega a 30 hojas', ind.hojas.length === 30,
+/* El catálogo sólo crece. El piso se sube a mano cada vez que entra una hoja
+   nueva, para que una hoja que desaparezca sin que nadie lo note rompa aquí. */
+revisa('el catálogo no baja de 34 hojas', ind.hojas.length >= 34,
   String(ind.hojas.length));
 for (const id of NUEVAS) revisa('existe la hoja «' + id + '»', !!H[id], '');
 
