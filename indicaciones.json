@@ -2987,6 +2987,370 @@
    ]
   },
   {
+   "id": "rino_blefaro",
+   "titulo": "Recomendaciones postoperatorias — Rinoplastia y blefaroplastia",
+   "nombre": "Rinoplastia + blefaroplastia",
+   "entrada": "Su recuperación forma parte del resultado. Estas indicaciones son generales; si alguna difiere de lo que el Dr. Soto le indicó en persona, siga siempre la indicación personal.",
+   "coincide": [],
+   "preguntas": [
+    {
+     "id": "tubo",
+     "etiqueta": "La anestesia fue con tubo o mascarilla laríngea",
+     "tipo": "sino",
+     "obligatoria": true,
+     "enPie": true,
+     "pieSi": "anestesia general con vía aérea instrumentada",
+     "pieNo": "sin vía aérea instrumentada",
+     "ayuda": "Decide si se imprime la sección de molestia de garganta y si la receta lleva el spray. Con sedación sin tubo ni mascarilla, esa molestia no aplica y el texto sobraría."
+    }
+   ],
+   "bloques": [
+    {
+     "t": "h2",
+     "x": "Datos del procedimiento"
+    },
+    {
+     "t": "tabla",
+     "cols": [
+      "Campo",
+      "Dato"
+     ],
+     "x": [
+      [
+       "Procedimiento",
+       "Rinoplastia ultrasónica y blefaroplastia"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Primeras 72 horas"
+    },
+    {
+     "t": "p",
+     "x": "Cabeza elevada, frío sobre los ojos —nunca sobre la nariz— y no apoyar ni golpear nada sobre la nariz son las tres medidas más importantes de los primeros días."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Cabeza elevada a 30–45° día y noche (dos o tres almohadas o un respaldo), durante 1–2 semanas. Duerma boca arriba; no de lado ni boca abajo.",
+      "Compresas frías sobre los ojos y las mejillas, NUNCA sobre la nariz ni sobre la férula: gasas humedecidas en agua fría o chícharos congelados envueltos en una tela delgada, 15 minutos cada hora mientras esté despierta, los primeros 3 días. No apoye el peso de la compresa; sólo déjela descansar sobre los párpados.",
+      "Respiración por la boca: es normal tener la nariz tapada. Tenga agua a la mano y bálsamo para los labios.",
+      "Gasa bajo la nariz (bigotera): cámbiela cuando se manche. Es normal que escurra un poco de sangre los primeros 2–3 días.",
+      "No se suene la nariz ni introduzca hisopos o dedos en las fosas nasales.",
+      "Estornudar con la boca abierta, para que el aire no salga con fuerza por la nariz.",
+      "No agacharse con la cabeza por debajo del corazón ni hacer esfuerzos (cargar, pujar).",
+      "Caminar dentro de casa varias veces al día, acompañado(a) las primeras 24 horas.",
+      "No se frote ni se talle los ojos.",
+      "Reposo visual: evite leer, pantallas y televisión por periodos largos los primeros 2–3 días; cansan la vista y resecan el ojo. Descanse los ojos cerrados con frecuencia."
+     ]
+    },
+    {
+     "t": "h2",
+     "x": "Sus dos medicamentos para la presión"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Su receta incluye DOS medicamentos para la presión: amlodipino y metoprolol. No son opcionales y no se toman «si la siente alta»: se toman a sus horas los 10 días completos, aunque su presión salga normal. Mantenerla baja y estable es lo que evita que se acumule sangre bajo la piel.",
+      "El amlodipino empieza la mañana anterior a su cirugía.",
+      "El metoprolol empieza el día de su alta.",
+      "Mídase la presión como dice el apartado de aquí abajo y anote cada cifra. Los dos medicamentos se manejan con esos números, no con cómo se siente.",
+      "SI LA CIFRA DE ARRIBA BAJA DE 90: suspenda primero el metoprolol y siga con el amlodipino. Si en la siguiente toma sigue por debajo de 90, suspenda también el amlodipino. En los dos casos avísenos el mismo día.",
+      "SI LA CIFRA DE ARRIBA SE MANTIENE ARRIBA DE 130 a pesar de los dos: coloque una tableta de captopril 25 mg debajo de la lengua —viene en su receta, para eso es— y vuelva a medirse a los 30 minutos. Puede repetirla una sola vez. Si después de la segunda sigue alta, llámenos.",
+      "Si tiene mareo al ponerse de pie, levántese despacio y en dos tiempos. Si se marea estando acostada, se siente muy débil o nota el corazón muy lento, llámenos."
+     ]
+    },
+    {
+     "t": "h2",
+     "x": "Toma de presión arterial en casa (días 1 a 10)"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Mida su presión con un baumanómetro digital cada 2 horas mientras esté despierta, sentada y después de 5 minutos de reposo.",
+      "Anote cada medición (fecha, hora y cifras).",
+      "Reporte de inmediato por WhatsApp al 55 7215 5958 —seguimiento postoperatorio— si la presión sistólica (el número de arriba) es mayor de 130 o menor de 90 mmHg."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Férula, nariz, ojos y heridas"
+    },
+    {
+     "t": "p",
+     "x": "La férula protege la nueva forma de la nariz: no la moje, no la mueva y no la retire usted. Las heridas de los párpados se mantienen limpias y secas, y los ojos protegidos del sol, el polvo y el viento."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Férula y cintas: manténgalas secas. Si una orilla se despega, no la jale ni la vuelva a pegar; llámenos.",
+      "Baño: puede bañarse a partir de las 24–48 horas, con la cabeza fuera del chorro. Lave el cabello con la cabeza hacia atrás, como en la estética, para no mojar la férula.",
+      "Cara: lávela con una toallita húmeda evitando la nariz; seque a toques.",
+      "Orillas de las fosas nasales: retire las costras de la entrada con un hisopo humedecido en agua, solo en la parte visible, sin introducirlo.",
+      "Herida de la columela (si se le hizo): manténgala limpia y seca. No aplique cremas, pomadas, alcohol ni remedios caseros salvo indicación.",
+      "Presión sobre la nariz: nada de cubrebocas apretados, antifaces para dormir ni cargar a niños o mascotas que puedan golpearle la cara.",
+      "Después de retirar la férula: toque la nariz con suavidad; no la masajee ni la apriete salvo indicación.",
+      "Limpieza: retire con suavidad las costras o secreciones de las heridas con un hisopo o gasa humedecida en solución salina, sin tallar.",
+      "Maquillaje en los ojos (sombras, delineador, rímel) y pestañas postizas: no los use durante 2 semanas, ni sobre las heridas hasta que estén completamente cerradas.",
+      "ANTEOJOS Y LENTES DE CONTACTO. Nada debe apoyarse sobre su nariz durante 6 semanas, y los lentes de contacto no se usan durante las 2 primeras. Esas dos semanas son las difíciles: si necesita sus anteojos de graduación, péguelos con cinta a la frente o use un soporte de frente, de modo que el armazón no toque la nariz en ningún momento. A partir de la semana 2 ya puede usar lentes de contacto, y los anteojos vuelven a apoyarse en la nariz a partir de la semana 6.",
+      "Lentes oscuros al salir: protegen los ojos del sol, el viento y el polvo, pero tampoco se apoyan en la nariz las primeras 6 semanas — péguelos a la frente igual que los de graduación, o use una gorra de ala ancha mientras tanto.",
+      "Sol: la piel de la nariz y las cicatrices de los párpados se manchan con facilidad. Gorra y protector FPS 50 durante 6 meses, todos los días."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Alimentación e hidratación"
+    },
+    {
+     "t": "p",
+     "x": "Coma alimentos blandos y tibios la primera semana y reduzca la sal: la sal hincha los párpados y retrasa que baje la inflamación de la nariz."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Primera semana: alimentos blandos que no requieran masticar mucho ni abrir mucho la boca (purés, caldos, huevo, pescado, pasta). Evite alimentos duros como manzana entera, elote o carne dura.",
+      "Temperatura: tibia o fría; evite bebidas y comidas muy calientes los primeros 3 días.",
+      "Líquidos: 2 litros al día de agua natural. Con la nariz tapada la boca se reseca más.",
+      "Sal: reduzca embutidos, enlatados, comida rápida, botanas y salsas; favorecen que los párpados se hinchen, sobre todo por la mañana.",
+      "Picante: evitarlo la primera semana; congestiona la nariz.",
+      "Estreñimiento: coma fibra (fruta, verdura, avena); pujar aumenta la presión en la cara.",
+      "Alcohol: ninguno por al menos 2 semanas.",
+      "Tabaco y vapeador: ninguno por al menos 4 semanas; retrasan la cicatrización y el humo irrita la nariz.",
+      "Proteína en cada comida (pollo, pescado, huevo, leguminosas, lácteos): favorece la cicatrización."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Calendario de actividades"
+    },
+    {
+     "t": "p",
+     "x": "La mayoría de los pacientes vuelve a trabajo de oficina en 7–10 días y al ejercicio completo a las 4–6 semanas, que es el plazo de la nariz."
+    },
+    {
+     "t": "tabla",
+     "cols": [
+      "Actividad",
+      "A partir de",
+      "Nota"
+     ],
+     "x": [
+      [
+       "Caminar dentro de casa",
+       "Día 0",
+       "Varias veces al día"
+      ],
+      [
+       "Leer, pantallas, televisión",
+       "Día 3",
+       "En periodos cortos, con descansos"
+      ],
+      [
+       "Trabajo de escritorio / home office",
+       "Día 7–10",
+       "Descansos frecuentes para los ojos"
+      ],
+      [
+       "Manejar",
+       "Día 7–10",
+       "Cuando vea con claridad y sin inflamación de párpados que lo limite"
+      ],
+      [
+       "Viaje en avión",
+       "Semana 2",
+       "Avísenos antes; la presión de cabina puede congestionar"
+      ],
+      [
+       "Ejercicio ligero (caminata)",
+       "Semana 2",
+       "Sin agacharse ni cargar"
+      ],
+      [
+       "Dormir de lado",
+       "Semana 2",
+       ""
+      ],
+      [
+       "Lentes de contacto",
+       "Semana 2",
+       "No antes; vea el apartado de anteojos"
+      ],
+      [
+       "Maquillaje en los ojos",
+       "Semana 2",
+       "Con heridas completamente cerradas"
+      ],
+      [
+       "Sol directo",
+       "Semana 4",
+       "Siempre con gorra y FPS 50"
+      ],
+      [
+       "Ejercicio completo (pesas, correr, yoga invertido)",
+       "Semana 4–6",
+       ""
+      ],
+      [
+       "Nadar, alberca, mar",
+       "Semana 4–6",
+       "Con las heridas de los párpados completamente cerradas"
+      ],
+      [
+       "Anteojos apoyados en la nariz",
+       "Semana 6",
+       "Antes de eso, pegados a la frente o con soporte"
+      ],
+      [
+       "Dormir boca abajo",
+       "Semana 6",
+       ""
+      ],
+      [
+       "Tratamientos faciales, depilación o láser; tinte o extensiones de pestañas",
+       "Semana 6–8",
+       "Sólo con autorización"
+      ],
+      [
+       "Deportes de contacto o con pelota",
+       "Semana 8–12",
+       "Riesgo de golpe en la nariz"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Qué es normal"
+    },
+    {
+     "t": "p",
+     "x": "Los moretones y la inflamación de los párpados bajan en 2–3 semanas. La nariz tarda más: la mayor parte de su inflamación baja en 3 meses, y la punta termina de definirse entre los 12 y 18 meses."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Nariz tapada las primeras 1–2 semanas, y congestión intermitente durante semanas después.",
+      "Escurrimiento de moco con un poco de sangre los primeros 2–3 días.",
+      "Moretones e inflamación alrededor de los ojos, los párpados y a veces las mejillas, mayores entre el día 2 y el 3 y más marcados por la mañana. Los moretones cambian de morado a verde y amarillo, y desaparecen en 2 a 3 semanas.",
+      "Mancha roja en lo blanco del ojo: no afecta la visión y desaparece en 2–3 semanas.",
+      "Nariz más ancha o gruesa al retirar la férula, y más inflamada por la mañana. Es inflamación y baja poco a poco.",
+      "Punta dura y adormecida, y a veces el labio superior. La sensibilidad regresa en semanas a meses.",
+      "Dificultad para sonreír con naturalidad las primeras semanas.",
+      "Piel grasosa o con granitos en la nariz al retirar la férula.",
+      "Olfato disminuido mientras la nariz está congestionada.",
+      "Dolor leve: tirantez y ardor en los párpados, y presión en la nariz. Mejora de forma clara a partir del día 2–3.",
+      "Ojo seco o lagrimeo, ardor y sensación de arenilla las primeras semanas.",
+      "Visión un poco borrosa los primeros días por la inflamación; mejora al parpadear.",
+      "Dificultad para cerrar los ojos por completo los primeros días, sobre todo al dormir. Mejora conforme baja la inflamación.",
+      "Adormecimiento o tirantez de los párpados, que mejora en semanas.",
+      "Asimetría leve entre un ojo y otro mientras baja la inflamación.",
+      "Cicatrices rosadas los primeros meses; se aclaran y quedan escondidas en el pliegue del párpado o bajo las pestañas."
+     ]
+    },
+    {
+     "t": "h2",
+     "x": "Molestia de garganta",
+     "si": {
+      "tubo": true
+     }
+    },
+    {
+     "t": "p",
+     "x": "Durante la anestesia se coloca un tubo o una mascarilla en la vía aérea para que usted respire. Es normal que los 2 o 3 días siguientes sienta la garganta irritada, con ardor, molestia al pasar saliva o la voz ronca. Cede sola y no tiene nada que ver con su cirugía ni con su resultado.",
+     "si": {
+      "tubo": true
+     }
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Aplique 4 atomizaciones del spray para la garganta que viene en su receta (bencidamina, Vantal®), dirigidas al fondo de la garganta, 4 veces al día, mientras tenga molestia.",
+      "Lo frío alivia: nieve, paletas de hielo, gelatina fría o agua fresca. Los primeros días prefiera sabores no ácidos —vainilla, coco, fresa, mango—: el limón y los cítricos arden en una garganta irritada.",
+      "Puede tomar una cucharada de miel sola o en té tibio, nunca caliente.",
+      "Puede chupar caramelos o pastillas para la garganta.",
+      "Tome agua a pequeños sorbos con frecuencia: una garganta seca duele más.",
+      "Use un humidificador en su habitación por las noches, sobre todo si está respirando por la boca.",
+      "Hable poco las primeras 24 a 48 horas. No grite, y tampoco susurre: susurrar fuerza las cuerdas vocales más que hablar en voz baja.",
+      "Las bebidas muy calientes y la comida picante irritan más una garganta lastimada: evítelas mientras le moleste. El alcohol y el tabaco ya están suspendidos por su cirugía, con los plazos que vienen en esta hoja."
+     ],
+     "si": {
+      "tubo": true
+     }
+    },
+    {
+     "t": "nota",
+     "x": "Avísenos por el WhatsApp de seguimiento (55 7215 5958) si la ronquera dura más de 3 días o si el dolor de garganta empeora en lugar de mejorar. Si siente dificultad para respirar o un ruido agudo al respirar, llame de inmediato al teléfono de urgencias: eso no espera.",
+     "alarma": true,
+     "si": {
+      "tubo": true
+     }
+    },
+    {
+     "t": "h",
+     "x": "Signos de alarma"
+    },
+    {
+     "t": "p",
+     "x": "Ante cualquiera de estos síntomas llámenos al teléfono de urgencias del consultorio, a cualquier hora."
+    },
+    {
+     "t": "h2",
+     "x": "Llámenos de inmediato, sin esperar"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Sangrado rojo brillante por la nariz o por la garganta que no se detiene después de 15 minutos sentado(a), con la cabeza ligeramente hacia adelante.",
+      "Falta de aire, dolor en el pecho o desmayo.",
+      "Golpe fuerte en la nariz.",
+      "Pérdida o disminución repentina de la visión, o visión doble que no se quita al parpadear.",
+      "Dolor intenso en un ojo, que no mejora y va en aumento.",
+      "Un ojo que se abulta o se sale hacia adelante, con el párpado muy tenso, duro y morado."
+     ]
+    },
+    {
+     "t": "h2",
+     "x": "Llámenos el mismo día"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Fiebre de 38 °C o más.",
+      "Dolor que empeora en lugar de mejorar.",
+      "Enrojecimiento que se extiende, calor, pus o mal olor en la nariz o en cualquiera de las heridas.",
+      "Salida abundante de líquido claro y aguado por la nariz, sobre todo al inclinarse hacia adelante.",
+      "Piel de la nariz que se torna oscura, morada o con ampollas bajo la férula.",
+      "Férula que se despega o se mueve.",
+      "Náusea o vómito que no le permite tomar líquidos.",
+      "Sangrado de una herida de los párpados que no se detiene después de 10 minutos de presión suave con una gasa.",
+      "Una herida que se abre.",
+      "Secreción amarilla o verde en el ojo, o ojo rojo con dolor.",
+      "Inflamación que aumenta después del día 3 en lugar de bajar.",
+      "Incapacidad para cerrar el ojo que no mejora, con ardor intenso."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Citas y constancia de entrega"
+    },
+    {
+     "t": "p",
+     "x": "Sus citas de control se coordinan con recepción."
+    },
+    {
+     "t": "p",
+     "x": "Recibí y entendí estas indicaciones."
+    },
+    {
+     "t": "firmas",
+     "x": [
+      "Paciente"
+     ]
+    }
+   ],
+   "version": "f48f669f"
+  },
+  {
    "id": "facial_combinada",
    "nombre": "Combinada facial — Deep Plane de cuello (contorno) + blefaroplastia 4 cuadrantes + rinoplastia + CO₂",
    "titulo": "Recomendaciones postoperatorias — cirugía facial combinada",
@@ -6662,8 +7026,8 @@
    "version": "b628e0d7"
   }
  ],
- "version": "171862cdcc3377cd",
- "generado": "2026-11-28",
+ "version": "dbbba88933d0a0a1",
+ "generado": "2026-11-29",
  "contacto": {
   "whatsapp_seguimiento": "55 7215 5958"
  }
