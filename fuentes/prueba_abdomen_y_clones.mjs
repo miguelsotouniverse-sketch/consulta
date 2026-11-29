@@ -122,6 +122,30 @@ const L = H['lipoescultura'];
     (C.coincide || []).join(', '));
 });
 
+/* ============ CAMBIO O RETIRO DE IMPLANTES ============
+   El médico dijo que los cuidados son «los mismos de mastopexia», y la hoja
+   existe aparte por la misma razón que Body 500: una paciente a la que le
+   retiraron los implantes no puede recibir un papel encabezado MASTOPEXIA. */
+const CI = H['cambio_implantes'], M = H['mastopexia'];
+revisa('la hoja de cambio o retiro de implantes existe', !!CI, '');
+if (CI && M){
+  const plano = JSON.stringify(CI);
+  revisa('NO NOMBRA LA MASTOPEXIA EN NINGUNA PARTE',
+    !/mastopexia/i.test(plano),
+    'la paciente creería que le hicieron otra cirugía');
+  revisa('su renglón de procedimiento lo dice con todas sus letras',
+    CI.bloques[1].x[0][1] === 'Cambio o retiro de implantes mamarios',
+    CI.bloques[1].x[0][1]);
+  revisa('conserva el brasier postquirúrgico', /brasier/i.test(plano), '');
+  revisa('conserva los signos del pezón y la areola',
+    /pez[óo]n/i.test(plano) && /areola/i.test(plano), '');
+  revisa('el cuerpo tiene los mismos bloques que la mastopexia',
+    CI.bloques.length === M.bloques.length,
+    CI.bloques.length + ' vs ' + M.bloques.length);
+  revisa('y la hoja de mastopexia sigue intacta',
+    M.nombre === 'Mastopexia' && /mastopexia/i.test(JSON.stringify(M)), '');
+}
+
 /* ---- ninguna palabra de búsqueda en dos hojas ---- */
 const dueño = {};
 let choques = [];
