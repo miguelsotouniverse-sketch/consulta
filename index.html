@@ -270,6 +270,18 @@ pre.tx{white-space:pre-wrap;font-family:var(--sans);font-size:13px;color:var(--g
    En pantalla no se ve. Al imprimir, es lo ÚNICO que se ve.
    ========================================================== */
 #impresion{display:none}
+/* VISTA PREVIA EN PANTALLA. La misma hoja que saldría impresa, mostrada sin
+   guardar nada. Es display:block con posición fija por encima de todo; el
+   @media print de abajo no se entera, porque ahí se imprime igual. */
+#impresion.enPantalla{display:block;position:fixed;left:0;right:0;top:46px;
+  bottom:0;z-index:60;overflow:auto;background:#fff;padding:20px 26px 60px;
+  max-width:860px;margin:0 auto;box-shadow:0 0 0 100vmax rgba(0,0,0,.45)}
+#barraPrevia{position:fixed;top:0;left:0;right:0;height:46px;z-index:61;
+  background:var(--negro);color:var(--crema);display:flex;align-items:center;
+  gap:14px;padding:0 16px;font-family:var(--sans);font-size:13px}
+#barraPrevia .cerrar{margin-left:auto;background:var(--crema);color:var(--negro);
+  border:0;border-radius:6px;padding:7px 14px;font:inherit;cursor:pointer}
+@media print{ #barraPrevia{display:none !important} }
 
 @media print{
   body{background:#fff !important}
@@ -537,6 +549,11 @@ pre.tx{white-space:pre-wrap;font-family:var(--sans);font-size:13px;color:var(--g
       <label class="opFirma oculto" id="etqFirmar" title="Estampa su firma en el documento, para mandarlo sin imprimir">
         <input type="checkbox" id="chkFirmar"> Firmar
       </label>
+      <!-- VER va antes que Imprimir porque es lo que se hace más veces. Hasta
+           hoy, para leer una hoja había que imprimirla, imprimir guarda, y el
+           expediente de una paciente terminó con CINCO «Indicaciones de alta»
+           idénticas. Ver no guarda, no crea documento y no deja rastro. -->
+      <button class="s" id="bVer">Ver</button>
       <button class="s" id="bImprimir">Imprimir</button>
       <button class="p" id="bGuardar">Guardar</button>
     </div>
@@ -837,6 +854,11 @@ var SIN_CONTENIDO = false;
    QUÉ NO HACE: no borra el archivo, no lo esconde de la lista y no retira la
    hoja de papel. Si el documento ya se imprimió, hay que ir por ella; el
    cuadro de anular lo dice con esas palabras. */
+/* Se enciende sólo mientras el botón Imprimir guarda. Es lo que distingue
+   «estoy mirando una hoja» de «la estoy entregando»: ver no crea documento,
+   imprimir sí. */
+var IMPRIMIENDO = false;
+
 var ESTADO_ANULADO = 'Anulado';
 /* Lo mismo que pide Zorvix. Un motivo de tres letras no explica nada, y el
    motivo es lo único que va a quedar explicando el hueco. */
@@ -4315,6 +4337,28 @@ function guarda(silencioso){
     if (!silencioso) selloGuarda('Anulado: este documento ya no se edita', 'malo');
     return Promise.resolve();
   }
+  /* ──────────────────────────────────────────────────────────────
+     UNA HOJA DE INDICACIONES NO NACE POR MIRARLA
+
+     Escoger una hoja ensucia el documento, y el guardado automático —y el
+     de salir de la pantalla— lo escribían en el expediente. Resultado real,
+     visto el 29-nov-2026 en la pantalla del médico: una paciente con CINCO
+     «Indicaciones de alta» del mismo día, ninguna impresa, todas creadas
+     por entrar a leer.
+
+     Una hoja de indicaciones no tiene datos capturados que se puedan
+     perder: su contenido es el del catálogo, y lo que la vuelve parte del
+     expediente es haberla IMPRESO y entregado. Así que mientras no exista
+     —mientras no tenga identificador— sólo la crea el botón Imprimir.
+     Una que ya existe se sigue guardando como siempre: ahí sí hay algo que
+     conservar, como la respuesta a una pregunta de la hoja. */
+  if (TIPO.hoja && !DOC_ID && !IMPRIMIENDO){
+    sucio = false;
+    if (!silencioso){
+      selloGuarda('Todavía no se guarda: la hoja entra al expediente al imprimirla', '');
+    }
+    return Promise.resolve();
+  }
   if (!silencioso) botonGuardar(true);
   selloGuarda('Guardando…', '');
   return pide('documentoGuardar', cuerpoExpediente())
@@ -4347,6 +4391,51 @@ function horaCorta_(){
 }
 
 $('bGuardar').onclick = function(){ guarda(false); };
+
+/* ══════════ VER LA HOJA SIN GUARDARLA ══════════
+
+   El 29-nov-2026 el médico lo describió así: «cada vez que quiero ver sus
+   indicaciones, entro, para verlas necesito darle imprimir y sale un mensaje
+   de guardando antes de imprimir, y pues se duplican y es 0 funcional». Tenía
+   razón y la prueba estaba en su pantalla: una paciente con CINCO
+   «Indicaciones de alta» del mismo día.
+
+   Ver arma exactamente la misma hoja que saldría impresa y la enseña encima
+   de la pantalla. No guarda, no crea documento, no registra impresión y no
+   toca el expediente. Al cerrar, todo queda como estaba. */
+function cierraPrevia(){
+  var b = document.getElementById('barraPrevia');
+  if (b) b.remove();
+  $('impresion').classList.remove('enPantalla');
+  document.body.style.overflow = '';
+}
+
+$('bVer').onclick = function(){
+  if (!TIPO){ selloGuarda('No hay documento abierto', 'malo'); return; }
+  armaImpresion();
+  var imp = $('impresion');
+  if (!imp.innerHTML.trim()){
+    selloGuarda('No hay nada que ver todavía', 'malo');
+    return;
+  }
+  cierraPrevia();
+  var barra = document.createElement('div');
+  barra.id = 'barraPrevia';
+  var t = document.createElement('span');
+  t.textContent = 'Vista previa — así sale impresa. No se guardó nada.';
+  var b = document.createElement('button');
+  b.className = 'cerrar'; b.type = 'button'; b.textContent = 'Cerrar';
+  b.onclick = cierraPrevia;
+  barra.appendChild(t); barra.appendChild(b);
+  document.body.appendChild(barra);
+  imp.classList.add('enPantalla');
+  imp.scrollTop = 0;
+  document.body.style.overflow = 'hidden';
+};
+
+document.addEventListener('keydown', function(e){
+  if (e.key === 'Escape') cierraPrevia();
+});
 
 /* ══════════ ANULAR — el flujo ══════════ */
 
@@ -5246,7 +5335,9 @@ $('bImprimir').onclick = function(){
     return;
   }
   $('estado').textContent = 'Guardando antes de imprimir…';
+  IMPRIMIENDO = true;
   guarda(true).then(function(){
+    IMPRIMIENDO = false;
     armaImpresion();
     $('estado').textContent = 'Listo para imprimir.';
     setTimeout(function(){
@@ -5259,7 +5350,7 @@ $('bImprimir').onclick = function(){
         console.warn('[impresión] no quedó registrada', e);
       });
     }, 120);
-  });
+  }, function(e){ IMPRIMIENDO = false; throw e; });
 };
 
 /* Red de seguridad: mientras no se haya guardado en la nube, lo capturado
