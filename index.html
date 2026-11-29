@@ -921,6 +921,22 @@ var DOCUMENTOS = [
   { id:'nota_procedimiento', nombre:'Nota de procedimiento',   grupo:'captura',
     icono:'bisturi', dictado:true,
     etiquetas:['Nota de procedimiento'] },
+  /* LA ESCALA DE CAPRINI ESTABA CONSTRUIDA Y NADIE PODÍA ABRIRLA.
+     Sus cuatro campos, los 35 reactivos con su puntaje y los cinco niveles
+     de riesgo llevaban meses en el esquema, y `calculaCaprini()` —que suma,
+     deriva el nivel y propone la profilaxis— lleva igual de tiempo en este
+     archivo. Lo único que faltaba era este renglón: el documento. Hasta el
+     29-nov-2026 la estratificación de riesgo trombótico, la que sostiene su
+     protocolo de nadroparina y enoxaparina, era inalcanzable desde la app.
+     No se dicta: son casillas que se marcan. */
+  { id:'caprini',           nombre:'Escala de Caprini',        grupo:'captura',
+    icono:'escudo', dictado:false, unico:false,
+    etiquetas:['Escala de Caprini','Caprini'] },
+  /* La nota de la paciente que llega fuera de cita. Sus ocho campos ya
+     estaban etiquetados «Urgencia» en el diccionario desde septiembre. */
+  { id:'nota_urgencia',     nombre:'Nota inicial de urgencia', grupo:'captura',
+    icono:'pulso', dictado:true,
+    etiquetas:['Urgencia'] },
   { id:'nota_preoperatoria', nombre:'Nota preoperatoria',      grupo:'captura',
     icono:'reloj', dictado:true,
     etiquetas:['Nota preoperatoria'],

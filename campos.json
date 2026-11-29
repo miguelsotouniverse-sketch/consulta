@@ -365,7 +365,7 @@
    "sistema": "AltaPacientes",
    "captura": "Alta de paciente",
    "obligatorio": false,
-   "aparece": "Hoja frontal, Aviso de privacidad",
+   "aparece": "Hoja frontal, Aviso de privacidad, Historia clínica",
    "notas": "",
    "valoracion": true
   },
@@ -633,7 +633,18 @@
     "Egreso voluntario y negativa",
     "Notificación al Ministerio Público",
     "Solicitud de acceso al expediente",
-    "Indicaciones y entrega de faja"
+    "Indicaciones y entrega de faja",
+    "Nota preoperatoria",
+    "Receta",
+    "Receta postoperatoria",
+    "Recomendaciones preoperatorias",
+    "Solicitud de laboratorios preoperatorios",
+    "Solicitud de estudios de gabinete",
+    "Indicaciones de alta",
+    "Orden de internamiento",
+    "Constancia de acompañante",
+    "Indicaciones de consumo VITALIA",
+    "Nota médica"
    ],
    "pista": "",
    "sistema": "App expediente",
@@ -2621,7 +2632,18 @@
    "Egreso voluntario y negativa",
    "Notificación al Ministerio Público",
    "Solicitud de acceso al expediente",
-   "Indicaciones y entrega de faja"
+   "Indicaciones y entrega de faja",
+   "Nota preoperatoria",
+   "Receta",
+   "Receta postoperatoria",
+   "Recomendaciones preoperatorias",
+   "Solicitud de laboratorios preoperatorios",
+   "Solicitud de estudios de gabinete",
+   "Indicaciones de alta",
+   "Orden de internamiento",
+   "Constancia de acompañante",
+   "Indicaciones de consumo VITALIA",
+   "Nota médica"
   ],
   "ahf": [
    "Diabetes mellitus",
@@ -4146,6 +4168,6 @@
    "izenta": "dehiscente"
   }
  },
- "version": "6e6708360f71d673",
- "generado": "2026-11-28"
+ "version": "a01701d9c49f596a",
+ "generado": "2026-11-29"
 }
