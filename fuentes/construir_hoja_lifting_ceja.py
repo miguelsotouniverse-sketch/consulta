@@ -36,10 +36,11 @@ que él confirmó—, el cuidado de incisiones, los dos medicamentos para la
 presión con su toma en casa, el calendario de actividades facial, la
 protección solar de 12 meses y los signos de alarma completos.
 
-UN PUNTO QUE NO CONFIRMÓ: el calendario de actividades hereda del facelift el
-drenaje linfático manual facial desde el día 7. Se deja porque es cuidado
-facial posoperatorio y él no lo excluyó, pero no lo dijo de este
-procedimiento.                                                  ←CONFIRMAR
+LO QUE RESOLVIÓ DESPUÉS (29-nov-2026): preguntado por los dos herederos del
+facelift que quedaban —la faja facial de las semanas 2 y 3, y el drenaje
+linfático manual facial desde el día 7—, contestó que NINGUNA DE LAS DOS
+aplica aquí. Así que la compresión de esta hoja termina al retirarse la venda
+el día 8, y la hoja no manda terapia.
 
 Uso:  python3 construir_hoja_lifting_ceja.py [indicaciones.json]
       (correr DESPUÉS de todo lo que toque la hoja de Deep Plane)
@@ -136,12 +137,6 @@ FAJA_VIEJA = ('Faja facial: empieza el día 8, al retirarse la venda. Úsela '
               'para dormir, y al terminar el día 21 se suspende. La '
               'compresión no se suelta cuando sale la malla: ahí es cuando '
               'más se necesita.')
-FAJA_NUEVA = ('Faja facial: empieza el día 8, al retirarse la venda. Úsela '
-              'las 24 horas del día durante toda la segunda semana —sólo se '
-              'la quita para bañarse—. La tercera semana úsela únicamente '
-              'para dormir, y al terminar el día 21 se suspende. La '
-              'compresión no se suelta cuando se retira la venda: ahí es '
-              'cuando más se necesita.')
 FRIO_VIEJO = ('Lo frío alivia, pero use sólo lo que su dieta de la glándula '
               'submandibular ya permite: gelatina fría, yogur natural, '
               'papaya, purés tibios o fríos y agua fresca a sorbos. Nada '
@@ -157,6 +152,10 @@ CARAMELO_NUEVO = ('Puede usar pastillas para la garganta o caramelos sin '
                   'azúcar si le alivian, además del spray.')
 # El renglón de los drenajes se va entero: en un procedimiento ambulatorio y
 # sin drenajes, explicarle cómo cuidarlos sólo la asusta y la confunde.
+ENDURECIDAS_VIEJA = ('Zonas endurecidas o con pequeños bordes bajo la piel. '
+                     'Se suavizan en 2 a 3 meses con el drenaje linfático.')
+ENDURECIDAS_NUEVA = ('Zonas endurecidas o con pequeños bordes bajo la piel. '
+                     'Se suavizan solas en 2 a 3 meses.')
 DRENAJES = ('Drenajes: si se le colocaron, no se retiran en una fecha fija. '
             'Se quitan cuando la cantidad y el aspecto del líquido lo '
             'permiten, y eso se revisa en cada cita. Mientras los traiga: no '
@@ -173,17 +172,28 @@ for b in hoja['bloques']:
             if y == CARAMELO_VIEJO:
                 b['x'][k] = CARAMELO_NUEVO
                 reescritos += 1
-            if y == FAJA_VIEJA:
-                b['x'][k] = FAJA_NUEVA
+            if y == ENDURECIDAS_VIEJA:
+                b['x'][k] = ENDURECIDAS_NUEVA
                 reescritos += 1
+        if FAJA_VIEJA in b['x']:
+            b['x'].remove(FAJA_VIEJA)
+            reescritos += 1
         if DRENAJES in b['x']:
             b['x'].remove(DRENAJES)
             reescritos += 1
-if reescritos != 4:
+# El drenaje linfático vive en la tabla del calendario de actividades, no en
+# una lista: se saca por su propio renglón.
+for b in hoja['bloques']:
+    if b['t'] == 'tabla' and isinstance(b['x'], list):
+        antes = len(b['x'])
+        b['x'] = [f for f in b['x']
+                  if not (f and 'Drenaje linfático' in str(f[0]))]
+        reescritos += antes - len(b['x'])
+if reescritos != 6:
     raise SystemExit('esperaba reescribir los dos renglones de la garganta '
-                     'que remiten a la dieta de la glándula, el de la faja '
-                     'que remite a la malla y el de los drenajes; hice %d'
-                     % reescritos)
+                     'que remiten a la dieta de la glándula, y quitar la '
+                     'faja facial, los drenajes y las dos menciones del '
+                     'drenaje linfático; hice %d' % reescritos)
 
 # El bloque de incisiones habla de curarlas «hasta el retiro de todos los
 # puntos», que ahora ocurre el día 7, y de iniciar silicona en la cita del
@@ -201,6 +211,8 @@ for sobra, porque in (
         ('primera noche en la clínica', 'él dijo ambulatoria'),
         ('la faja después', 'aquí no hay faja'),
         ('Drenajes: si se le colocaron', 'es ambulatoria y sin drenajes'),
+        ('Faja facial', 'él dijo que aquí no lleva faja facial'),
+        ('Drenaje linfático', 'él dijo que aquí no manda linfático'),
         ('detrás de la oreja', 'las incisiones son del cuero cabelludo')):
     if sobra.lower() in plano.lower():
         raise SystemExit('quedó «%s»: %s' % (sobra, porque))
@@ -222,7 +234,8 @@ for falta in ('Presión sistólica', 'Fiebre de 38', '55 7215 5958',
     if falta.lower() not in plano.lower():
         raise SystemExit('falta «%s» en la hoja' % falta)
 
-# 4. Sólo se quitaron tres bloques del cuerpo: los de la glándula.
+# 4. Sólo se quitaron tres BLOQUES del cuerpo —los de la glándula—; lo demás
+#    que salió fueron renglones dentro de listas y una fila de la tabla.
 if len(hoja['bloques']) != len(DP['bloques']) - 3:
     raise SystemExit('se perdieron bloques de más: %d contra %d'
                      % (len(hoja['bloques']), len(DP['bloques'])))

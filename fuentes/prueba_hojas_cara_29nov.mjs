@@ -13,8 +13,10 @@
 
      · QUE EL LIFTING DE CEJA NO ARRASTRE EL FACELIFT. Sin malla hemostática
        —él dijo que no lleva—, sin la noche en la clínica —dijo ambulatoria—,
-       sin drenajes y sin la dieta de 14 días para la glándula submandibular,
-       que es una restricción seria para una glándula que aquí no se toca.
+       sin drenajes, sin la dieta de 14 días para la glándula submandibular
+       —una restricción seria para una glándula que aquí no se toca—, y sin
+       la faja facial ni el drenaje linfático, que el 29-nov-2026 descartó
+       para este procedimiento.
      · QUE SÍ CONSERVE LO QUE ÉL CONFIRMÓ: el vendaje y el lavado de cabello
        al día 8, iguales a los de su Deep Plane.
      · QUE SUS CITAS SEAN LAS QUE ÉL FIJÓ: puntos al día 7 y revisión al mes.
@@ -70,7 +72,9 @@ for (const [sobra, porque] of [
   ['glándula submandibular', 'esa glándula no se toca en un lifting de ceja'],
   ['primera noche en la clínica', 'él dijo ambulatoria'],
   ['Drenajes: si se le colocaron', 'es ambulatoria y sin drenajes'],
-  ['detrás de la oreja', 'las incisiones son del cuero cabelludo']]){
+  ['detrás de la oreja', 'las incisiones son del cuero cabelludo'],
+  ['Faja facial', 'él dijo que aquí no lleva faja facial'],
+  ['Drenaje linfático', 'él dijo que aquí no manda linfático']]){
   revisa('el lifting de ceja no arrastra «' + sobra + '»',
     L.toLowerCase().indexOf(sobra.toLowerCase()) < 0, porque);
 }
@@ -84,6 +88,8 @@ revisa('sus citas son las que él fijó: puntos al día 7 y revisión al mes',
   citas.length === 2 && citas[0].cita === 'Día 7' && citas[1].cita === 'Mes 1',
   JSON.stringify(citas));
 revisa('y dice que es ambulatoria', /procedimiento ambulatorio/.test(L), '');
+revisa('y la compresión termina al retirarse la venda, sin faja después',
+  !/faja/i.test(L), 'quedó una mención de faja');
 revisa('la dieta de 14 días de la glándula se fue completa',
   !/dieta es parte del tratamiento/.test(L), '');
 revisa('pero el alivio de la garganta se quedó, sin la restricción que '

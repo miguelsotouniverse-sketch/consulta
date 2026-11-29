@@ -16,6 +16,13 @@
        puntaje, no del criterio del momento: 5 puntos no pueden ser «alto»
        un día y «muy alto» otro.
      · QUE NINGÚN REACTIVO MARCABLE VALGA CERO por no estar en la tabla.
+       El 29-nov-2026 él confirmó los dos que faltaban: cirugía artroscópica
+       (2 puntos) y artroplastia electiva (5). Sin ellos, una paciente
+       operada de rodilla hace tres semanas sumaba 0 por ese antecedente.
+     · QUE LAS DOSIS DE PROFILAXIS LLEGUEN AL PAPEL. Llevaban meses escritas
+       y sólo salían en el recuadro de la pantalla: el documento decía el
+       puntaje y el riesgo y callaba qué hacer con ellos.
+     · QUE LA PROPUESTA NO PISE LO QUE EL MÉDICO ESCRIBIÓ A MANO.
      · QUE LA CAPRINI NO SE DICTE: son casillas, y una casilla dictada es una
        casilla mal marcada.
      · QUE LA URGENCIA LLEVE SIGNOS VITALES, evolución, diagnóstico y
@@ -48,8 +55,13 @@ function revisa(nombre, bien, detalle){
 /* ---- el esquema ---- */
 const P = {}; esquema.campos.forEach(c => P[c.id] = c);
 revisa('la tabla de puntajes de Caprini sigue completa',
-  Object.keys(esquema.puntos_caprini || {}).length >= 30,
+  Object.keys(esquema.puntos_caprini || {}).length >= 37,
   Object.keys(esquema.puntos_caprini || {}).length + ' reactivos');
+revisa('la cirugía artroscópica vale 2 puntos',
+  (esquema.puntos_caprini || {})['Cirugía artroscópica'] === 2, '');
+revisa('la artroplastia electiva vale 5 puntos',
+  (esquema.puntos_caprini || {})['Artroplastia electiva de cadera o rodilla'] === 5,
+  '');
 const marcables = (P['caprini_factores'] || {}).opciones || [];
 const sinPuntaje = marcables.filter(o => !(o in (esquema.puntos_caprini || {})));
 revisa('NINGÚN REACTIVO MARCABLE VALE CERO', sinPuntaje.length === 0,
@@ -99,11 +111,29 @@ const r = await pag.evaluate(({ esquema, constantes }) => {
   VALORES = { expediente_folio:'P-0142' };
   pon('caprini_factores', 'Edad de 41 a 60 años · Venas varicosas');
   out.total2 = VALORES['caprini_total']; out.riesgo2 = VALORES['caprini_riesgo'];
+  out.profilaxis2 = VALORES['caprini_profilaxis'];
   pon('caprini_factores',
       'Edad de 61 a 74 años · Cirugía mayor (más de 45 minutos)');
   out.totalMedio = VALORES['caprini_total']; out.riesgoMedio = VALORES['caprini_riesgo'];
+  out.profilaxisMedio = VALORES['caprini_profilaxis'];
+
+  /* el reactivo nuevo de 5 puntos, solo, ya es riesgo muy alto */
+  VALORES = { expediente_folio:'P-0142' };
+  pon('caprini_factores', 'Artroplastia electiva de cadera o rodilla');
+  out.totalArtro = VALORES['caprini_total'];
+  out.riesgoArtro = VALORES['caprini_riesgo'];
+
+  /* lo que el médico escribe a mano no se pisa */
+  VALORES = { expediente_folio:'P-0142',
+              caprini_profilaxis:'Nada: la paciente ya está anticoagulada.' };
+  pon('caprini_factores', 'Edad de 41 a 60 años · Venas varicosas');
+  out.profilaxisAMano = VALORES['caprini_profilaxis'];
+
+  VALORES = { expediente_folio:'P-0142' };
+  pon('caprini_factores', 'Edad de 41 a 60 años');
   pon('caprini_factores', '');
   out.totalVacio = VALORES['caprini_total'];
+  out.profilaxisVacio = VALORES['caprini_profilaxis'];
 
   /* --- la urgencia --- */
   TIPO = U; VALORES = {}; DOC_ID = '';
@@ -156,6 +186,23 @@ if (r.existeCaprini && r.existeUrgencia){
     String(r.riesgoMedio));
   revisa('sin factores marcados no queda un puntaje colgado',
     r.totalVacio === undefined, String(r.totalVacio));
+
+  revisa('el reactivo nuevo de 5 puntos cuenta solo',
+    r.totalArtro === '5', String(r.totalArtro));
+  revisa('y por sí solo ya es riesgo muy alto',
+    r.riesgoArtro === 'Muy alto (5-6)', String(r.riesgoArtro));
+
+  revisa('LA PROFILAXIS SE PROPONE SOLA, para que llegue al papel',
+    /compresión neumática/i.test(r.profilaxis2 || ''),
+    String(r.profilaxis2));
+  revisa('y cambia con el nivel de riesgo',
+    /nadroparina|enoxaparina/i.test(r.profilaxisMedio || ''),
+    String(r.profilaxisMedio));
+  revisa('PERO NO PISA LO QUE EL MÉDICO ESCRIBIÓ A MANO',
+    r.profilaxisAMano === 'Nada: la paciente ya está anticoagulada.',
+    String(r.profilaxisAMano));
+  revisa('y al desmarcar todo no queda una conducta huérfana',
+    r.profilaxisVacio === undefined, String(r.profilaxisVacio));
 
   revisa('la urgencia lleva los cinco signos vitales', r.urgenciaSignos, '');
   revisa('y evolución, diagnóstico y pronóstico', r.urgenciaClinico, '');

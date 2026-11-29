@@ -40,7 +40,8 @@ Lo que no se inventó
 --------------------
 Los plazos del calendario de actividades se heredan de la rinoplastia, que es
 la base que él escogió, salvo los que son de nariz. No hay un solo plazo
-nuevo inventado para estos procedimientos.                      ←CONFIRMAR
+nuevo inventado para estos procedimientos, y el 29-nov-2026 él los revisó uno
+por uno y los dejó tal cual.
 
 Uso:  python3 construir_hojas_implantes_faciales.py [indicaciones.json]
       (correr DESPUÉS de todo lo que toque la hoja de rinoplastia)
