@@ -218,6 +218,12 @@ const r = await pag.evaluate(async ({ esquema, rec, ind, constantes }) => {
     paciente_sexo:'Femenino', paciente_edad:'42',
     rx_plantilla:'cuerpo_combinada',
     rx_peni:'no', rx_sulfa:'no', rx_renal:'no', rx_sintram:'', rx_tubo:'si',
+    /* Desde el 30-nov-2026 la receta pregunta DOS cosas sobre el implante y
+       son distintas: el PLANO decide el relajante del pectoral, y la
+       PRESENCIA del implante decide el montelukast de la contractura. Aquí
+       se contesta que sí hubo implante —la combinada lleva mastopexia con
+       implantes— y que el plano no fue retromuscular. */
+    rx_implante:'si',
     rx_retro:'no'
   };
   armaReceta();
@@ -226,6 +232,7 @@ const r = await pag.evaluate(async ({ esquema, rec, ind, constantes }) => {
   out.sinRetro_ciclo = r1.some(x => /Ciclobenzaprina/.test(x.nombre) && !x.fuera);
   out.sinRetro_riva  = r1.some(x => /Rivaroxab/.test(x.nombre) && !x.fuera);
   out.sinRetro_total = r1.filter(x => !x.fuera).length;
+  out.sinRetro_montelukast = r1.some(x => /Montelukast/.test(x.nombre) && !x.fuera);
 
   /* --- y con el plano contestado que SÍ ---
      Por el camino real: el médico CAMBIA la respuesta en el selector de la
@@ -241,6 +248,19 @@ const r = await pag.evaluate(async ({ esquema, rec, ind, constantes }) => {
   let r2 = (VALORES['rx_renglones'] || []);
   out.conRetro_ciclo = r2.some(x => /Ciclobenzaprina/.test(x.nombre) && !x.fuera);
   out.conRetro_total = r2.filter(x => !x.fuera).length;
+
+  /* --- y sin implante: se va el montelukast y se queda todo lo demás --- */
+  const selImp = document.querySelector('[data-campo="rx_implante"]');
+  out.haySelectorDelImplante = !!selImp;
+  selImp.value = 'no';
+  selImp.dispatchEvent(new Event('change', { bubbles: true }));
+  await espera(250);
+  const r3 = (VALORES['rx_renglones'] || []);
+  out.sinImplante_montelukast = r3.some(x => /Montelukast/.test(x.nombre) && !x.fuera);
+  out.sinImplante_total = r3.filter(x => !x.fuera).length;
+  selImp.value = 'si';
+  selImp.dispatchEvent(new Event('change', { bubbles: true }));
+  await espera(250);
 
   /* --- sin contestar el plano: la receta no se imprime --- */
   sel.value = '';
@@ -287,6 +307,20 @@ revisa('al CORREGIR la respuesta a retromuscular, el relajante entra',
 revisa('y es exactamente un renglón de diferencia',
   r.conRetro_total === r.sinRetro_total + 1,
   r.sinRetro_total + ' → ' + r.conRetro_total);
+
+/* El montelukast: cuelga del implante, no del plano. Un implante
+   subglandular no lleva relajante y SÍ lleva montelukast, y por eso las dos
+   preguntas son distintas. */
+revisa('EL MONTELUKAST SALE AUNQUE EL PLANO NO SEA RETROMUSCULAR',
+  r.sinRetro_montelukast === true,
+  'depende del implante, no del plano');
+revisa('hay un selector propio para la presencia del implante',
+  r.haySelectorDelImplante === true, '');
+revisa('Y SIN IMPLANTE NO SALE: nadie toma 6 meses de algo que no protege nada',
+  r.sinImplante_montelukast === false, '');
+revisa('y quitarlo sólo se lleva ese renglón',
+  r.sinImplante_total === r.conRetro_total - 1,
+  r.conRetro_total + ' → ' + r.sinImplante_total);
 revisa('sin contestar el plano la receta NO se imprime',
   /plano|retromuscular/i.test(r.faltaPlano || ''), r.faltaPlano);
 
