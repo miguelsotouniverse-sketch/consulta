@@ -147,8 +147,12 @@ const CASOS = [
   ['Rinoplastia',                        'rinoplastia'],
   ['Otoplastia',                         'otoplastia'],
   ['Deep Plane Facelift',                'deep_plane'],
-  /* La combinada no se propone sola: coinciden varias y la app calla. */
-  ['Abdominoplastia + lipoescultura + mastopexia con implantes', null],
+  /* La combinada SÍ se propone desde el 29-nov-2026: se reconoce por sus
+     ingredientes —abdominoplastia Y mastopexia— y eso es más específico que
+     cualquiera de sus partes, así que les gana. Antes callaba y había que
+     escogerla a mano. */
+  ['Abdominoplastia + lipoescultura + mastopexia con implantes',
+   'cuerpo_combinada'],
 ];
 
 const r = await pag.evaluate(async ({ esquema, rec, constantes, CASOS }) => {

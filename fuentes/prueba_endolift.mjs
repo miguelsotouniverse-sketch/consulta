@@ -159,9 +159,23 @@ if (F && C){
   revisa('la facial no tiene el error de concordancia del cuello',
     !/el cuello limpia|el cuello seca/.test(pf), '');
 
-  /* ---- ninguna se propone sola ---- */
-  revisa('ninguna de las dos se propone por una palabra del procedimiento',
-    (F.coincide || []).length === 0 && (C.coincide || []).length === 0, '');
+  /* ---- cada una se propone sola, y no la del facelift ----
+
+     Hasta el 29-nov-2026 las dos tenían la lista de reconocimiento VACÍA, y
+     esta prueba lo daba por bueno. No lo era: con la lista vacía no competían
+     contra nadie, y «Endolifting facial» caía en la hoja del Deep Plane,
+     porque ésa reconoce «lifting facial» —cadena que está dentro de
+     «endo-lifting facial»—. A una paciente ambulatoria se le proponía el
+     facelift completo. Ahora cada una se reconoce a sí misma. */
+  revisa('la facial se reconoce a sí misma',
+    (F.coincide || []).some(c => /endolift/i.test(c)),
+    JSON.stringify(F.coincide));
+  revisa('la corporal también',
+    (C.coincide || []).some(c => /endolift/i.test(c)),
+    JSON.stringify(C.coincide));
+  revisa('y su término es más largo que el «lifting facial» del facelift, '
+    + 'que es lo que las hacía perder',
+    (F.coincide || []).some(c => c.length > 'lifting facial'.length), '');
 
   /* ---- ninguna declara preguntas, así que nada puede colgar ---- */
   revisa('ningún bloque cuelga de una pregunta que no se hace',
