@@ -2701,7 +2701,11 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "92178589"
+   "version": "388dc201",
+   "requiere": [
+    "abdominoplastia",
+    "mastopexia"
+   ]
   },
   {
    "id": "abdominoplastia",
@@ -4065,7 +4069,11 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "0a2c2cba"
+   "version": "65e0b402",
+   "requiere": [
+    "rinoplastia",
+    "blefaro"
+   ]
   },
   {
    "id": "rinoplastia",
@@ -5120,7 +5128,11 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "6f3866fb"
+   "version": "d9597233",
+   "requiere": [
+    "deep plane",
+    "blefaro"
+   ]
   },
   {
    "id": "deep_plane_co2",
@@ -5682,12 +5694,23 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "72b5ad32"
+   "version": "dae9a923",
+   "requiere": [
+    "deep plane",
+    "co2"
+   ]
   },
   {
    "id": "eco2",
    "nombre": "Láser eCO₂",
-   "coincide": [],
+   "coincide": [
+    "eco2",
+    "e co2",
+    "laser co2",
+    "laser de co2",
+    "laser ablativo",
+    "resurfacing"
+   ],
    "procedimiento": "Láser fraccionado de CO₂ (eCO₂)",
    "preguntas": [
     {
@@ -5814,7 +5837,7 @@
    ],
    "alarma": [],
    "horaNota": "",
-   "version": "ec5595fb"
+   "version": "aa5f965e"
   },
   {
    "id": "morpheus8",
@@ -6218,7 +6241,12 @@
   {
    "id": "endolift",
    "nombre": "Endolifting (facial o corporal)",
-   "coincide": [],
+   "coincide": [
+    "endolifting",
+    "endolift",
+    "endolifting facial",
+    "endolifting corporal"
+   ],
    "procedimiento": "Endolifting",
    "preguntas": [
     {
@@ -6367,7 +6395,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "68d913d2"
+   "version": "95189146"
   },
   {
    "id": "otoplastia",
@@ -6824,6 +6852,6 @@
   "22:00",
   "24:00"
  ],
- "version": "f74bc92c5a6101c8",
+ "version": "6fb35753a78a05c9",
  "generado": "2026-11-29"
 }

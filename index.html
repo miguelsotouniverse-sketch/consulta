@@ -2689,15 +2689,76 @@ function hojaSugerida(){
   if (!INDICACIONES) return null;
   var proc = plano_(VALORES['proc_nombre'] || '');
   if (!proc) return null;
-  var halladas = INDICACIONES.hojas.filter(function(h){
-    return (h.coincide || []).some(function(c){ return proc.indexOf(plano_(c)) >= 0; });
-  });
-  return halladas.length === 1 ? halladas[0] : null;
+  return masEspecifica_(INDICACIONES.hojas, proc);
 }
 
+/* Texto comparable: minúsculas, sin acentos y sin subíndices ni superíndices.
+
+   Lo último se agregó el 29-nov-2026 por un defecto que llevaba meses sin
+   verse: sus propias hojas escriben «CO₂» con el subíndice tipográfico, y esa
+   ₂ no es un acento —no la quita la normalización—, así que «laser co₂» nunca
+   coincidía con «laser co2». El resultado era que una paciente de láser eCO₂
+   no encontraba su hoja y la de Deep Plane + CO₂ encontraba la del facelift
+   solo, sin el antiviral. Aquí se igualan las dos escrituras. */
 function plano_(t){
+  var SUB = '₀₁₂₃₄₅₆₇₈₉', SUP = '⁰¹²³⁴⁵⁶⁷⁸⁹';
   return String(t || '').toLowerCase()
-    .normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/[₀-₉⁰-⁹¹²³]/g, function(c){
+      var i = SUB.indexOf(c);
+      return String(i >= 0 ? i : SUP.indexOf(c));
+    })
+    .trim();
+}
+
+/* De entre las que reconocen el procedimiento, GANA LA MÁS ESPECÍFICA.
+
+   Antes la regla era «si coincide exactamente una, proponla; si no, calla», y
+   eso dejaba fuera a todas las combinadas: «Deep Plane + láser CO₂» coincide
+   con la de Deep Plane y con la de CO₂, así que el sistema callaba y había
+   que escoger a mano la que sí existía. Peor todavía con «Endolifting
+   facial», que coincidía ÚNICAMENTE con la de Deep Plane —porque ésa
+   reconoce «lifting facial», que está dentro de «endolifting facial»— y se
+   proponía con toda confianza la hoja del facelift a una paciente de
+   endolifting.
+
+   La regla nueva mide cuánto reconoció cada candidata y se queda con la que
+   reconoció más texto: «deep plane + laser co2» (22 caracteres) le gana a
+   «deep plane» (10), y «endolifting facial» le gana a «lifting facial». Si
+   dos empatan en lo más largo, sigue callando: un empate es ambigüedad de
+   verdad y ahí la decisión es del médico.
+
+   Las combinadas no se reconocen por su título —nadie lo teclea igual dos
+   veces— sino por SUS INGREDIENTES: `requiere` es una lista que debe aparecer
+   COMPLETA. «Deep Plane + CO₂» pide «deep plane» y «co2»; da igual si el
+   médico escribió «Deep plane facelift + láser CO2» o «Deep Plane y CO₂», y
+   no se dispara con un Deep Plane solo. Lo que reconoció una combinada son
+   todas sus palabras juntas, así que siempre le gana a cualquiera de sus
+   partes. */
+function masEspecifica_(lista, proc){
+  var mejor = null, largo = -1, empate = false;
+  (lista || []).forEach(function(x){
+    var suyo = -1;
+    var req = x.requiere || [];
+    if (req.length){
+      var suma = 0;
+      var todas = req.every(function(c){
+        var p = plano_(c);
+        if (!p || proc.indexOf(p) < 0) return false;
+        suma += p.length;
+        return true;
+      });
+      if (todas) suyo = suma;
+    }
+    (x.coincide || []).forEach(function(c){
+      var p = plano_(c);
+      if (p && proc.indexOf(p) >= 0 && p.length > suyo) suyo = p.length;
+    });
+    if (suyo < 0) return;
+    if (suyo > largo){ largo = suyo; mejor = x; empate = false; }
+    else if (suyo === largo){ empate = true; }
+  });
+  return empate ? null : mejor;
 }
 
 /* El procedimiento y su fecha ya están capturados en el expediente: en la nota
@@ -3090,10 +3151,7 @@ function plantillaSugerida(){
   if (!RECETAS) return null;
   var proc = plano_(VALORES['proc_nombre'] || '');
   if (!proc) return null;
-  var h = RECETAS.plantillas.filter(function(p){
-    return (p.coincide || []).some(function(c){ return proc.indexOf(plano_(c)) >= 0; });
-  });
-  return h.length === 1 ? h[0] : null;
+  return masEspecifica_(RECETAS.plantillas, proc);
 }
 
 /* ---------------- la pantalla ---------------- */

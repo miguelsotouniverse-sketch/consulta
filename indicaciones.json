@@ -2958,7 +2958,11 @@
      ]
     }
    ],
-   "version": "728e14ce"
+   "version": "b117d9a8",
+   "requiere": [
+    "lipoescultura",
+    "ribxcar"
+   ]
   },
   {
    "id": "mastopexia",
@@ -5425,7 +5429,11 @@
      ]
     }
    ],
-   "version": "fff25ac4"
+   "version": "14f6aa9e",
+   "requiere": [
+    "abdominoplastia",
+    "mastopexia"
+   ]
   },
   {
    "id": "rinoplastia",
@@ -7438,7 +7446,11 @@
      ]
     }
    ],
-   "version": "f48f669f"
+   "version": "8e299475",
+   "requiere": [
+    "rinoplastia",
+    "blefaro"
+   ]
   },
   {
    "id": "facial_combinada",
@@ -8051,7 +8063,7 @@
      ]
     }
    ],
-   "version": "7ff090ea",
+   "version": "715a8c45",
    "preguntas": [
     {
      "id": "tubo",
@@ -8063,6 +8075,10 @@
      "pieNo": "sin vía aérea instrumentada",
      "ayuda": "Decide si se imprime la sección de molestia de garganta y si la receta lleva el spray. Con sedación sin tubo ni mascarilla, esa molestia no aplica y el texto sobraría."
     }
+   ],
+   "requiere": [
+    "deep plane",
+    "blefaro"
    ]
   },
   {
@@ -8582,7 +8598,7 @@
      ]
     }
    ],
-   "version": "185523d6",
+   "version": "669ff839",
    "preguntas": [
     {
      "id": "tubo",
@@ -8594,6 +8610,10 @@
      "pieNo": "sin vía aérea instrumentada",
      "ayuda": "Decide si se imprime la sección de molestia de garganta y si la receta lleva el spray. Con sedación sin tubo ni mascarilla, esa molestia no aplica y el texto sobraría."
     }
+   ],
+   "requiere": [
+    "deep plane",
+    "co2"
    ]
   },
   {
@@ -9486,7 +9506,13 @@
    "id": "endolift_facial",
    "nombre": "Endolifting facial",
    "titulo": "Recomendaciones posteriores — Endolifting facial (cara y cuello)",
-   "coincide": [],
+   "coincide": [
+    "endolifting facial",
+    "endolift facial",
+    "endolifting de cara",
+    "endolifting de rostro",
+    "endolifting facial con fibra laser"
+   ],
    "bloques": [
     {
      "t": "h2",
@@ -9724,13 +9750,18 @@
      ]
     }
    ],
-   "version": "f450ceb0"
+   "version": "59aaa75c"
   },
   {
    "id": "endolift_corporal",
    "nombre": "Endolifting corporal",
    "titulo": "Recomendaciones posteriores — Endolifting corporal",
-   "coincide": [],
+   "coincide": [
+    "endolifting corporal",
+    "endolift corporal",
+    "endolifting de cuerpo",
+    "endolifting corporal con fibra laser"
+   ],
    "bloques": [
     {
      "t": "h2",
@@ -9945,7 +9976,7 @@
      ]
     }
    ],
-   "version": "2cd0eeb9"
+   "version": "fc69a93a"
   },
   {
    "id": "otoplastia",
@@ -11444,7 +11475,7 @@
    "version": "cb41c7a5"
   }
  ],
- "version": "3899fd76ac300a89",
+ "version": "ad1ad36e242af1e5",
  "generado": "2026-11-29",
  "contacto": {
   "whatsapp_seguimiento": "55 7215 5958"
