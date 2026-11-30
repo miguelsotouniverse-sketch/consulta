@@ -127,13 +127,25 @@ revisa('  y ya no remite el plazo a la consulta',
 
 /* --- las dos de consultorio --- */
 const C = H['cellfina'] || {}, I = H['infiltracion_cicatrices'] || {};
+/* Siguen siendo la misma hoja, con UNA diferencia autorizada el 30-nov-2026:
+   Cellfina lleva receta y la infiltración no, así que el renglón que abre los
+   medicamentos no puede decir lo mismo en las dos. Mandar a la paciente de
+   infiltración a buscar «los medicamentos de su receta» la deja buscando un
+   papel que no existe. */
+const ABRE = /Tome exclusivamente los medicamentos de su receta[^"]*/;
 const cuerpoC = JSON.stringify(C.bloques || [])
-  .replace('Cellfina® — tratamiento de celulitis', 'X');
+  .replace('Cellfina® — tratamiento de celulitis', 'X').replace(ABRE, 'R');
 const cuerpoI = JSON.stringify(I.bloques || [])
-  .replace('Infiltración de cicatrices / Fibrosis Big', 'X');
-revisa('Cellfina e infiltración son la misma hoja salvo el procedimiento',
+  .replace('Infiltración de cicatrices / Fibrosis Big', 'X')
+  .replace(/Para este procedimiento no se entrega receta[^"]*/, 'R');
+revisa('Cellfina e infiltración siguen siendo la misma hoja en todo lo demás',
   cuerpoC === cuerpoI && cuerpoC.length > 100,
   'él dijo: «las recomendaciones son las mismas»');
+revisa('LA DE INFILTRACIÓN NO MANDA A BUSCAR UNA RECETA QUE NO EXISTE',
+  !ABRE.test(JSON.stringify(I)) &&
+  /no se entrega receta/.test(JSON.stringify(I)), '');
+revisa('y la de Cellfina sí remite a la suya, porque sí la lleva',
+  ABRE.test(JSON.stringify(C)), '');
 for (const [id, h] of [['cellfina', C], ['infiltracion_cicatrices', I]]){
   const t = JSON.stringify(h).toLowerCase();
   for (const sobra of ['amlodipino', 'metoprolol', 'bencidamina', 'faja',

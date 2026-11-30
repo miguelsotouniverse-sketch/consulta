@@ -183,11 +183,11 @@ CASOS = [
     ('Otoplastia', 'otoplastia', 'otoplastia'),
     ('Morpheus8', 'morpheus8', 'morpheus8'),
     ('Nanofat', 'nanofat', 'nanofat'),
-    ('Lifting de ceja', 'lifting_ceja', None),
-    ('Mentoplastía', 'mentoplastia', None),
-    ('Aloplastía', 'aloplastia', None),
-    ('Implantes de pómulo', 'implantes_pomulo', None),
-    ('Cellfina', 'cellfina', None),
+    ('Lifting de ceja', 'lifting_ceja', 'lifting_ceja'),
+    ('Mentoplastía', 'mentoplastia', 'mentoplastia'),
+    ('Aloplastía', 'aloplastia', 'aloplastia'),
+    ('Implantes de pómulo', 'implantes_pomulo', 'implantes_pomulo'),
+    ('Cellfina', 'cellfina', 'cellfina'),
     ('Infiltración de cicatrices', 'infiltracion_cicatrices', None),
 ]
 errores = []

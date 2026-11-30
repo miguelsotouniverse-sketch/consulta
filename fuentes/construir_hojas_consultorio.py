@@ -9,10 +9,16 @@ procedimiento en consultorio», y ya antes había dicho de estas dos: «las
 recomendaciones son las mismas, pero debe haber hojas diferentes para que la
 paciente no crea que nos equivocamos».
 
-Así que las dos hojas son IDÉNTICAS salvo el título y el renglón del
-procedimiento. Eso no es un atajo: es exactamente lo que él instruyó, y tiene
-la ventaja de que nadie tuvo que inventar diferencias clínicas que él no
-reportó.
+Las dos hojas eran IDÉNTICAS salvo el título y el renglón del procedimiento,
+que es exactamente lo que él instruyó.
+
+EL 30-NOV-2026 ESO CAMBIÓ EN UN PUNTO, y conviene entender por qué: dictó que
+Cellfina lleva receta —antibiótico y dos analgésicos— y que la INFILTRACIÓN DE
+CICATRICES va SIN RECETA posoperatoria. El bloque de medicamentos de la hoja
+empieza diciendo «tome exclusivamente los medicamentos de su receta», y a la
+paciente de infiltración no se le va a entregar ninguna. Dejarlo igual la
+mandaría a buscar un papel que no existe. Así que ese bloque, y sólo ése, es
+distinto en cada hoja; todo lo demás sigue siendo idéntico.
 
 DE DÓNDE SALE CADA RENGLÓN DE LA BASE
 
@@ -102,7 +108,19 @@ ENTRADA = ('Su recuperación forma parte del resultado. Estas indicaciones son '
            'persona, siga siempre la indicación personal.')
 
 
-def base(ident, nombre, titulo, proc, coincide):
+# El renglón de apertura del bloque de medicamentos, que es lo único que
+# distingue a las dos hojas.
+CON_RECETA = ('Tome exclusivamente los medicamentos de su receta, en las '
+              'dosis y horarios indicados, hasta terminarlos. El control del '
+              'dolor viene indicado en su receta; no agregue ningún otro '
+              'analgésico por su cuenta.')
+SIN_RECETA = ('Para este procedimiento no se entrega receta: no necesita '
+              'tomar nada de forma rutinaria. Si tiene molestia, no se '
+              'automedique ni agregue analgésicos por su cuenta; llámenos y '
+              'le decimos qué tomar.')
+
+
+def base(ident, nombre, titulo, proc, coincide, receta=True):
     bl = []
     bl.append({'t': 'h2', 'x': 'Datos del procedimiento'})
     bl.append({'t': 'tabla', 'x': [['Procedimiento', proc],
@@ -128,7 +146,10 @@ def base(ident, nombre, titulo, proc, coincide):
                      'hayamos dicho y no lo moje antes.']})
 
     bl.append({'t': 'h', 'x': 'Medicamentos'})
-    bl.extend(copy.deepcopy(MEDS))
+    meds = copy.deepcopy(MEDS)
+    # El primer bloque copiado es el renglón de «tome exclusivamente…».
+    meds[0] = {'t': 'ul', 'x': [CON_RECETA if receta else SIN_RECETA]}
+    bl.extend(meds)
 
     bl.append({'t': 'h', 'x': 'Cuidados de la zona'})
     bl.append({'t': 'ul',
@@ -186,7 +207,8 @@ cel = base('cellfina', 'Cellfina',
             'subcisión de celulitis'])
 inf = base('infiltracion_cicatrices', 'Infiltración de cicatrices',
            'Recomendaciones posteriores — Infiltración de cicatrices',
-           'Infiltración de cicatrices / Fibrosis Big',
+           'Infiltración de cicatrices / Fibrosis Big', receta=False,
+           coincide=
            ['infiltracion de cicatrices', 'infiltración de cicatrices',
             'fibrosis big', 'infiltracion de cicatriz',
             'infiltración de cicatriz', 'infiltracion de fibrosis',
@@ -195,24 +217,35 @@ inf = base('infiltracion_cicatrices', 'Infiltración de cicatrices',
 # ---------------------------------------------------------------------------
 # REDES DE SEGURIDAD
 # ---------------------------------------------------------------------------
-# 1. Las dos son la misma hoja salvo título, nombre, identificador, palabras
-#    de búsqueda y el renglón del procedimiento. Es la instrucción textual del
-#    médico y conviene que se rompa ruidosamente si alguien edita sólo una.
+# 1. Las dos siguen siendo la misma hoja salvo el procedimiento Y el renglón
+#    de la receta, que es la única diferencia autorizada (30-nov-2026).
 a = json.dumps(cel['bloques'], ensure_ascii=False).replace(
-    'Cellfina® — tratamiento de celulitis', 'X')
+    'Cellfina® — tratamiento de celulitis', 'X').replace(CON_RECETA, 'R')
 b = json.dumps(inf['bloques'], ensure_ascii=False).replace(
-    'Infiltración de cicatrices / Fibrosis Big', 'X')
+    'Infiltración de cicatrices / Fibrosis Big', 'X').replace(SIN_RECETA, 'R')
 if a != b:
-    raise SystemExit('las dos hojas dejaron de ser idénticas; si la '
-                     'diferencia es intencional, quite esta red a propósito')
+    raise SystemExit('las dos hojas difieren en algo más que el renglón de '
+                     'la receta; si es intencional, quite esta red a '
+                     'propósito')
 
-for h, quien in ((cel, 'Cellfina'), (inf, 'infiltración')):
+# 1b. Y cada una dice lo suyo: la de infiltración no puede mandar a buscar
+#     una receta que no existe.
+if CON_RECETA in json.dumps(inf, ensure_ascii=False):
+    raise SystemExit('la infiltración va sin receta y la hoja la menciona')
+if SIN_RECETA in json.dumps(cel, ensure_ascii=False):
+    raise SystemExit('Cellfina sí lleva receta y la hoja dice que no')
+
+for h, quien, abre in ((cel, 'Cellfina', CON_RECETA),
+                       (inf, 'infiltración', SIN_RECETA)):
     plano = json.dumps(h, ensure_ascii=False)
+    if abre not in plano:
+        raise SystemExit('en %s falta el renglón que abre los medicamentos'
+                         % quien)
 
     # 2. Los renglones copiados llegaron completos. Si un día la hoja de
     #    origen cambia de texto, `bloque_de` ya habría tronado; esto cuida que
     #    no se hayan quedado en el camino al ensamblar.
-    for falta in ('Tome exclusivamente los medicamentos', 'Aspirina',
+    for falta in ('Aspirina',
                   'Tabaco, vapeador y nicotina', 'Alcohol: prohibido',
                   'Fiebre de 38', 'pus o mal olor', '55 7215 5958',
                   'Recibí y entendí estas indicaciones.'):
