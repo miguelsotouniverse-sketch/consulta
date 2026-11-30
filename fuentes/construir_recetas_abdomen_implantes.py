@@ -130,12 +130,23 @@ imp['alarma'] = [{'t': t} for t in [
 ]]
 
 # ---------------------------------------------------------------------------
-# 3. BODY 500 Y TUMMY 360 ENCUENTRAN SU RECETA
+# 3. LAS VARIANTES DE LIPOESCULTURA ENCUENTRAN SU RECETA
 # ---------------------------------------------------------------------------
-for termino in ('body500', 'body 500', 'tummy360', 'tummy 360', 'tummy'):
+# Body 500 y Tummy 360 no disparaban nada: se capturaba el procedimiento y la
+# receta salía en blanco. La lipotransferencia a glúteos tampoco, y el
+# 30-nov-2026 él confirmó que lleva la misma receta que Body360 —es la misma
+# cirugía más el injerto, y el anticoagulante de contorno corporal es lo que
+# manda—.
+for termino in ('body500', 'body 500', 'tummy360', 'tummy 360', 'tummy',
+                'lipotransferencia a gluteos', 'lipotransferencia a glúteos',
+                'injerto de grasa a gluteos', 'injerto de grasa a glúteos',
+                'lipoinyeccion de gluteos', 'lipoinyección de glúteos',
+                'aumento de gluteos con grasa',
+                'aumento de glúteos con grasa'):
     if termino not in P['body360']['coincide']:
         P['body360']['coincide'].append(termino)
-P['body360']['nombre'] = 'Body360 / Lipoescultura (incluye Body 500 y Tummy 360)'
+P['body360']['nombre'] = ('Body360 / Lipoescultura (incluye Body 500, '
+                          'Tummy 360 y lipotransferencia a glúteos)')
 
 # ---------------------------------------------------------------------------
 # REDES DE SEGURIDAD

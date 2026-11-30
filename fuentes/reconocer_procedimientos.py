@@ -179,7 +179,7 @@ CASOS = [
     ('Cambio de implantes', 'cambio_implantes', 'cambio_implantes'),
     ('Mamoplastia de aumento', 'mamoplastia_aumento', 'mamoplastia_aumento'),
     ('Reducción mamaria', 'reduccion_mamaria', 'reduccion_mamaria'),
-    ('Lipotransferencia a glúteos', 'lipotransferencia_gluteos', None),
+    ('Lipotransferencia a glúteos', 'lipotransferencia_gluteos', 'body360'),
     ('Otoplastia', 'otoplastia', 'otoplastia'),
     ('Morpheus8', 'morpheus8', 'morpheus8'),
     ('Nanofat', 'nanofat', 'nanofat'),
