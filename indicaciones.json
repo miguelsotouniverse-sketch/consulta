@@ -11367,7 +11367,7 @@
     {
      "t": "ul",
      "x": [
-      "Tome exclusivamente los medicamentos de su receta, en las dosis y horarios indicados, hasta terminarlos. El control del dolor viene indicado en su receta; no agregue ningún otro analgésico por su cuenta."
+      "Para este procedimiento no se entrega receta: no necesita tomar nada de forma rutinaria. Si tiene molestia, no se automedique ni agregue analgésicos por su cuenta; llámenos y le decimos qué tomar."
      ]
     },
     {
@@ -11472,11 +11472,11 @@
      ]
     }
    ],
-   "version": "cb41c7a5"
+   "version": "c2d7ffa7"
   }
  ],
- "version": "ad1ad36e242af1e5",
- "generado": "2026-11-29",
+ "version": "72af20137fc95e61",
+ "generado": "2026-11-30",
  "contacto": {
   "whatsapp_seguimiento": "55 7215 5958"
  }
