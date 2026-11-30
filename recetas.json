@@ -493,7 +493,7 @@
   },
   {
    "id": "body360",
-   "nombre": "Body360 / Lipoescultura (incluye Body 500 y Tummy 360)",
+   "nombre": "Body360 / Lipoescultura (incluye Body 500, Tummy 360 y lipotransferencia a glúteos)",
    "coincide": [
     "lipoescultura",
     "lipo escultura",
@@ -504,7 +504,15 @@
     "body 500",
     "tummy360",
     "tummy 360",
-    "tummy"
+    "tummy",
+    "lipotransferencia a gluteos",
+    "lipotransferencia a glúteos",
+    "injerto de grasa a gluteos",
+    "injerto de grasa a glúteos",
+    "lipoinyeccion de gluteos",
+    "lipoinyección de glúteos",
+    "aumento de gluteos con grasa",
+    "aumento de glúteos con grasa"
    ],
    "procedimiento": "Lipoescultura Body360®",
    "preguntas": [
@@ -939,7 +947,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "a6aae745"
+   "version": "7e709ef4"
   },
   {
    "id": "ribxcar",
@@ -7916,6 +7924,6 @@
   "22:00",
   "24:00"
  ],
- "version": "50f47ecc64dc8d97",
+ "version": "852df2316c46dfcd",
  "generado": "2026-11-30"
 }
