@@ -4011,6 +4011,81 @@ function dibujaTodo(){
    propio un hallazgo de otro día. */
 var NO_SE_HEREDA = ['Exploración física', 'Cierre clínico'];
 
+/* ══════════ LA HISTORIA CLÍNICA MANDA SOBRE LAS DEMÁS NOTAS (1-dic-2026) ══════════
+
+   Pedido de la Dra. Damián: «una vez capturados los datos en la historia
+   clínica, que se hereden al resto de las notas».
+
+   heredaDeHistoria() ya lo hacía, pero sólo hacia ADELANTE: una nota creada
+   después de la historia nacía llena. Lo que no hacía era lo contrario, y es
+   justo su forma de trabajar: abre la hoja frontal primero y luego la historia.
+   Resultado visto en sus expedientes del 1-dic: la ocupación capturada en la
+   historia faltaba en la hoja frontal, y el domicilio quedó distinto en las dos.
+
+   Ahora, cada vez que se guarda la historia clínica, sus datos estables viajan
+   a las demás notas de la paciente. Las reglas las aplica el servidor, en el
+   mismo guardado y con el mismo candado, para que no dependan de la pantalla:
+
+     · Campo vacío en la otra nota          → se llena.
+     · Campo distinto, nota NO impresa      → toma el valor de la historia.
+     · Nota ya impresa, firmada o anulada   → NO se toca. El papel firmado es
+       el expediente (NOM-004, 5.11: sin enmendaduras); se avisa cuál quedó
+       distinta para que el médico decida si la rehace.
+
+   Aquí sólo se calcula QUÉ campos de cada nota son heredables: los que ese
+   formato tiene y no son de la consulta del día, ni datos del documento, ni
+   constantes del consultorio. El VALOR lo toma el servidor de la historia que
+   está guardando, no de lo que mande la pantalla. */
+var NO_SE_PROPAGA = NO_SE_HEREDA.concat(['Control documental', 'Médico', 'Establecimiento']);
+
+function planHerencia_(){
+  if (!TIPO || TIPO.id !== 'historia_clinica') return null;
+  var docs = (EXPEDIENTE && EXPEDIENTE.documentos) || [];
+  var plan = [];
+  docs.forEach(function(x){
+    if (!x || !x.id || x.id === DOC_ID) return;
+    if (x.tipo === 'historia_clinica') return;
+    if (x.campos && x.campos['__anulado']) return;
+    var t = docPorId(x.tipo);
+    if (!t) return;
+    var ids = camposDe(t).filter(function(c){
+      return NO_SE_PROPAGA.indexOf(c.grupo) < 0 && c.control !== 'automatico' &&
+             !CONSTANTES.hasOwnProperty(c.id);
+    }).map(function(c){ return c.id; });
+    if (ids.length) plan.push({ doc_id: x.id, ids: ids });
+  });
+  return plan.length ? plan : null;
+}
+
+/* Lo que el servidor cambió en otras notas se copia también a la memoria de
+   esta pantalla; si no, al abrir la hoja frontal se vería la versión vieja. */
+var AVISO_HERENCIA = '';
+function aplicaHerencia_(h){
+  if (!h) return;
+  var docs = (EXPEDIENTE && EXPEDIENTE.documentos) || [];
+  (h.actualizados || []).forEach(function(a){
+    var x = docs.filter(function(d){ return d.id === a.doc_id; })[0];
+    if (!x) return;
+    if (!x.campos) x.campos = {};
+    for (var k in a.campos) if (a.campos.hasOwnProperty(k)) x.campos[k] = a.campos[k];
+  });
+  var imp = h.impresos_distintos || [];
+  var llave = JSON.stringify(imp);
+  if (!imp.length || llave === AVISO_HERENCIA) return;
+  AVISO_HERENCIA = llave;
+  var partes = imp.map(function(i){
+    var t = docPorId(i.tipo);
+    return '<b>' + ((t && t.nombre) || i.tipo) + '</b> (' +
+           i.campos.map(etiquetaDe).join(', ') + ')';
+  });
+  $('avisoPrefill').className = 'aviso';
+  $('avisoPrefill').innerHTML =
+    'La historia clínica ya no coincide con ' + partes.join('; ') + '. ' +
+    (imp.length === 1 ? 'Esa nota ya se imprimió' : 'Esas notas ya se imprimieron') +
+    ', así que no se cambió: el papel firmado es el expediente. Si el dato ' +
+    'correcto es el de la historia, haga una nota nueva.';
+}
+
 function heredaDeHistoria(){
   var docs = (EXPEDIENTE && EXPEDIENTE.documentos) || [];
   var hc = docs.filter(function(x){ return x.tipo === 'historia_clinica'; })[0];
@@ -4616,7 +4691,8 @@ function cuerpoExpediente(){
     audio_id: AUDIO_ID,
     // la transcripción viaja con el documento: es lo que el médico revisa si
     // un campo no le cuadra, y sin ella la revisión es a ciegas
-    transcripcion: (typeof D !== 'undefined' && D && D.transcripcion) || ''
+    transcripcion: (typeof D !== 'undefined' && D && D.transcripcion) || '',
+    herencia: planHerencia_()
   };
 }
 
@@ -4708,8 +4784,11 @@ function guarda(silencioso){
       DOC_ID = d.doc_id || DOC_ID;
       borraBorrador();
       refrescaEnMemoria(d);
+      aplicaHerencia_(d.herencia);
       botonGuardar(false);
-      selloGuarda('Guardado · ' + (d.guardado || horaCorta_()), 'bien');
+      var nh = (d.herencia && d.herencia.actualizados || []).length;
+      selloGuarda('Guardado · ' + (d.guardado || horaCorta_()) +
+                  (nh ? ' · actualizó ' + nh + (nh === 1 ? ' nota' : ' notas') : ''), 'bien');
       return d;
     })
     .catch(function(e){
