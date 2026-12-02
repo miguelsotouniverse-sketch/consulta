@@ -227,8 +227,13 @@ mudas = [h['id'] for h in ind['hojas']
          and not h.get('coincide') and not h.get('requiere')]
 if mudas:
     raise SystemExit('estas hojas no reconocen nada: %s' % ', '.join(mudas))
+# La preoperatoria no reconoce procedimientos a propósito: vive en su propio
+# documento y se escoge a mano. Si se propusiera por nombre, un «Deep Plane»
+# capturado tendría dos candidatas y la aplicación callaría.
+SIN_RECONOCER = ['preoperatoria']
 mudas = [p['id'] for p in rec['plantillas']
-         if not p.get('coincide') and not p.get('requiere')]
+         if p['id'] not in SIN_RECONOCER
+         and not p.get('coincide') and not p.get('requiere')]
 if mudas:
     raise SystemExit('estas recetas no reconocen nada: %s' % ', '.join(mudas))
 
