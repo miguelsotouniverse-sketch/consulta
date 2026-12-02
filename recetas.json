@@ -1,6 +1,96 @@
 {
  "plantillas": [
   {
+   "id": "preoperatoria",
+   "nombre": "Preoperatoria — lo que se toma antes de la cirugía",
+   "momento": "pre",
+   "procedimiento": "",
+   "conFechaCirugia": true,
+   "coincide": [],
+   "sufijoTitulo": " — antes de la cirugía",
+   "paraPaciente": "Surta estos medicamentos HOY y tómelos como dice arriba. Al salir de la cirugía se le entregará otra receta: estos mismos medicamentos vuelven a aparecer ahí porque se siguen tomando, NO son dosis adicionales.",
+   "preguntas": [
+    {
+     "id": "co2",
+     "etiqueta": "El procedimiento incluye láser CO₂",
+     "tipo": "sino",
+     "obligatoria": true,
+     "enPie": true,
+     "pieSi": "con láser CO₂",
+     "pieNo": "sin láser CO₂",
+     "ayuda": "Decide si la receta lleva el valaciclovir. La profilaxis antiviral es del láser ablativo y empieza el día ANTES del procedimiento: si se contesta tarde, ya no sirve. Sin láser, ese renglón no aplica."
+    }
+   ],
+   "medicamentos": [
+    {
+     "hoja": "general",
+     "nombre": "Amlodipino 5 mg, tabletas.",
+     "indicacion": "Tomar 1 tableta vía oral cada 24 horas durante 10 días. La primera tableta se toma la MAÑANA ANTERIOR a la cirugía y de ahí en adelante una cada día, a la misma hora. Sirve para mantener su presión estable, que es lo que evita que se acumule sangre bajo la piel. No la suspenda porque se sienta bien ni porque su presión salga normal: es justamente lo que la mantiene normal. Si la cifra de arriba baja de 90, lo primero que se suspende es el metoprolol, no éste; si en la siguiente toma sigue por debajo de 90, entonces suspenda también el amlodipino y avísenos. Este medicamento volverá a aparecer en la receta que se le entrega al salir: es el MISMO tratamiento, no una dosis adicional. No compre otra caja ni duplique la toma.",
+     "cantidad": "10 tabletas",
+     "duracion": "10 días, desde la mañana anterior",
+     "horario": {
+      "n": "Amlodipino",
+      "h": [
+       "08:00"
+      ]
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Valaciclovir 500 mg, tabletas.",
+     "indicacion": "Tomar 1 tableta vía oral cada 12 horas durante 10 días, empezando el día ANTES del procedimiento. No la suspenda aunque la piel se vea bien: sirve para evitar que brote herpes sobre la piel tratada con láser, que es la complicación más frecuente de este tratamiento. Este medicamento volverá a aparecer en la receta que se le entrega al salir: es el MISMO tratamiento, no una dosis adicional. No compre otra caja ni duplique la toma.",
+     "cantidad": "20 tabletas",
+     "duracion": "10 días",
+     "horario": {
+      "n": "Valaciclovir",
+      "h": [
+       "08:00",
+       "20:00"
+      ]
+     },
+     "si": {
+      "co2": true
+     }
+    }
+   ],
+   "profilaxis": [],
+   "profilaxisNota": "",
+   "avisos": [
+    {
+     "si": {},
+     "tono": "ojo",
+     "texto": "Esta receta se entrega ANTES de la cirugía, para que la paciente surta y empiece a tiempo. Sus dos renglones vuelven a aparecer en la receta posoperatoria: dígaselo al entregarla, para que no compre dos cajas ni duplique la dosis del antihipertensivo."
+    },
+    {
+     "si": {
+      "co2": true
+     },
+     "tono": "",
+     "texto": "Valaciclovir desde el día ANTERIOR al procedimiento. Si la paciente lo empieza el mismo día, la profilaxis ya perdió su ventana."
+    },
+    {
+     "si": {
+      "co2": false
+     },
+     "tono": "",
+     "texto": "Sin láser CO₂: sólo el amlodipino. Si el plan cambia y se agrega láser, hay que reimprimir esta receta a tiempo."
+    }
+   ],
+   "alarma": [
+    {
+     "t": "Presión por debajo de 90 en la cifra de arriba, mareo al ponerse de pie o desmayo después de tomar el amlodipino."
+    },
+    {
+     "t": "Cualquier reacción a un medicamento: ronchas, comezón, hinchazón de labios o lengua, o dificultad para respirar."
+    },
+    {
+     "t": "Si le brota un fuego labial o una lesión en la piel del rostro antes de la cirugía, avísenos ANTES de venir."
+    }
+   ],
+   "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
+   "version": "9d7f2118"
+  },
+  {
    "id": "deep_plane",
    "nombre": "Deep Plane Facelift",
    "coincide": [
@@ -489,7 +579,8 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "7b6c2d21"
+   "version": "8b66dd7c",
+   "momento": "post"
   },
   {
    "id": "lifting_ceja",
@@ -982,7 +1073,8 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "9f507abe"
+   "version": "399b0adb",
+   "momento": "post"
   },
   {
    "id": "body360",
@@ -1440,7 +1532,8 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "7e709ef4"
+   "version": "9c1a692e",
+   "momento": "post"
   },
   {
    "id": "ribxcar",
@@ -1814,7 +1907,8 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "1a0bfa91"
+   "version": "8c11f48f",
+   "momento": "post"
   },
   {
    "id": "mastopexia",
@@ -2295,7 +2389,8 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "2d5d5bcc"
+   "version": "8f8bddab",
+   "momento": "post"
   },
   {
    "id": "reduccion_mamaria",
@@ -2778,7 +2873,8 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "b6804e55"
+   "version": "e4567f4a",
+   "momento": "post"
   },
   {
    "id": "mamoplastia_aumento",
@@ -3260,7 +3356,8 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "4572924e"
+   "version": "725150cf",
+   "momento": "post"
   },
   {
    "id": "cambio_implantes",
@@ -3748,7 +3845,8 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "81c8e876"
+   "version": "29270da6",
+   "momento": "post"
   },
   {
    "id": "cuerpo_combinada",
@@ -4266,7 +4364,8 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "376c7b82",
+   "version": "3bc217c3",
+   "momento": "post",
    "requiere": [
     "abdominoplastia",
     "mastopexia"
@@ -4719,7 +4818,8 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "a8a2741a"
+   "version": "dd320af4",
+   "momento": "post"
   },
   {
    "id": "blefaroplastia",
@@ -5144,7 +5244,8 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "4c163ac5"
+   "version": "74d2f3e0",
+   "momento": "post"
   },
   {
    "id": "rino_blefaro",
@@ -5634,7 +5735,8 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "65e0b402",
+   "version": "6a53f79c",
+   "momento": "post",
    "requiere": [
     "rinoplastia",
     "blefaro"
@@ -6094,7 +6196,8 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "0058e390"
+   "version": "001bec12",
+   "momento": "post"
   },
   {
    "id": "mentoplastia",
@@ -6338,7 +6441,8 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "4ebf674b"
+   "version": "cef21343",
+   "momento": "post"
   },
   {
    "id": "aloplastia",
@@ -6582,7 +6686,8 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "23991fff"
+   "version": "3c9aa3b4",
+   "momento": "post"
   },
   {
    "id": "implantes_pomulo",
@@ -6865,7 +6970,8 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "3296c996"
+   "version": "fdc368e8",
+   "momento": "post"
   },
   {
    "id": "facial_combinada",
@@ -7464,7 +7570,8 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "d9597233",
+   "version": "86d93a0c",
+   "momento": "post",
    "requiere": [
     "deep plane",
     "blefaro"
@@ -8030,7 +8137,8 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "dae9a923",
+   "version": "c003b4c9",
+   "momento": "post",
    "requiere": [
     "deep plane",
     "co2"
@@ -8173,7 +8281,8 @@
    ],
    "alarma": [],
    "horaNota": "",
-   "version": "aa5f965e"
+   "version": "dbf7b5cf",
+   "momento": "post"
   },
   {
    "id": "morpheus8",
@@ -8277,7 +8386,8 @@
    ],
    "alarma": [],
    "horaNota": "",
-   "version": "565d9d1e"
+   "version": "4a2edacd",
+   "momento": "post"
   },
   {
    "id": "cellfina",
@@ -8514,7 +8624,8 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "224da762"
+   "version": "c088711d",
+   "momento": "post"
   },
   {
    "id": "nanofat",
@@ -8809,7 +8920,8 @@
    "alarma": [],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
    "profilaxisNota": "Repetir si la cirugía pasa de 4 h (cefazolina) o de 6 h (clindamicina).",
-   "version": "ffd23891"
+   "version": "677fa746",
+   "momento": "post"
   },
   {
    "id": "endolift",
@@ -8968,7 +9080,8 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "95189146"
+   "version": "ae82df3e",
+   "momento": "post"
   },
   {
    "id": "otoplastia",
@@ -9381,7 +9494,8 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "2e1f872a"
+   "version": "4d526c9e",
+   "momento": "post"
   }
  ],
  "hojas": [
@@ -9425,6 +9539,6 @@
   "22:00",
   "24:00"
  ],
- "version": "e54b07ee008053ea",
- "generado": "2026-11-30"
+ "version": "a7eb3adaf47e3cb9",
+ "generado": "2026-12-02"
 }

@@ -644,7 +644,8 @@
     "Orden de internamiento",
     "Constancia de acompañante",
     "Indicaciones de consumo VITALIA",
-    "Nota médica"
+    "Nota médica",
+    "Receta preoperatoria"
    ],
    "pista": "",
    "sistema": "App expediente",
@@ -3326,7 +3327,8 @@
    "Orden de internamiento",
    "Constancia de acompañante",
    "Indicaciones de consumo VITALIA",
-   "Nota médica"
+   "Nota médica",
+   "Receta preoperatoria"
   ],
   "ahf": [
    "Diabetes mellitus",
@@ -4855,6 +4857,6 @@
    "izenta": "dehiscente"
   }
  },
- "version": "e04a436b330252c9",
- "generado": "2026-11-29"
+ "version": "28b8b1619d5bf195",
+ "generado": "2026-12-02"
 }

@@ -1134,7 +1134,32 @@ var DOCUMENTOS = [
      el resto se lo lleva la paciente. Ver el bloque RECETA POSTOPERATORIA. */
   { id:'receta_post',        nombre:'Receta postoperatoria',   grupo:'firma',
     icono:'receta', dictado:false, receta:true, firmaDigital:true,
+    momento:'post',
     etiquetas:['Receta postoperatoria'] },
+
+  /* ── RECETA PREOPERATORIA ─────────────────────────────────────────────
+     Pedida el 2-dic-2026: «un formato para imprimir las recetas de los
+     medicamentos que toman mis pacientes el día antes del Deep Plane».
+
+     Los dos medicamentos ya existían dentro de las recetas posoperatorias, y
+     sus indicaciones ya decían que empiezan antes —el amlodipino «la mañana
+     anterior», el valaciclovir «el día antes»—. Lo que fallaba era el
+     momento: esa receta se entrega al alta, cuando el día anterior ya pasó,
+     y la paciente no tenía con qué ir a la farmacia a tiempo.
+
+     Por eso este documento existe aparte y no es una variante del otro: se
+     entrega en otra consulta, lleva otro título y va dirigido a una farmacia
+     antes de la cirugía, no después.
+
+     `momento` es lo que impide el error de prisa: dentro de este documento el
+     selector ofrece ÚNICAMENTE la plantilla preoperatoria, y dentro de la
+     receta posoperatoria ofrece únicamente las 24 de alta. Veinticuatro
+     plantillas en un selector son veinticuatro maneras de escoger la
+     equivocada. */
+  { id:'receta_preop',       nombre:'Receta preoperatoria',    grupo:'firma',
+    icono:'pastilla', dictado:false, receta:true, firmaDigital:true,
+    momento:'pre',
+    etiquetas:['Receta preoperatoria'] },
 
   /* ============================================================
      ORDEN DE INTERNAMIENTO  y  CONSTANCIA DE ACOMPAÑANTE
@@ -3151,7 +3176,14 @@ function plantillaSugerida(){
   if (!RECETAS) return null;
   var proc = plano_(VALORES['proc_nombre'] || '');
   if (!proc) return null;
-  return masEspecifica_(RECETAS.plantillas, proc);
+  /* Sólo entre las del momento del documento abierto. La preoperatoria no
+     declara procedimientos —se escoge a mano—, pero la regla se aplica igual
+     para que una plantilla de alta nunca se proponga sola dentro de la
+     receta preoperatoria. */
+  var momento = (typeof TIPO !== 'undefined' && TIPO && TIPO.momento) || 'post';
+  return masEspecifica_(RECETAS.plantillas.filter(function(p){
+    return (p.momento || 'post') === momento;
+  }), proc);
 }
 
 /* ---------------- la pantalla ---------------- */
@@ -3179,7 +3211,15 @@ function armaReceta(){
     var vac = document.createElement('option');
     vac.value = ''; vac.textContent = '— escoge la plantilla —';
     sel.appendChild(vac);
-    d.plantillas.forEach(function(p){
+    /* Sólo las plantillas del momento de ESTE documento: la preoperatoria no
+       aparece dentro de la receta de alta, ni las 24 de alta dentro de la
+       preoperatoria. Sin esto, el selector de la receta que se entrega antes
+       de la cirugía ofrecería veinticinco opciones de las que veinticuatro
+       están mal. */
+    var momento = TIPO.momento || 'post';
+    d.plantillas.filter(function(p){
+      return (p.momento || 'post') === momento;
+    }).forEach(function(p){
       var o = document.createElement('option');
       o.value = p.id; o.textContent = p.nombre;
       sel.appendChild(o);
@@ -3791,7 +3831,15 @@ function armaPliego_(h, grupo, t, cuantos, s, el){
   var pag = el('div', 'receta');
 
   pag.appendChild(membreteReceta(el));
-  pag.appendChild(el('h1', null, h.titulo.toUpperCase() +
+  /* El título lo pone la HOJA, no la plantilla: «Receta — antibiótico» le dice
+     a la farmacia que esa hoja se retiene, y eso no se renombra. Pero una
+     plantilla puede AGREGARLE algo cuando el papel se confundiría con otro.
+     Lo pide la receta preoperatoria: sus dos renglones vuelven a aparecer en
+     la receta de alta, así que la paciente acaba con dos papeles que dicen
+     «RECETA» y traen el mismo antihipertensivo. El sufijo es lo primero que
+     lee para saber cuál tiene en la mano. */
+  var titulo = h.titulo + ((PLANTILLA && PLANTILLA.sufijoTitulo) || '');
+  pag.appendChild(el('h1', null, titulo.toUpperCase() +
     (cuantos > 1 ? '  ·  HOJA ' + (t + 1) + ' DE ' + cuantos : '')));
   pag.appendChild(fichaReceta(el, s));
 
@@ -3810,7 +3858,12 @@ function armaPliego_(h, grupo, t, cuantos, s, el){
   });
 
   if (h.nota) pag.appendChild(el('div', 'rxNota', h.nota));
-  if (h.paraPaciente && ultima) pag.appendChild(el('div', 'rxPaciente', h.paraPaciente));
+  /* La línea dirigida a la paciente también la puede cambiar la plantilla.
+     «Consérvela hasta terminar el tratamiento» es correcta en la receta de
+     alta y equivocada en la preoperatoria, donde lo que hay que decirle es
+     que surta hoy y que lo que repita después no es una dosis extra. */
+  var paraEl = (PLANTILLA && PLANTILLA.paraPaciente) || h.paraPaciente;
+  if (paraEl && ultima) pag.appendChild(el('div', 'rxPaciente', paraEl));
   /* La caja de signos de alarma pertenece al postoperatorio: la arma la
      plantilla. En una receta de consultorio no hay de dónde sacarla, y poner
      una genérica sería peor que no ponerla. */
@@ -3881,7 +3934,18 @@ function fichaReceta(el, s){
   if (PLANTILLA){
     var proc = s.bichat ? (PLANTILLA.procedimientoBichat || PLANTILLA.procedimiento)
                         : PLANTILLA.procedimiento;
-    fila([['Procedimiento', proc]]);
+    /* Las 24 recetas de alta traen el procedimiento escrito en la plantilla,
+       porque cada una existe para una cirugía. La preoperatoria no: sirve
+       para la que diga el expediente, así que cae al nombre capturado, que
+       `heredaProcedimiento()` ya trajo del consentimiento. Sin esto el
+       renglón salía «—». */
+    fila([['Procedimiento', proc || txt('proc_nombre')]]);
+    /* Y la FECHA de la cirugía, sólo donde la plantilla la pide. La pide la
+       preoperatoria: su indicación dice «la primera tableta se toma la MAÑANA
+       ANTERIOR a la cirugía», y eso no es una instrucción si el papel no dice
+       anterior a qué día. En la receta de alta estorbaría: la cirugía ya pasó. */
+    if (PLANTILLA.conFechaCirugia)
+      fila([['Fecha de la cirugía', fechaLarga_(txt('proc_fecha'))]]);
   }
   fila([['Alergias', alergiasTexto(s)]]);
   return t;
@@ -4010,81 +4074,6 @@ function dibujaTodo(){
    diagnóstico y el plan son los de esta consulta; heredarlos sería firmar como
    propio un hallazgo de otro día. */
 var NO_SE_HEREDA = ['Exploración física', 'Cierre clínico'];
-
-/* ══════════ LA HISTORIA CLÍNICA MANDA SOBRE LAS DEMÁS NOTAS (1-dic-2026) ══════════
-
-   Pedido de la Dra. Damián: «una vez capturados los datos en la historia
-   clínica, que se hereden al resto de las notas».
-
-   heredaDeHistoria() ya lo hacía, pero sólo hacia ADELANTE: una nota creada
-   después de la historia nacía llena. Lo que no hacía era lo contrario, y es
-   justo su forma de trabajar: abre la hoja frontal primero y luego la historia.
-   Resultado visto en sus expedientes del 1-dic: la ocupación capturada en la
-   historia faltaba en la hoja frontal, y el domicilio quedó distinto en las dos.
-
-   Ahora, cada vez que se guarda la historia clínica, sus datos estables viajan
-   a las demás notas de la paciente. Las reglas las aplica el servidor, en el
-   mismo guardado y con el mismo candado, para que no dependan de la pantalla:
-
-     · Campo vacío en la otra nota          → se llena.
-     · Campo distinto, nota NO impresa      → toma el valor de la historia.
-     · Nota ya impresa, firmada o anulada   → NO se toca. El papel firmado es
-       el expediente (NOM-004, 5.11: sin enmendaduras); se avisa cuál quedó
-       distinta para que el médico decida si la rehace.
-
-   Aquí sólo se calcula QUÉ campos de cada nota son heredables: los que ese
-   formato tiene y no son de la consulta del día, ni datos del documento, ni
-   constantes del consultorio. El VALOR lo toma el servidor de la historia que
-   está guardando, no de lo que mande la pantalla. */
-var NO_SE_PROPAGA = NO_SE_HEREDA.concat(['Control documental', 'Médico', 'Establecimiento']);
-
-function planHerencia_(){
-  if (!TIPO || TIPO.id !== 'historia_clinica') return null;
-  var docs = (EXPEDIENTE && EXPEDIENTE.documentos) || [];
-  var plan = [];
-  docs.forEach(function(x){
-    if (!x || !x.id || x.id === DOC_ID) return;
-    if (x.tipo === 'historia_clinica') return;
-    if (x.campos && x.campos['__anulado']) return;
-    var t = docPorId(x.tipo);
-    if (!t) return;
-    var ids = camposDe(t).filter(function(c){
-      return NO_SE_PROPAGA.indexOf(c.grupo) < 0 && c.control !== 'automatico' &&
-             !CONSTANTES.hasOwnProperty(c.id);
-    }).map(function(c){ return c.id; });
-    if (ids.length) plan.push({ doc_id: x.id, ids: ids });
-  });
-  return plan.length ? plan : null;
-}
-
-/* Lo que el servidor cambió en otras notas se copia también a la memoria de
-   esta pantalla; si no, al abrir la hoja frontal se vería la versión vieja. */
-var AVISO_HERENCIA = '';
-function aplicaHerencia_(h){
-  if (!h) return;
-  var docs = (EXPEDIENTE && EXPEDIENTE.documentos) || [];
-  (h.actualizados || []).forEach(function(a){
-    var x = docs.filter(function(d){ return d.id === a.doc_id; })[0];
-    if (!x) return;
-    if (!x.campos) x.campos = {};
-    for (var k in a.campos) if (a.campos.hasOwnProperty(k)) x.campos[k] = a.campos[k];
-  });
-  var imp = h.impresos_distintos || [];
-  var llave = JSON.stringify(imp);
-  if (!imp.length || llave === AVISO_HERENCIA) return;
-  AVISO_HERENCIA = llave;
-  var partes = imp.map(function(i){
-    var t = docPorId(i.tipo);
-    return '<b>' + ((t && t.nombre) || i.tipo) + '</b> (' +
-           i.campos.map(etiquetaDe).join(', ') + ')';
-  });
-  $('avisoPrefill').className = 'aviso';
-  $('avisoPrefill').innerHTML =
-    'La historia clínica ya no coincide con ' + partes.join('; ') + '. ' +
-    (imp.length === 1 ? 'Esa nota ya se imprimió' : 'Esas notas ya se imprimieron') +
-    ', así que no se cambió: el papel firmado es el expediente. Si el dato ' +
-    'correcto es el de la historia, haga una nota nueva.';
-}
 
 function heredaDeHistoria(){
   var docs = (EXPEDIENTE && EXPEDIENTE.documentos) || [];
@@ -4691,8 +4680,7 @@ function cuerpoExpediente(){
     audio_id: AUDIO_ID,
     // la transcripción viaja con el documento: es lo que el médico revisa si
     // un campo no le cuadra, y sin ella la revisión es a ciegas
-    transcripcion: (typeof D !== 'undefined' && D && D.transcripcion) || '',
-    herencia: planHerencia_()
+    transcripcion: (typeof D !== 'undefined' && D && D.transcripcion) || ''
   };
 }
 
@@ -4784,11 +4772,8 @@ function guarda(silencioso){
       DOC_ID = d.doc_id || DOC_ID;
       borraBorrador();
       refrescaEnMemoria(d);
-      aplicaHerencia_(d.herencia);
       botonGuardar(false);
-      var nh = (d.herencia && d.herencia.actualizados || []).length;
-      selloGuarda('Guardado · ' + (d.guardado || horaCorta_()) +
-                  (nh ? ' · actualizó ' + nh + (nh === 1 ? ' nota' : ' notas') : ''), 'bien');
+      selloGuarda('Guardado · ' + (d.guardado || horaCorta_()), 'bien');
       return d;
     })
     .catch(function(e){
