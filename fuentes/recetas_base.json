@@ -522,13 +522,13 @@
     {
      "hoja": "general",
      "nombre": "Rivaroxabán 10 mg, tabletas.",
-     "indicacion": "Tomar 1 tableta vía oral cada 24 horas durante 10 días, a la misma hora. No la suspenda por su cuenta ni tome aspirina ni antiinflamatorios que no estén en esta receta.",
+     "indicacion": "Tomar 1 tableta vía oral cada 24 horas a las 8:00 p.m., durante 10 días. La primera tableta se toma 24 horas después de la inyección de Clexane. No la suspenda por su cuenta ni tome aspirina ni antiinflamatorios que no estén en esta receta.",
      "cantidad": "10 tabletas",
      "duracion": "10 días",
      "horario": {
       "n": "Rivaroxabán",
       "h": [
-       "08:00"
+       "20:00"
       ]
      }
     },
