@@ -74,7 +74,7 @@ const CASOS = [
   ['Rinoplastia + blefaroplastia',             'rino_blefaro',      'rino_blefaro'],
   ['Blefaroplastia',                           'blefaroplastia',    'blefaroplastia'],
   ['Lipoescultura Body360',                    'lipoescultura',     'body360'],
-  ['Lipoescultura + RibXcar',                  'body360_ribxcar',   'body360'],
+  ['Lipoescultura + RibXcar',                  'body360_ribxcar',   'body360_ribxcar'],
   ['RibXcar',                                  'ribxcar',           'ribxcar'],
   ['Body 500',                                 'body500',           'body360'],
   ['Tummy 360',                                'tummy360',          'body360'],
