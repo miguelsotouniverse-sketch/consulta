@@ -2773,7 +2773,12 @@ function masEspecifica_(lista, proc){
         suma += p.length;
         return true;
       });
-      if (todas) suyo = suma;
+      /* Una combinada que reconoció TODOS sus ingredientes gana siempre a
+         una hoja suelta, aunque la suelta tenga una frase más larga: sin
+         este piso, «endolifting facial» (18 letras) le ganaba a
+         «endolift» + «facial» + «co2» (17). Entre dos combinadas sigue
+         ganando la que reconoció más texto. (11-dic-2026) */
+      if (todas) suyo = 1000 + suma;
     }
     (x.coincide || []).forEach(function(c){
       var p = plano_(c);

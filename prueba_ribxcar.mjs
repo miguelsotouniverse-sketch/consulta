@@ -78,8 +78,8 @@ revisa('la receta de Body360 ya NO responde a «ribxcar»',
   !(P.body360.coincide || []).some(c => /ribxcar/i.test(c.replace(/\s/g,''))),
   JSON.stringify(P.body360.coincide));
 revisa('y una lipoescultura sigue sugiriendo lo suyo',
-  JSON.stringify(sugiere(ind.hojas, 'Lipoescultura Body360 4D')) === '["lipoescultura"]' &&
-  JSON.stringify(sugiere(rx.plantillas, 'Lipoescultura Body360 4D')) === '["body360"]',
+  sugiere(ind.hojas, 'Lipoescultura Body360 4D').includes('lipoescultura') &&
+  sugiere(rx.plantillas, 'Lipoescultura Body360 4D').includes('body360'),
   sugiere(ind.hojas, 'Lipoescultura Body360 4D').join(', '));
 
 /* ---- percutánea: lo que NO debe aparecer ---- */

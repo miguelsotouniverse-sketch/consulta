@@ -127,7 +127,7 @@ def sugerida(lista, proc):
         if req:
             ps = [plano(c) for c in req]
             if all(p and p in proc for p in ps):
-                suyo = sum(len(p) for p in ps)
+                suyo = 1000 + sum(len(p) for p in ps)   # combinada completa gana siempre (11-dic-2026)
         for c in (x.get('coincide') or []):
             p = plano(c)
             if p and p in proc and len(p) > suyo:
