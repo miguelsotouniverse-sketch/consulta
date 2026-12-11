@@ -1718,6 +1718,39 @@
     },
     {
      "hoja": "general",
+     "nombre": "Pregabalina 75 mg, cápsulas.",
+     "indicacion": "Tomar 1 cápsula vía oral cada 12 horas durante 7 días, para el dolor de las costillas. No maneje ni realice actividades que requieran estar alerta mientras la tome; puede dar mareo o somnolencia. Levántese despacio.",
+     "si": {
+      "renal": false
+     },
+     "cantidad": "14 cápsulas",
+     "duracion": "7 días",
+     "horario": {
+      "n": "Pregabalina",
+      "h": [
+       "09:00",
+       "21:00"
+      ]
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Pregabalina 75 mg, cápsulas.",
+     "indicacion": "Tomar 1 cápsula vía oral cada 24 horas, por la noche, durante 7 días, para el dolor de las costillas. No maneje ni realice actividades que requieran estar alerta mientras la tome; puede dar mareo o somnolencia. Levántese despacio.",
+     "si": {
+      "renal": true
+     },
+     "cantidad": "7 cápsulas",
+     "duracion": "7 días",
+     "horario": {
+      "n": "Pregabalina",
+      "h": [
+       "21:00"
+      ]
+     }
+    },
+    {
+     "hoja": "general",
      "nombre": "Dexametasona 4 mg, tabletas (Decorex®).",
      "indicacion": "Tomar 1 tableta (4 mg) vía oral cada 24 horas, por la mañana y con alimento, durante 10 días; al terminar los 10 días se suspende. Sirve para bajar la inflamación de los tejidos operados. No la alargue ni la suspenda antes por su cuenta, y si tiene diabetes avísenos: el esteroide sube el azúcar mientras lo toma.",
      "cantidad": "10 tabletas",
@@ -1875,6 +1908,13 @@
      },
      "tono": "ojo",
      "texto": "Paciente menor de 18 años: revise todas las dosis."
+    },
+    {
+     "si": {
+      "renal": true
+     },
+     "tono": "",
+     "texto": "Pregabalina reducida a 75 mg cada 24 horas por función renal disminuida."
     }
    ],
    "alarma": [
@@ -1907,7 +1947,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "8c11f48f",
+   "version": "5835d38c",
    "momento": "post"
   },
   {
@@ -9539,6 +9579,6 @@
   "22:00",
   "24:00"
  ],
- "version": "a7eb3adaf47e3cb9",
- "generado": "2026-12-02"
+ "version": "25bfb8a3e49a0dd2",
+ "generado": "2026-12-11"
 }
