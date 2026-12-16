@@ -386,6 +386,16 @@ pre.tx{white-space:pre-wrap;font-family:var(--sans);font-size:13px;color:var(--g
    como renglón, no como celda vacía, para que quede claro que ahí se escribe. */
 #impresion .tablaHoja.conRenglon td:last-child{min-width:44mm;height:9mm;
   border-bottom:.5pt solid #000}
+/* Tarjetas de ejercicio (guía de rehabilitación facial): tres por renglón, y
+   ninguna se parte entre dos hojas, porque un dibujo en una página y su
+   instrucción en la otra no se entienden. */
+#impresion .ejHoja{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:6px;margin:4px 0 10px}
+#impresion .ejHoja .ej{border:.5pt solid #BDB5AD;padding:6px 7px;text-align:center;
+  page-break-inside:avoid;break-inside:avoid}
+#impresion .ejHoja .dib svg{height:21mm;width:auto;max-width:100%;display:block;margin:0 auto 3px}
+#impresion .ejHoja b{display:block;font-size:9.5pt;font-weight:600;margin-bottom:2px}
+#impresion .ejHoja .tx{font-size:9pt;line-height:1.4}
 #impresion .firmasHoja{margin-top:10px}
 #impresion .firmasHoja td{height:13mm;border-bottom:.5pt solid #000}
 #impresion .firmasHoja td.e{font-size:8pt;width:34%;border-bottom:.5pt solid #000}
@@ -2660,9 +2670,21 @@ function estadoHoja(){
 
 function sinContestarHoja(){
   if (!HOJA) return [];
-  return (HOJA.preguntas || []).filter(function(q){
+  var falta = (HOJA.preguntas || []).filter(function(q){
     return q.obligatoria && !VALORES['ind_' + q.id];
   }).map(function(q){ return q.etiqueta; });
+  /* `alMenosUna`: un grupo de preguntas donde no basta con contestar, alguna
+     tiene que salir distinta de `distinto`. Lo estrenó la guía de
+     rehabilitación facial (16-dic-2026): con las cinco ramas en «sin
+     afectación» la hoja saldría sin un solo ejercicio, con membrete y firma,
+     y eso se lee como un error del consultorio. Sólo se revisa cuando todas
+     las del grupo ya tienen respuesta, para no regañar a media captura. */
+  var g = HOJA.alMenosUna;
+  if (g && !falta.length){
+    var resp = (g.preguntas || []).map(function(id){ return VALORES['ind_' + id] || ''; });
+    if (resp.every(function(v){ return v && v === g.distinto; })) falta.push(g.etiqueta);
+  }
+  return falta;
 }
 
 /* Los bloques que de verdad se imprimen. Un bloque sin `si` siempre entra;
@@ -2670,7 +2692,19 @@ function sinContestarHoja(){
 function bloquesDeHoja(){
   if (!HOJA) return [];
   var s = estadoHoja();
-  return (HOJA.bloques || []).filter(function(b){ return cumple_(b.si, s); });
+  /* `siAlguna` es el «o» que `si` no tiene: el bloque sale si se cumple
+     CUALQUIERA de sus condiciones. Lo pidió la guía de rehabilitación
+     facial, donde la explicación de los ejercicios con ayuda va una sola
+     vez si hay parálisis completa en cualquier rama, en lugar de repetirse
+     en cada zona. */
+  return (HOJA.bloques || []).filter(function(b){
+    if (!cumple_(b.si, s)) return false;
+    if (!b.siAlguna) return true;
+    return Object.keys(b.siAlguna).some(function(k){
+      var c = {}; c[k] = b.siAlguna[k];
+      return cumple_(c, s);
+    });
+  });
 }
 
 /* El catálogo se guarda en memoria para no pedirlo en cada pantalla, pero NO
@@ -5496,6 +5530,27 @@ function pintaHojaImpresa(raiz, el){
 
     } else if (b.t === 'firmas'){
       raiz.appendChild(tablaFirmas_(b.x, el));
+
+    } else if (b.t === 'ejercicios'){
+      /* Tarjetas con dibujo, título e instrucción. Las estrenó la guía de
+         rehabilitación facial: un ejercicio de mímica explicado sólo con
+         palabras se hace mal. El dibujo es SVG que viene del catálogo, que
+         se construye en fuentes/ y no lo escribe nadie desde la pantalla;
+         aun así sólo se acepta si de verdad es un <svg>. */
+      var rej = el('div', 'ejHoja');
+      (b.x || []).forEach(function(e){
+        var tarj = el('div', 'ej');
+        var d = String(e.dibujo || '');
+        if (/^<svg[\s>]/.test(d) && !/<script|on\w+\s*=|javascript:/i.test(d)){
+          var dib = el('div', 'dib');
+          dib.innerHTML = d;
+          tarj.appendChild(dib);
+        }
+        tarj.appendChild(el('b', null, e.titulo));
+        tarj.appendChild(el('div', 'tx', e.texto));
+        rej.appendChild(tarj);
+      });
+      raiz.appendChild(rej);
     }
   });
 
@@ -5508,6 +5563,10 @@ function pintaHojaImpresa(raiz, el){
     .map(function(q){
       var v = VALORES['ind_' + q.id];
       if (!v) return '';
+      /* `pieOmite`: la respuesta que no vale la pena imprimir. En la guía
+         facial, las ramas «sin afectación» llenarían el pie de ruido; lo que
+         identifica qué texto se entregó son las que SÍ están afectadas. */
+      if (q.pieOmite && v === q.pieOmite) return '';
       if (q.tipo === 'sino' || q.tipo === 'casilla'){
         return (v === 'si' ? q.pieSi : q.pieNo) || (q.etiqueta + ': ' + (v === 'si' ? 'sí' : 'no'));
       }

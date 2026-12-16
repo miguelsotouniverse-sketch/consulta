@@ -12641,10 +12641,627 @@
     }
    ],
    "version": "c2d7ffa7"
+  },
+  {
+   "id": "rehabilitacion_facial",
+   "nombre": "Rehabilitación facial — ejercicios frente al espejo",
+   "titulo": "Ejercicios faciales frente al espejo",
+   "coincide": [],
+   "entrada": "Uno o más de los nervios que mueven su cara están inflamados. El movimiento regresa poco a poco, y estos ejercicios ayudan a que regrese de forma correcta y pareja entre los dos lados. Esta guía trae sólo los ejercicios de las zonas que lo necesitan en su caso.",
+   "etiquetaFecha": "Fecha de la cirugía",
+   "alMenosUna": {
+    "preguntas": [
+     "frontal",
+     "cigomatica",
+     "bucal",
+     "marginal",
+     "cervical"
+    ],
+    "distinto": "no",
+    "etiqueta": "al menos una rama afectada"
+   },
+   "preguntas": [
+    {
+     "id": "lado",
+     "etiqueta": "Lado afectado",
+     "tipo": "lista",
+     "obligatoria": true,
+     "enPie": true,
+     "opciones": [
+      [
+       "izquierdo",
+       "Izquierdo"
+      ],
+      [
+       "derecho",
+       "Derecho"
+      ],
+      [
+       "ambos",
+       "Ambos lados"
+      ]
+     ],
+     "ayuda": "Con un solo lado, la hoja lleva el truco de sostener el lado sano con un dedo; con los dos lados ese renglón no aplica y no sale."
+    },
+    {
+     "id": "frontal",
+     "etiqueta": "Rama frontal (frente y cejas)",
+     "tipo": "lista",
+     "obligatoria": true,
+     "enPie": true,
+     "pieOmite": "no",
+     "opciones": [
+      [
+       "no",
+       "Sin afectación"
+      ],
+      [
+       "parcial",
+       "Paresia parcial — hay movimiento"
+      ],
+      [
+       "completa",
+       "Parálisis completa — sin movimiento"
+      ]
+     ],
+     "ayuda": "Vale para las cinco ramas. Parcial: salen los ejercicios activos de esa zona. Completa: salen masaje y movimiento con ayuda, sin ejercicios activos, y se le pide a la paciente avisar al primer movimiento para reimprimir la guía con esa rama en parcial."
+    },
+    {
+     "id": "cigomatica",
+     "etiqueta": "Rama cigomática (sonrisa y mejilla)",
+     "tipo": "lista",
+     "obligatoria": true,
+     "enPie": true,
+     "pieOmite": "no",
+     "opciones": [
+      [
+       "no",
+       "Sin afectación"
+      ],
+      [
+       "parcial",
+       "Paresia parcial — hay movimiento"
+      ],
+      [
+       "completa",
+       "Parálisis completa — sin movimiento"
+      ]
+     ]
+    },
+    {
+     "id": "bucal",
+     "etiqueta": "Rama bucal (labio superior y mejillas)",
+     "tipo": "lista",
+     "obligatoria": true,
+     "enPie": true,
+     "pieOmite": "no",
+     "opciones": [
+      [
+       "no",
+       "Sin afectación"
+      ],
+      [
+       "parcial",
+       "Paresia parcial — hay movimiento"
+      ],
+      [
+       "completa",
+       "Parálisis completa — sin movimiento"
+      ]
+     ]
+    },
+    {
+     "id": "marginal",
+     "etiqueta": "Rama marginal mandibular (labio inferior)",
+     "tipo": "lista",
+     "obligatoria": true,
+     "enPie": true,
+     "pieOmite": "no",
+     "opciones": [
+      [
+       "no",
+       "Sin afectación"
+      ],
+      [
+       "parcial",
+       "Paresia parcial — hay movimiento"
+      ],
+      [
+       "completa",
+       "Parálisis completa — sin movimiento"
+      ]
+     ]
+    },
+    {
+     "id": "cervical",
+     "etiqueta": "Rama cervical (cuello y comisuras)",
+     "tipo": "lista",
+     "obligatoria": true,
+     "enPie": true,
+     "pieOmite": "no",
+     "opciones": [
+      [
+       "no",
+       "Sin afectación"
+      ],
+      [
+       "parcial",
+       "Paresia parcial — hay movimiento"
+      ],
+      [
+       "completa",
+       "Parálisis completa — sin movimiento"
+      ]
+     ]
+    },
+    {
+     "id": "ojo",
+     "etiqueta": "Cierre ocular incompleto (lagoftalmos)",
+     "tipo": "sino",
+     "obligatoria": true,
+     "enPie": true,
+     "pieSi": "con lagoftalmos",
+     "pieOmite": "no",
+     "ayuda": "Agrega el cuidado del ojo —lágrimas de día, gel y cinta de noche— y el ejercicio de cierre palpebral. Con cierre completo no sale nada del ojo."
+    },
+    {
+     "id": "boca",
+     "etiqueta": "Resequedad de boca por la glándula submandibular",
+     "tipo": "sino",
+     "obligatoria": true,
+     "enPie": true,
+     "pieSi": "con boca seca",
+     "pieOmite": "no",
+     "ayuda": "Agrega cómo usar el gel humectante o la saliva artificial. Es para el Deep Plane de cuello; no tiene que ver con el nervio, pero viaja en la misma hoja."
+    },
+    {
+     "id": "hb",
+     "etiqueta": "Grado House-Brackmann (se guarda en el expediente, no se imprime)",
+     "tipo": "lista",
+     "opciones": [
+      [
+       "",
+       "No registrado"
+      ],
+      [
+       "I",
+       "I — normal"
+      ],
+      [
+       "II",
+       "II — disfunción leve"
+      ],
+      [
+       "III",
+       "III — disfunción moderada"
+      ],
+      [
+       "IV",
+       "IV — disfunción moderadamente grave"
+      ],
+      [
+       "V",
+       "V — disfunción grave"
+      ],
+      [
+       "VI",
+       "VI — parálisis total"
+      ]
+     ]
+    }
+   ],
+   "bloques": [
+    {
+     "t": "h",
+     "x": "Cómo hacer sus ejercicios"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Haga sus ejercicios 3 veces al día, 10 repeticiones de cada uno.",
+      "Siéntese frente a un espejo, con buena luz, para ver los dos lados de su cara.",
+      "Despacio: 3 segundos para llegar, 5 para sostener y 3 para relajar.",
+      "Movimientos pequeños y parejos: importa que los dos lados se muevan igual, no la fuerza.",
+      "No deben doler ni causar cansancio. Si eso pasa, descanse y siga en la siguiente sesión."
+     ]
+    },
+    {
+     "t": "nota",
+     "x": "Truco para que los dos lados trabajen igual: si al hacer un ejercicio el lado sano se mueve mucho más, apoye suavemente la yema de un dedo sobre ese lado. Así el lado que se está recuperando hace el trabajo.",
+     "si": {
+      "lado": [
+       "izquierdo",
+       "derecho"
+      ]
+     }
+    },
+    {
+     "t": "nota",
+     "x": "En las zonas donde todavía no hay movimiento, sus ejercicios son de masaje y con ayuda: mantienen el músculo y le enseñan el camino al nervio. En cuanto note el primer movimiento en alguna de ellas, avísenos por el WhatsApp de seguimiento (55 7215 5958): le entregaremos los ejercicios que siguen.",
+     "siAlguna": {
+      "frontal": "completa",
+      "cigomatica": "completa",
+      "bucal": "completa",
+      "marginal": "completa",
+      "cervical": "completa"
+     }
+    },
+    {
+     "t": "h",
+     "x": "Frente y cejas",
+     "si": {
+      "frontal": [
+       "parcial",
+       "completa"
+      ]
+     }
+    },
+    {
+     "t": "ejercicios",
+     "x": [
+      {
+       "dibujo": "<svg viewBox=\"0 0 120 140\" width=\"120\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"60\" cy=\"72\" rx=\"42\" ry=\"54\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M35 42 Q44 36 53 42\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M67 42 Q76 36 85 42\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"58\" r=\"3\" fill=\"#030707\"/><circle cx=\"76\" cy=\"58\" r=\"3\" fill=\"#030707\"/><path d=\"M60 64 L56 82 L62 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M48 101 Q60 104 72 101\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M44 34 L44 22\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/><path d=\"M76 34 L76 22\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/></svg>",
+       "titulo": "Levantar las cejas",
+       "texto": "Levante las dos cejas despacio, como en un gesto de sorpresa. Sostenga 5 segundos y relaje."
+      },
+      {
+       "dibujo": "<svg viewBox=\"0 0 120 140\" width=\"120\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"60\" cy=\"72\" rx=\"42\" ry=\"54\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M35 46 L53 51\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M67 51 L85 46\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"58\" r=\"3\" fill=\"#030707\"/><circle cx=\"76\" cy=\"58\" r=\"3\" fill=\"#030707\"/><path d=\"M60 64 L56 82 L62 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M48 101 Q60 104 72 101\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M34 40 L46 46\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/><path d=\"M86 40 L74 46\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/></svg>",
+       "titulo": "Juntar las cejas",
+       "texto": "Junte las cejas hacia el centro, como al concentrarse, sin apretar los ojos. Sostenga 5 segundos y relaje."
+      }
+     ],
+     "si": {
+      "frontal": "parcial"
+     }
+    },
+    {
+     "t": "ejercicios",
+     "x": [
+      {
+       "dibujo": "<svg viewBox=\"0 0 120 140\" width=\"120\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"60\" cy=\"72\" rx=\"42\" ry=\"54\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M36 48 Q44 45 52 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M68 48 Q76 45 84 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"58\" r=\"3\" fill=\"#030707\"/><circle cx=\"76\" cy=\"58\" r=\"3\" fill=\"#030707\"/><path d=\"M60 64 L56 82 L62 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M48 101 Q60 104 72 101\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M76 44 L76 24\" stroke=\"#8C7F72\" stroke-width=\"2.4\" stroke-dasharray=\"4 3\" marker-end=\"url(#fl)\"/><path d=\"M86 46 L88 28\" stroke=\"#8C7F72\" stroke-width=\"2.4\" stroke-dasharray=\"4 3\" marker-end=\"url(#fl)\"/><rect x=\"87\" y=\"22\" width=\"10\" height=\"28\" rx=\"5\" fill=\"#E9E4DF\" stroke=\"#030707\" stroke-width=\"1.6\" transform=\"rotate(15 92 22)\"/></svg>",
+       "titulo": "Masaje de la frente",
+       "texto": "Con la yema de los dedos, deslice la piel desde la ceja del lado afectado hacia arriba, hasta el nacimiento del cabello. 10 veces, con presión suave."
+      },
+      {
+       "dibujo": "<svg viewBox=\"0 0 120 140\" width=\"120\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"60\" cy=\"72\" rx=\"42\" ry=\"54\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M35 42 Q44 36 53 42\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M67 42 Q76 36 85 42\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"58\" r=\"3\" fill=\"#030707\"/><circle cx=\"76\" cy=\"58\" r=\"3\" fill=\"#030707\"/><path d=\"M60 64 L56 82 L62 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M48 101 Q60 104 72 101\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><rect x=\"75\" y=\"18\" width=\"10\" height=\"28\" rx=\"5\" fill=\"#E9E4DF\" stroke=\"#030707\" stroke-width=\"1.6\" transform=\"rotate(0 80 18)\"/><path d=\"M70 38 L70 26\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/></svg>",
+       "titulo": "Ceja con ayuda",
+       "texto": "Con un dedo, suba suavemente la ceja del lado afectado mientras intenta levantar las dos cejas. Sostenga 5 segundos y relaje."
+      }
+     ],
+     "si": {
+      "frontal": "completa"
+     }
+    },
+    {
+     "t": "h",
+     "x": "Sonrisa y mejilla",
+     "si": {
+      "cigomatica": [
+       "parcial",
+       "completa"
+      ]
+     }
+    },
+    {
+     "t": "ejercicios",
+     "x": [
+      {
+       "dibujo": "<svg viewBox=\"0 0 120 140\" width=\"120\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"60\" cy=\"72\" rx=\"42\" ry=\"54\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M36 48 Q44 45 52 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M68 48 Q76 45 84 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"58\" r=\"3\" fill=\"#030707\"/><circle cx=\"76\" cy=\"58\" r=\"3\" fill=\"#030707\"/><path d=\"M60 64 L56 82 L62 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M44 99 Q60 110 76 99\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M42 97 L31 86\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/><path d=\"M78 97 L89 86\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/></svg>",
+       "titulo": "Sonrisa con labios cerrados",
+       "texto": "Con los labios juntos, lleve las comisuras hacia arriba y hacia las orejas. Sostenga 5 segundos y relaje."
+      },
+      {
+       "dibujo": "<svg viewBox=\"0 0 120 140\" width=\"120\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"60\" cy=\"72\" rx=\"42\" ry=\"54\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M36 48 Q44 45 52 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M68 48 Q76 45 84 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"58\" r=\"3\" fill=\"#030707\"/><circle cx=\"76\" cy=\"58\" r=\"3\" fill=\"#030707\"/><path d=\"M60 64 L56 82 L62 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M42 96 Q60 90 78 96 Q60 114 42 96 Z\" fill=\"#FFFFFF\" stroke=\"#030707\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M45 96.5 Q60 92 75 96.5 L74 101 Q60 98 46 101 Z\" fill=\"#D9D3CD\"/><path d=\"M40 94 L33 82\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/><path d=\"M80 94 L87 82\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/></svg>",
+       "titulo": "Sonrisa mostrando los dientes de arriba",
+       "texto": "Sonría despacio hasta enseñar los dientes de arriba. Busque que los dos lados suban igual. Sostenga 5 segundos."
+      },
+      {
+       "dibujo": "<svg viewBox=\"0 0 120 140\" width=\"120\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"60\" cy=\"72\" rx=\"42\" ry=\"54\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M36 48 Q44 45 52 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M68 48 Q76 45 84 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"58\" r=\"3\" fill=\"#030707\"/><circle cx=\"76\" cy=\"58\" r=\"3\" fill=\"#030707\"/><path d=\"M60 64 L56 82 L62 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M46 99 Q53 94 60 97 Q67 94 74 99 Q60 105 46 99 Z\" fill=\"#FFFFFF\" stroke=\"#030707\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M55 70 Q60 68 65 70\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><path d=\"M54 74 Q60 72 66 74\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><path d=\"M47 101 L42 89\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/><path d=\"M73 101 L78 89\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/></svg>",
+       "titulo": "Arrugar la nariz",
+       "texto": "Arrugue la nariz levantando un poco el labio de arriba, como al sentir un olor fuerte. Sostenga 5 segundos y relaje."
+      }
+     ],
+     "si": {
+      "cigomatica": "parcial"
+     }
+    },
+    {
+     "t": "ejercicios",
+     "x": [
+      {
+       "dibujo": "<svg viewBox=\"0 0 120 140\" width=\"120\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"60\" cy=\"72\" rx=\"42\" ry=\"54\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M36 48 Q44 45 52 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M68 48 Q76 45 84 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"58\" r=\"3\" fill=\"#030707\"/><circle cx=\"76\" cy=\"58\" r=\"3\" fill=\"#030707\"/><path d=\"M60 64 L56 82 L62 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M48 101 Q60 104 72 101\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M78 100 L94 62\" stroke=\"#8C7F72\" stroke-width=\"2.4\" stroke-dasharray=\"4 3\" marker-end=\"url(#fl)\"/><rect x=\"93\" y=\"56\" width=\"10\" height=\"28\" rx=\"5\" fill=\"#E9E4DF\" stroke=\"#030707\" stroke-width=\"1.6\" transform=\"rotate(25 98 56)\"/></svg>",
+       "titulo": "Masaje de la mejilla",
+       "texto": "Con la yema de los dedos, deslice la piel desde la comisura de la boca hacia la sien del lado afectado, en diagonal hacia arriba. 10 veces, con presión suave."
+      },
+      {
+       "dibujo": "<svg viewBox=\"0 0 120 140\" width=\"120\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"60\" cy=\"72\" rx=\"42\" ry=\"54\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M36 48 Q44 45 52 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M68 48 Q76 45 84 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"58\" r=\"3\" fill=\"#030707\"/><circle cx=\"76\" cy=\"58\" r=\"3\" fill=\"#030707\"/><path d=\"M60 64 L56 82 L62 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M44 99 Q60 110 76 99\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><rect x=\"81\" y=\"92\" width=\"10\" height=\"28\" rx=\"5\" fill=\"#E9E4DF\" stroke=\"#030707\" stroke-width=\"1.6\" transform=\"rotate(-40 86 92)\"/><path d=\"M78 97 L89 86\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/></svg>",
+       "titulo": "Sonrisa con ayuda",
+       "texto": "Con un dedo, suba la comisura del lado afectado hacia la oreja mientras intenta sonreír. Sostenga 5 segundos y relaje."
+      }
+     ],
+     "si": {
+      "cigomatica": "completa"
+     }
+    },
+    {
+     "t": "h",
+     "x": "Labio superior y mejillas",
+     "si": {
+      "bucal": [
+       "parcial",
+       "completa"
+      ]
+     }
+    },
+    {
+     "t": "ejercicios",
+     "x": [
+      {
+       "dibujo": "<svg viewBox=\"0 0 120 140\" width=\"120\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"60\" cy=\"72\" rx=\"42\" ry=\"54\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M36 48 Q44 45 52 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M68 48 Q76 45 84 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"58\" r=\"3\" fill=\"#030707\"/><circle cx=\"76\" cy=\"58\" r=\"3\" fill=\"#030707\"/><path d=\"M60 64 L56 82 L62 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><ellipse cx=\"60\" cy=\"101\" rx=\"6\" ry=\"5\" fill=\"#FFFFFF\" stroke=\"#030707\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M55 101 H65\" stroke=\"#030707\" stroke-width=\"1.4\"/><path d=\"M26 82 Q18 96 26 110\" fill=\"none\" stroke=\"#8C7F72\" stroke-width=\"1.5\" stroke-dasharray=\"3 3\"/><path d=\"M94 82 Q102 96 94 110\" fill=\"none\" stroke=\"#8C7F72\" stroke-width=\"1.5\" stroke-dasharray=\"3 3\"/></svg>",
+       "titulo": "Inflar las mejillas",
+       "texto": "Llene de aire las mejillas con los labios cerrados, sin que se escape el aire. Sostenga 5 segundos y suelte."
+      },
+      {
+       "dibujo": "<svg viewBox=\"0 0 120 140\" width=\"120\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"60\" cy=\"72\" rx=\"42\" ry=\"54\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M36 48 Q44 45 52 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M68 48 Q76 45 84 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"58\" r=\"3\" fill=\"#030707\"/><circle cx=\"76\" cy=\"58\" r=\"3\" fill=\"#030707\"/><path d=\"M60 64 L56 82 L62 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><ellipse cx=\"60\" cy=\"101\" rx=\"6\" ry=\"5\" fill=\"#FFFFFF\" stroke=\"#030707\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M55 101 H65\" stroke=\"#030707\" stroke-width=\"1.4\"/><path d=\"M36 101 L48 101\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/><path d=\"M84 101 L72 101\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/></svg>",
+       "titulo": "Labios de beso",
+       "texto": "Junte los labios hacia el frente, como para dar un beso. Sostenga 5 segundos y relaje."
+      },
+      {
+       "dibujo": "<svg viewBox=\"0 0 120 140\" width=\"120\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"60\" cy=\"72\" rx=\"42\" ry=\"54\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M36 48 Q44 45 52 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M68 48 Q76 45 84 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"58\" r=\"3\" fill=\"#030707\"/><circle cx=\"76\" cy=\"58\" r=\"3\" fill=\"#030707\"/><path d=\"M60 64 L56 82 L62 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><ellipse cx=\"60\" cy=\"101\" rx=\"6\" ry=\"5\" fill=\"#FFFFFF\" stroke=\"#030707\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M55 101 H65\" stroke=\"#030707\" stroke-width=\"1.4\"/><path d=\"M36 88 Q60 78 84 88\" fill=\"none\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-start=\"url(#fl)\" marker-end=\"url(#fl)\"/></svg>",
+       "titulo": "Pasar el aire",
+       "texto": "Con la boca cerrada, pase el aire de una mejilla a la otra, despacio, 5 veces por sesión."
+      }
+     ],
+     "si": {
+      "bucal": "parcial"
+     }
+    },
+    {
+     "t": "ejercicios",
+     "x": [
+      {
+       "dibujo": "<svg viewBox=\"0 0 120 140\" width=\"120\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"60\" cy=\"72\" rx=\"42\" ry=\"54\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M36 48 Q44 45 52 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M68 48 Q76 45 84 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"58\" r=\"3\" fill=\"#030707\"/><circle cx=\"76\" cy=\"58\" r=\"3\" fill=\"#030707\"/><path d=\"M60 64 L56 82 L62 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M48 101 Q60 104 72 101\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M66 92 m-7 0 a7 5 0 1 0 14 0 a7 5 0 1 0 -14 0\" fill=\"none\" stroke=\"#8C7F72\" stroke-width=\"2\" stroke-dasharray=\"3 3\"/><rect x=\"81\" y=\"82\" width=\"10\" height=\"28\" rx=\"5\" fill=\"#E9E4DF\" stroke=\"#030707\" stroke-width=\"1.6\" transform=\"rotate(30 86 82)\"/></svg>",
+       "titulo": "Masaje del labio superior",
+       "texto": "Con la yema de los dedos, haga círculos pequeños sobre el labio superior y la mejilla del lado afectado, de la comisura hacia la nariz. 10 veces."
+      },
+      {
+       "dibujo": "<svg viewBox=\"0 0 120 140\" width=\"120\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"60\" cy=\"72\" rx=\"42\" ry=\"54\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M36 48 Q44 45 52 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M68 48 Q76 45 84 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"58\" r=\"3\" fill=\"#030707\"/><circle cx=\"76\" cy=\"58\" r=\"3\" fill=\"#030707\"/><path d=\"M60 64 L56 82 L62 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><ellipse cx=\"60\" cy=\"101\" rx=\"6\" ry=\"5\" fill=\"#FFFFFF\" stroke=\"#030707\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M55 101 H65\" stroke=\"#030707\" stroke-width=\"1.4\"/><rect x=\"85\" y=\"92\" width=\"10\" height=\"28\" rx=\"5\" fill=\"#E9E4DF\" stroke=\"#030707\" stroke-width=\"1.6\" transform=\"rotate(60 90 92)\"/><path d=\"M84 101 L72 101\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/></svg>",
+       "titulo": "Beso con ayuda",
+       "texto": "Con dos dedos, lleve suavemente la comisura del lado afectado hacia el centro mientras intenta juntar los labios. Sostenga 5 segundos."
+      }
+     ],
+     "si": {
+      "bucal": "completa"
+     }
+    },
+    {
+     "t": "h",
+     "x": "Labio inferior",
+     "si": {
+      "marginal": [
+       "parcial",
+       "completa"
+      ]
+     }
+    },
+    {
+     "t": "ejercicios",
+     "x": [
+      {
+       "dibujo": "<svg viewBox=\"0 0 120 140\" width=\"120\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"60\" cy=\"72\" rx=\"42\" ry=\"54\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M36 48 Q44 45 52 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M68 48 Q76 45 84 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"58\" r=\"3\" fill=\"#030707\"/><circle cx=\"76\" cy=\"58\" r=\"3\" fill=\"#030707\"/><path d=\"M60 64 L56 82 L62 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M44 97 Q60 101 76 97 Q60 117 44 97 Z\" fill=\"#FFFFFF\" stroke=\"#030707\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M47 99.5 Q60 103 73 99.5 L72 104 Q60 107.5 48 104 Z\" fill=\"#D9D3CD\"/><path d=\"M60 114 L60 129\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/></svg>",
+       "titulo": "Mostrar los dientes de abajo",
+       "texto": "Baje el labio inferior para enseñar los dientes de abajo. Sostenga 5 segundos y relaje."
+      },
+      {
+       "dibujo": "<svg viewBox=\"0 0 210 140\" width=\"210\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"50\" cy=\"72\" rx=\"38\" ry=\"50\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><circle cx=\"34\" cy=\"60\" r=\"3\" fill=\"#030707\"/><circle cx=\"66\" cy=\"60\" r=\"3\" fill=\"#030707\"/><path d=\"M50 64 L46 82 L52 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M30 99 Q50 103 70 99 Q50 108 30 99 Z\" fill=\"#FFFFFF\" stroke=\"#030707\" stroke-width=\"2\" stroke-linejoin=\"round\"/><ellipse cx=\"160\" cy=\"72\" rx=\"38\" ry=\"50\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><circle cx=\"144\" cy=\"60\" r=\"3\" fill=\"#030707\"/><circle cx=\"176\" cy=\"60\" r=\"3\" fill=\"#030707\"/><path d=\"M160 64 L156 82 L162 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><ellipse cx=\"160\" cy=\"101\" rx=\"7\" ry=\"8\" fill=\"#FFFFFF\" stroke=\"#030707\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M95 72 L115 72\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-start=\"url(#fl)\" marker-end=\"url(#fl)\"/><text x=\"50\" y=\"138\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#030707\">«iii»</text><text x=\"160\" y=\"138\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#030707\">«uuu»</text></svg>",
+       "titulo": "Decir «iii» y «uuu»",
+       "texto": "Diga «iii» estirando los labios y luego «uuu» llevándolos al frente. Alterne despacio."
+      },
+      {
+       "dibujo": "<svg viewBox=\"0 0 120 140\" width=\"120\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"60\" cy=\"72\" rx=\"42\" ry=\"54\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M36 48 Q44 45 52 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M68 48 Q76 45 84 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"58\" r=\"3\" fill=\"#030707\"/><circle cx=\"76\" cy=\"58\" r=\"3\" fill=\"#030707\"/><path d=\"M60 64 L56 82 L62 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M44 106 Q60 95 76 106\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M42 109 L35 119\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/><path d=\"M78 109 L85 119\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/></svg>",
+       "titulo": "Bajar las comisuras",
+       "texto": "Baje las esquinas de la boca, como en un gesto de tristeza. Sostenga 5 segundos y relaje."
+      }
+     ],
+     "si": {
+      "marginal": "parcial"
+     }
+    },
+    {
+     "t": "ejercicios",
+     "x": [
+      {
+       "dibujo": "<svg viewBox=\"0 0 120 140\" width=\"120\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"60\" cy=\"72\" rx=\"42\" ry=\"54\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M36 48 Q44 45 52 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M68 48 Q76 45 84 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"58\" r=\"3\" fill=\"#030707\"/><circle cx=\"76\" cy=\"58\" r=\"3\" fill=\"#030707\"/><path d=\"M60 64 L56 82 L62 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M48 101 Q60 104 72 101\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M72 104 L66 122\" stroke=\"#8C7F72\" stroke-width=\"2.4\" stroke-dasharray=\"4 3\" marker-end=\"url(#fl)\"/><rect x=\"79\" y=\"108\" width=\"10\" height=\"28\" rx=\"5\" fill=\"#E9E4DF\" stroke=\"#030707\" stroke-width=\"1.6\" transform=\"rotate(20 84 108)\"/></svg>",
+       "titulo": "Masaje del labio inferior",
+       "texto": "Con la yema de los dedos, deslice la piel desde la comisura del lado afectado hacia abajo, hacia la barbilla. 10 veces, con presión suave."
+      },
+      {
+       "dibujo": "<svg viewBox=\"0 0 120 140\" width=\"120\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"60\" cy=\"72\" rx=\"42\" ry=\"54\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M36 48 Q44 45 52 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M68 48 Q76 45 84 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"58\" r=\"3\" fill=\"#030707\"/><circle cx=\"76\" cy=\"58\" r=\"3\" fill=\"#030707\"/><path d=\"M60 64 L56 82 L62 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M44 97 Q60 101 76 97 Q60 117 44 97 Z\" fill=\"#FFFFFF\" stroke=\"#030707\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M47 99.5 Q60 103 73 99.5 L72 104 Q60 107.5 48 104 Z\" fill=\"#D9D3CD\"/><rect x=\"71\" y=\"110\" width=\"10\" height=\"28\" rx=\"5\" fill=\"#E9E4DF\" stroke=\"#030707\" stroke-width=\"1.6\" transform=\"rotate(-15 76 110)\"/><path d=\"M68 114 L68 128\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/></svg>",
+       "titulo": "Labio inferior con ayuda",
+       "texto": "Con un dedo, baje suavemente el labio inferior del lado afectado mientras intenta mostrar los dientes de abajo. Sostenga 5 segundos."
+      }
+     ],
+     "si": {
+      "marginal": "completa"
+     }
+    },
+    {
+     "t": "h",
+     "x": "Cuello y comisuras",
+     "si": {
+      "cervical": [
+       "parcial",
+       "completa"
+      ]
+     }
+    },
+    {
+     "t": "p",
+     "x": "Esta rama mueve un músculo delgado del cuello que también baja las comisuras. Cuando es la afectada, el labio inferior puede verse débil aunque su propio nervio esté bien, y suele recuperarse antes que las demás.",
+     "si": {
+      "cervical": [
+       "parcial",
+       "completa"
+      ]
+     }
+    },
+    {
+     "t": "ejercicios",
+     "x": [
+      {
+       "dibujo": "<svg viewBox=\"0 0 120 140\" width=\"120\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"60\" cy=\"72\" rx=\"42\" ry=\"54\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M35 46 L53 51\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M67 51 L85 46\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"58\" r=\"3\" fill=\"#030707\"/><circle cx=\"76\" cy=\"58\" r=\"3\" fill=\"#030707\"/><path d=\"M60 64 L56 82 L62 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M44 106 Q60 95 76 106\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M38 118 L32 138 M82 118 L88 138\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M48 124 L44 136\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/><path d=\"M72 124 L76 136\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/></svg>",
+       "titulo": "Tensar el cuello",
+       "texto": "Baje las comisuras y tense la piel del cuello, como en un gesto de esfuerzo. Sostenga 5 segundos y relaje."
+      }
+     ],
+     "si": {
+      "cervical": "parcial"
+     }
+    },
+    {
+     "t": "ejercicios",
+     "x": [
+      {
+       "dibujo": "<svg viewBox=\"0 0 120 140\" width=\"120\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"60\" cy=\"72\" rx=\"42\" ry=\"54\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M36 48 Q44 45 52 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M68 48 Q76 45 84 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"58\" r=\"3\" fill=\"#030707\"/><circle cx=\"76\" cy=\"58\" r=\"3\" fill=\"#030707\"/><path d=\"M60 64 L56 82 L62 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M44 106 Q60 95 76 106\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><rect x=\"79\" y=\"104\" width=\"10\" height=\"28\" rx=\"5\" fill=\"#E9E4DF\" stroke=\"#030707\" stroke-width=\"1.6\" transform=\"rotate(-20 84 104)\"/><path d=\"M78 109 L85 119\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/></svg>",
+       "titulo": "Comisura con ayuda",
+       "texto": "Con un dedo, baje suavemente la comisura del lado afectado mientras intenta el gesto de esfuerzo. Sostenga 5 segundos."
+      }
+     ],
+     "si": {
+      "cervical": "completa"
+     }
+    },
+    {
+     "t": "h",
+     "x": "Cuidado de su ojo",
+     "si": {
+      "ojo": true
+     }
+    },
+    {
+     "t": "p",
+     "x": "Mientras el párpado no cierre por completo, el ojo se seca con facilidad y hay que protegerlo todos los días.",
+     "si": {
+      "ojo": true
+     }
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Durante el día, póngase lágrimas artificiales en ese ojo cada vez que lo sienta seco o arenoso.",
+      "Por la noche, aplíquese gel o ungüento lubricante y cierre el párpado con una tira de cinta microporosa, sin presionar el ojo.",
+      "Afuera, use lentes oscuros, también en días nublados, para protegerlo del aire y del polvo.",
+      "No se talle el ojo."
+     ],
+     "si": {
+      "ojo": true
+     }
+    },
+    {
+     "t": "ejercicios",
+     "x": [
+      {
+       "dibujo": "<svg viewBox=\"0 0 120 140\" width=\"120\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"60\" cy=\"72\" rx=\"42\" ry=\"54\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M36 48 Q44 45 52 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M68 48 Q76 45 84 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M37 58 Q44 63 51 58\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M69 58 Q76 63 83 58\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M60 64 L56 82 L62 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M48 101 Q60 104 72 101\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M34 46 Q44 41 54 46\" fill=\"none\" stroke=\"#8C7F72\" stroke-width=\"2\" stroke-dasharray=\"3 3\"/><path d=\"M66 46 Q76 41 86 46\" fill=\"none\" stroke=\"#8C7F72\" stroke-width=\"2\" stroke-dasharray=\"3 3\"/></svg>",
+       "titulo": "Cerrar los ojos suavemente",
+       "texto": "Cierre los ojos despacio, sin apretar, y ábralos. Observe que el párpado del lado afectado baje lo más posible."
+      },
+      {
+       "dibujo": "<svg viewBox=\"0 0 120 140\" width=\"120\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8C7F72\"/></marker></defs><ellipse cx=\"60\" cy=\"72\" rx=\"42\" ry=\"54\" fill=\"#F4F2F1\" stroke=\"#030707\" stroke-width=\"2\"/><path d=\"M36 48 Q44 45 52 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M68 48 Q76 45 84 48\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"58\" r=\"3\" fill=\"#030707\"/><circle cx=\"76\" cy=\"58\" r=\"3\" fill=\"#030707\"/><path d=\"M60 64 L56 82 L62 84\" fill=\"none\" stroke=\"#030707\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M48 101 Q60 104 72 101\" fill=\"none\" stroke=\"#030707\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><rect x=\"75\" y=\"26\" width=\"10\" height=\"28\" rx=\"5\" fill=\"#E9E4DF\" stroke=\"#030707\" stroke-width=\"1.6\" transform=\"rotate(0 80 26)\"/><path d=\"M76 50 L76 60\" stroke=\"#8C7F72\" stroke-width=\"2.4\" marker-end=\"url(#fl)\"/></svg>",
+       "titulo": "Párpado con ayuda",
+       "texto": "Con la yema de un dedo, baje suavemente el párpado de arriba del lado afectado hasta cerrarlo, sin presionar el ojo. Sostenga 5 segundos."
+      }
+     ],
+     "si": {
+      "ojo": true
+     }
+    },
+    {
+     "t": "nota",
+     "x": "Si el ojo se pone rojo, le duele o empieza a ver borroso, llame de inmediato al teléfono de urgencias: eso no espera a su cita.",
+     "alarma": true,
+     "si": {
+      "ojo": true
+     }
+    },
+    {
+     "t": "h",
+     "x": "Si siente la boca seca",
+     "si": {
+      "boca": true
+     }
+    },
+    {
+     "t": "p",
+     "x": "Después de la cirugía de cuello es frecuente sentir la boca seca por algunas semanas. Es temporal: las demás glándulas de saliva compensan poco a poco.",
+     "si": {
+      "boca": true
+     }
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Use un gel humectante para boca seca o saliva artificial en spray, sin alcohol. Del gel, ponga en la lengua una tira de aproximadamente 1 cm y extiéndala por toda la boca: encías, paladar y la parte de adentro de las mejillas.",
+      "Úselo cada vez que sienta la boca seca; cada aplicación dura hasta 4 horas.",
+      "Aplíquelo siempre antes de dormir, que es cuando más se reseca la boca.",
+      "Si se lava los dientes o se enjuaga, póngalo después, para que no se retire.",
+      "Tome sorbos de agua con frecuencia y, si puede, use un humidificador en su recámara.",
+      "No use enjuagues con alcohol: resecan más.",
+      "Mientras siga su dieta para la glándula submandibular, no use chicles ni dulces ácidos para producir saliva.",
+      "Si el gel le irrita la boca, suspéndalo y avísenos."
+     ],
+     "si": {
+      "boca": true
+     }
+    },
+    {
+     "t": "h",
+     "x": "Su avance"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "La recuperación se mide en semanas, no en días.",
+      "Cada 2 semanas grabe un video corto haciendo sus ejercicios frente a la cámara y envíelo al WhatsApp de seguimiento (55 7215 5958): así usted y su médico verán cómo va mejorando."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Evite"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Forzar los gestos o hacerlos rápido.",
+      "Mascar chicle como ejercicio.",
+      "Aparatos eléctricos o de estimulación en la cara.",
+      "Tratamientos en la cara que no le haya indicado su médico."
+     ]
+    },
+    {
+     "t": "nota",
+     "x": "Escríbanos al WhatsApp de seguimiento (55 7215 5958) si nota menos movimiento que antes, si aparece en otra zona de la cara o si tiene dolor. Estamos para atenderle."
+    },
+    {
+     "t": "h",
+     "x": "Constancia de entrega"
+    },
+    {
+     "t": "p",
+     "x": "Recibí esta guía de ejercicios y me explicaron cómo hacerlos."
+    },
+    {
+     "t": "firmas",
+     "x": [
+      "Paciente",
+      "Médico que entrega"
+     ]
+    }
+   ],
+   "version": "0f4f1754"
   }
  ],
- "version": "35b6ae62466c2938",
- "generado": "2026-12-11",
+ "version": "cb8b099cece08791",
+ "generado": "2026-12-16",
  "contacto": {
   "whatsapp_seguimiento": "55 7215 5958"
  }

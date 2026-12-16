@@ -82,6 +82,7 @@ python3 fuentes/reconocer_procedimientos.py
 python3 fuentes/agregar_pregabalina_ribxcar.py
 python3 fuentes/receta_body360_5d.py
 python3 fuentes/lipoescultura_y_combinadas_11dic.py
+python3 fuentes/construir_rehabilitacion_facial.py
 ```
 
 Ya no hay ningún `cp` en la cadena: las dos mitades arrancan de un constructor
@@ -103,7 +104,7 @@ Al terminar, los dos archivos de la raíz deben quedar con el **mismo contenido*
 que los publicados —mismo catálogo, mismas versiones de hoja—. Si no quedan,
 algo cambió y hay que averiguar qué antes de subir nada.
 
-Hoy la cadena produce: indicaciones `a3391bbda4c0e9a7` (15 hojas) y recetas
+Hoy la cadena produce: indicaciones `cb8b099cece08791` (38 hojas) y recetas
 `b62d1aee35a6797c` (12 plantillas, 4 pliegos).
 
 **Corra la cadena completa, siempre.** Si se salta un paso, el catálogo que
@@ -227,6 +228,7 @@ receta, nadie lo toma.
 | `construir_hoja_deep_co2.py` | hoja de Deep Plane Facelift **completo** + láser CO₂ |
 | `construir_receta_deep_co2.py` | la receta de esa misma combinación |
 | `construir_hoja_otoplastia.py` | hoja de otoplastia — la única que no sale de fusionar otras |
+| `construir_rehabilitacion_facial.py` | **guía de ejercicios faciales frente al espejo** (16-dic-2026), para paresia o parálisis del nervio facial. Una sola hoja con nueve preguntas —lado, las cinco ramas en «sin afectación / parcial / completa», lagoftalmos, boca seca y House-Brackmann— que cubre las 2,916 combinaciones sin escribir ninguna. Rama parcial: ejercicios activos; completa: masaje y con ayuda. Estrena tres cosas en `index.html`: el bloque `ejercicios` (tarjetas con dibujo SVG), `siAlguna` (el «o» que `si` no tenía) y, a nivel de hoja, `alMenosUna` y `pieOmite`. Lo nuevo y lo pendiente de confirmar está en su encabezado |
 | `construir_receta_otoplastia.py` | la receta de otoplastia, el esqueleto del lifting sin Bichat ni blefaro |
 
 Los dos últimos van **antes** de `agregar_amlodipino_recetas.py`, para que el
@@ -318,6 +320,7 @@ angosta que la ventana y el texto se acomoda distinto.
 | `prueba_nota_libre.mjs` | **que la nota de texto libre no salga en blanco**. Es el único documento del expediente donde el contenido no lo decide la aplicación, así que una hoja con membrete y firma auténticos y sin texto —el peor papel que puede salir de un consultorio— no puede depender de la buena fe de nadie: se oprime el botón de verdad y se comprueba que no llega a la impresora. Defiende además que el título impreso sea el asunto y no «Nota médica» nueve veces, que los párrafos sobrevivan a la impresión, que el papel identifique a la paciente con datos del expediente, y que **ningún otro campo del esquema se cuele** en un papel que va a una institución |
 | `prueba_protector_solar.mjs` | **que la hoja y la receta no manden cosas distintas sobre el protector solar**. La frase «en cuanto la piel esté completamente cerrada» se escribió para el láser ablativo y se copió tal cual a Morpheus8 y a nanofat, donde la piel nunca se abre: la receta mandaba esperar un cierre que no iba a ocurrir mientras la hoja de la misma bolsa decía «desde mañana». Defiende que el protector siga recetado en las cinco plantillas, que el arranque coincida tratamiento por tratamiento, y que la espera al cierre esté donde la piel sí se abre y **sólo** ahí — ponerlo sobre una herida abierta es tan malo como retrasarlo cuatro días sin motivo |
 | `prueba_llevar_zorvix.mjs` | **que el renglón de llevar la historia a Zorvix no desaparezca en silencio**. Se escondía solo cuando la historia clínica llegaba del gateway sin sus campos, y una función que se esconde sin decir nada se lee como una función que se borró: el 27-nov-2026 el médico preguntó por qué la habían quitado, y nadie la había quitado. Ahora aparece igual y explica qué pasa. Defiende además que una historia **anulada** no se ofrezca —lo que se retiró del expediente de aquí no entra al de allá—, que con una anulada y una viva se escoja la viva, y que el código lleve de verdad nombre, fecha de nacimiento, folio y rótulos, porque sin rótulos en Zorvix sale el identificador crudo en pantalla |
+| `prueba_rehabilitacion_facial.mjs` | **las 2,916 combinaciones de la guía facial, una por una**: cada rama parcial con sus activos y sin pasivos, cada completa al revés, ninguna sana con ejercicios, ojo y boca sólo cuando se contestan, el truco del lado sano fuera con los dos lados, ningún ejercicio repetido. Además, que no se imprima con las cinco ramas sanas, que el pie no se llene de «sin afectación», que House-Brackmann se guarde y no se imprima, y que el peor caso no pase de cuatro hojas |
 | `prueba_garganta.mjs` | **el candado de las preguntas de la hoja**: que una hoja con la pregunta sin contestar no se imprima, que contestar cambie lo que sale en el papel, que la respuesta quede impresa en el pie, y que la hoja y la receta de la misma cirugía digan la misma dosis. Además, que en las tres hojas con dieta de la glándula submandibular el texto no ofrezca caramelos que esa misma hoja prohíbe |
 
 `render_hoja.mjs`, `render_receta.mjs` y `render_impresion.mjs` son auxiliares:
