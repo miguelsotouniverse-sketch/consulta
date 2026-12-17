@@ -5334,7 +5334,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "3bc217c3",
+   "version": "332db688",
    "momento": "post",
    "requiere": [
     "abdominoplastia",
@@ -5788,7 +5788,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "dd320af4",
+   "version": "bf053ad8",
    "momento": "post"
   },
   {
@@ -11289,6 +11289,6 @@
   "22:00",
   "24:00"
  ],
- "version": "a35560153f8a2154",
- "generado": "2026-12-11"
+ "version": "744128884acc2944",
+ "generado": "2026-12-17"
 }

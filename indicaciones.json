@@ -31,7 +31,7 @@
       "Posición: duerma y descanse boca arriba, con la cabeza elevada a 45° (dos almohadas firmes o un reclinable). Mantenga esta posición 14 días. No duerma de lado ni boca abajo.",
       "Cuello: manténgalo recto. Para voltear, gire los hombros junto con la cabeza. No flexione el cuello hacia el pecho.",
       "Frío local: compresas frías o gel frío envueltos en un paño delgado, 15 minutos cada hora mientras esté despierta, sobre mejillas y cuello. Nunca aplique hielo directo sobre la piel. Suspenda el frío a las 72 horas.",
-      "Venda: se queda puesta toda la primera semana. No se la quite, no la afloje y no la moje. En sus citas se la abrimos para revisarla y hacer lo que toque, y se la volvemos a poner nosotros: eso es parte del tratamiento y no significa que algo vaya mal. Si se le afloja o se le recorre en casa, no intente acomodarla usted: avísenos.",
+      "Venda: tráigala puesta toda la primera semana, y sí se la puede quitar usted. Retírela cada vez que toque curarse —las curaciones, las cremas, el baño— y vuelva a ponérsela enseguida, firme pero sin que le marque la piel. Si durante el día se le afloja o se le recorre, acomódela usted misma: no espere a la cita, porque una venda floja no comprime. En sus citas se la abrimos nosotros para revisarla y se la volvemos a poner. Avísenos si no logra ajustarla, si le lastima o si le deja marca.",
       "Faja facial: empieza el día 8, al retirarse la venda. Úsela las 24 horas del día durante toda la segunda semana —sólo se la quita para bañarse—. La tercera semana úsela únicamente para dormir, y al terminar el día 21 se suspende. La compresión no se suelta cuando sale la malla: ahí es cuando más se necesita.",
       "Drenajes: si se le colocaron, no se retiran en una fecha fija. Se quitan cuando la cantidad y el aspecto del líquido lo permiten, y eso se revisa en cada cita. Mientras los traiga: no los jale, no los desconecte, no los destape y no los deje colgando —sujételos a su ropa—. Avísenos si uno se sale solo, deja de salir líquido o el líquido se vuelve rojo brillante.",
       "Presión arterial: si usted es hipertensa, tome su medicamento para la presión exactamente a su hora, incluido el día de la cirugía.",
@@ -111,7 +111,7 @@
     {
      "t": "ul",
      "x": [
-      "Mientras traiga la venda —toda la primera semana— báñese de la cintura para abajo y no se moje la cabeza. El baño completo y el lavado de cabello empiezan el día 8, al retirarse la venda, con agua tibia —nunca caliente— y champú de bebé. No frote las incisiones; deje correr el agua y seque con toques suaves con una toalla limpia.",
+      "Los dos primeros días báñese de la cintura para abajo y no se moje la cabeza. A partir del día 3 (72 horas) puede bañarse y lavarse el cabello: quítese la venda, use agua tibia —nunca caliente— y champú de bebé, seque bien el cabello con aire frío y vuelva a ponerse la venda al terminar. No frote las incisiones; deje correr el agua y seque con toques suaves con una toalla limpia.",
       "Secadora solo con aire frío durante 4 semanas. No use plancha ni tenazas de cabello durante 4 semanas.",
       "Tinte, decoloración, keratina o permanente: no antes de 6 semanas."
      ]
@@ -123,7 +123,7 @@
     {
      "t": "ul",
      "x": [
-      "Mientras traiga la venda no toque las incisiones ni meta nada debajo: las revisamos y las curamos nosotros en cada cita. A partir del día 8, al retirarse la venda, límpielas usted 2 veces al día con agua y jabón neutro, seque con gasa y aplique una capa delgada del ungüento indicado en su receta, hasta el retiro de todos los puntos.",
+      "Limpie las incisiones 2 veces al día desde el primer día: quítese la venda, lave con agua y jabón neutro, seque con gasa, aplique una capa delgada del ungüento indicado en su receta y vuelva a ponerse la venda. Así hasta el retiro de todos los puntos. Hágalo siempre con las manos recién lavadas.",
       "No aplique cremas, aceites, remedios caseros ni maquillaje sobre las incisiones hasta que su médico lo autorice en consulta.",
       "No retire costras; se caen solas.",
       "A partir de su cita del mes 1 inicie gel o parches de silicona sobre las cicatrices, 2 veces al día, durante 3 meses."
@@ -383,7 +383,7 @@
      ]
     }
    ],
-   "version": "281436b5",
+   "version": "283749dc",
    "preguntas": [
     {
      "id": "tubo",
@@ -430,7 +430,7 @@
       "Posición: duerma y descanse boca arriba, con la cabeza elevada a 45° (dos almohadas firmes o un reclinable). Mantenga esta posición 14 días. No duerma de lado ni boca abajo.",
       "Cuello: manténgalo recto. Para voltear, gire los hombros junto con la cabeza. No flexione el cuello hacia el pecho.",
       "Frío local: compresas frías o gel frío envueltos en un paño delgado, 15 minutos cada hora mientras esté despierta, sobre mejillas y cuello. Nunca aplique hielo directo sobre la piel. Suspenda el frío a las 72 horas.",
-      "Venda: se queda puesta toda la primera semana. No se la quite, no la afloje y no la moje. En sus citas se la abrimos para revisarla y hacer lo que toque, y se la volvemos a poner nosotros: eso es parte del tratamiento y no significa que algo vaya mal. Si se le afloja o se le recorre en casa, no intente acomodarla usted: avísenos.",
+      "Venda: tráigala puesta toda la primera semana, y sí se la puede quitar usted. Retírela cada vez que toque curarse —las curaciones, las cremas, el baño— y vuelva a ponérsela enseguida, firme pero sin que le marque la piel. Si durante el día se le afloja o se le recorre, acomódela usted misma: no espere a la cita, porque una venda floja no comprime. En sus citas se la abrimos nosotros para revisarla y se la volvemos a poner. Avísenos si no logra ajustarla, si le lastima o si le deja marca.",
       "Presión arterial: si usted es hipertensa, tome su medicamento para la presión exactamente a su hora, incluido el día de la cirugía.",
       "Acompañante: debe estar acompañada por un adulto las primeras 72 horas, día y noche."
      ]
@@ -508,7 +508,7 @@
     {
      "t": "ul",
      "x": [
-      "Mientras traiga la venda —toda la primera semana— báñese de la cintura para abajo y no se moje la cabeza. El baño completo y el lavado de cabello empiezan el día 8, al retirarse la venda, con agua tibia —nunca caliente— y champú de bebé. No frote las incisiones; deje correr el agua y seque con toques suaves con una toalla limpia.",
+      "Los dos primeros días báñese de la cintura para abajo y no se moje la cabeza. A partir del día 3 (72 horas) puede bañarse y lavarse el cabello: quítese la venda, use agua tibia —nunca caliente— y champú de bebé, seque bien el cabello con aire frío y vuelva a ponerse la venda al terminar. No frote las incisiones; deje correr el agua y seque con toques suaves con una toalla limpia.",
       "Secadora solo con aire frío durante 4 semanas. No use plancha ni tenazas de cabello durante 4 semanas.",
       "Tinte, decoloración, keratina o permanente: no antes de 6 semanas."
      ]
@@ -520,7 +520,7 @@
     {
      "t": "ul",
      "x": [
-      "Mientras traiga la venda no toque las incisiones ni meta nada debajo: las revisamos y las curamos nosotros en cada cita. A partir del día 8, al retirarse la venda, límpielas usted 2 veces al día con agua y jabón neutro, seque con gasa y aplique una capa delgada del ungüento indicado en su receta, hasta el retiro de todos los puntos.",
+      "Limpie las incisiones 2 veces al día desde el primer día: quítese la venda, lave con agua y jabón neutro, seque con gasa, aplique una capa delgada del ungüento indicado en su receta y vuelva a ponerse la venda. Así hasta el retiro de todos los puntos. Hágalo siempre con las manos recién lavadas.",
       "No aplique cremas, aceites, remedios caseros ni maquillaje sobre las incisiones hasta que su médico lo autorice en consulta.",
       "No retire costras; se caen solas.",
       "A partir de su cita del mes 1 inicie gel o parches de silicona sobre las cicatrices, 2 veces al día, durante 3 meses."
@@ -738,7 +738,7 @@
      ]
     }
    ],
-   "version": "6cf4d41d",
+   "version": "6b78ec47",
    "preguntas": [
     {
      "id": "tubo",
@@ -8907,7 +8907,7 @@
     },
     {
      "t": "nota",
-     "x": "SI HOY SÓLO PUEDE LEER UNA COSA, LEA ESTO. 1) Boca arriba, cabeza a 45°, día y noche, 14 días. 2) Frío sobre mejillas y cuello, 15 minutos cada hora, siempre con un paño limpio y seco de por medio: nunca directo sobre la piel del láser. 3) No se agache, no cargue más de 2 kg, no puje. 4) La piel tratada con láser nunca debe quedar seca: Cicaplast y vaselina encima, las veces que haga falta, con las manos limpias. 5) No se baña hasta el día 3; la cara sí se lava desde hoy. 6) Tome su presión cada 2 horas y repórtela. 7) Acompañada por un adulto día y noche las primeras 72 horas. Lo demás de esta hoja lo puede leer con calma mañana."
+     "x": "SI HOY SÓLO PUEDE LEER UNA COSA, LEA ESTO. 1) Boca arriba, cabeza a 45°, día y noche, 14 días. 2) Frío sobre mejillas y cuello, 15 minutos cada hora, siempre con un paño limpio y seco de por medio: nunca directo sobre la piel del láser. 3) No se agache, no cargue más de 2 kg, no puje. 4) La piel tratada con láser nunca debe quedar seca: Cicaplast y vaselina encima, las veces que haga falta, con las manos limpias. 5) No se baña hasta el día 3; la cara sí se lava desde hoy. 6) La venda se la quita para curarse y se la vuelve a poner enseguida; nunca la deje floja. 7) Tome su presión cada 2 horas y repórtela. 8) Acompañada por un adulto día y noche las primeras 72 horas. Lo demás de esta hoja lo puede leer con calma mañana."
     },
     {
      "t": "h",
@@ -8930,7 +8930,9 @@
       "Posición: duerma y descanse boca arriba, con la cabeza elevada a 45° (dos almohadas firmes o un reclinable). Mantenga esta posición 14 días. No duerma de lado ni boca abajo.",
       "Cuello: manténgalo recto. Para voltear, gire los hombros junto con la cabeza. No flexione el cuello hacia el pecho.",
       "Frío local: compresas frías o gel frío envueltos en un paño delgado, limpio y seco, 15 minutos cada hora mientras esté despierta, sobre mejillas y cuello. Nunca hielo directo sobre la piel, nunca directamente sobre la piel tratada con láser, y nunca una compresa o un paño que ya se usó. Suspenda el frío a las 72 horas.",
-      "Faja facial: úsela las 24 horas durante los primeros 7 días; solo se retira para bañarse. Del día 8 al 21 úsela únicamente para dormir.",
+      "Venda: tráigala puesta toda la primera semana, y sí se la puede quitar usted. Retírela cada vez que toque curarse —las curaciones, las cremas, el baño— y vuelva a ponérsela enseguida, firme pero sin que le marque la piel. Si durante el día se le afloja o se le recorre, acomódela usted misma: no espere a la cita, porque una venda floja no comprime. En sus citas se la abrimos nosotros para revisarla y se la volvemos a poner. Avísenos si no logra ajustarla, si le lastima o si le deja marca.",
+      "La venda y las cremas no compiten: se alternan. Quítese la venda cada vez que toque aplicar el Clobesol, el Cicaplast o la vaselina, haga la curación con calma y vuelva a ponérsela. La piel tratada no debe quedar seca ni un momento, y la compresión no debe quedar floja: las dos cosas caben si la venda sale y entra tantas veces como haga falta.",
+      "Faja facial: empieza el día 8, al retirarse la venda. Úsela las 24 horas del día durante toda la segunda semana —sólo se la quita para bañarse—. La tercera semana úsela únicamente para dormir, y al terminar el día 21 se suspende. La compresión no se suelta cuando sale la malla: ahí es cuando más se necesita.",
       "Drenajes: si se le colocaron, no se retiran en una fecha fija. Se quitan cuando la cantidad y el aspecto del líquido lo permiten, y eso se revisa en cada cita. Mientras los traiga: no los jale, no los desconecte, no los destape y no los deje colgando —sujételos a su ropa—. Avísenos si uno se sale solo, deja de salir líquido o el líquido se vuelve rojo brillante.",
       "Presión arterial: si usted es hipertensa, tome su medicamento para la presión exactamente a su hora, incluido el día de la cirugía.",
       "Acompañante: debe estar acompañada por un adulto las primeras 72 horas, día y noche.",
@@ -9018,7 +9020,7 @@
     {
      "t": "ul",
      "x": [
-      "Puede bañarse y lavarse el cabello a partir del día 3 (72 horas), con agua tibia —nunca caliente— y champú de bebé. No frote las incisiones; deje correr el agua y seque con toques suaves con una toalla limpia.",
+      "Los dos primeros días báñese de la cintura para abajo y no se moje la cabeza. A partir del día 3 (72 horas) puede bañarse y lavarse el cabello: quítese la venda, use agua tibia —nunca caliente— y champú de bebé, seque bien el cabello con aire frío y vuelva a ponerse la venda al terminar. No frote las incisiones; deje correr el agua y seque con toques suaves con una toalla limpia.",
       "Secadora solo con aire frío durante 4 semanas. No use plancha ni tenazas de cabello durante 4 semanas.",
       "Tinte, decoloración, keratina o permanente: no antes de 6 semanas."
      ]
@@ -9030,7 +9032,7 @@
     {
      "t": "ul",
      "x": [
-      "Limpie las incisiones 2 veces al día con agua y jabón neutro, seque con gasa y aplique una capa delgada del ungüento indicado en su receta, hasta el retiro de todos los puntos.",
+      "Limpie las incisiones 2 veces al día desde el primer día: quítese la venda, lave con agua y jabón neutro, seque con gasa, aplique una capa delgada del ungüento indicado en su receta y vuelva a ponerse la venda. Así hasta el retiro de todos los puntos. Hágalo siempre con las manos recién lavadas.",
       "No aplique cremas, aceites, remedios caseros ni maquillaje sobre las incisiones hasta que su médico lo autorice en consulta.",
       "No retire costras; se caen solas.",
       "A partir de su cita del mes 1 inicie gel o parches de silicona sobre las cicatrices, 2 veces al día, durante 3 meses."
@@ -9239,7 +9241,7 @@
     },
     {
      "t": "p",
-     "x": "Todas son obligatorias. Recepción agenda y confirma cada cita con usted por WhatsApp. Acuda con su faja puesta y con un acompañante a las citas de las primeras 2 semanas."
+     "x": "Todas son obligatorias. Recepción agenda y confirma cada cita con usted por WhatsApp. Acuda con lo que traiga puesto esa semana —la venda la primera, la faja después— y con un acompañante a las citas de las primeras 2 semanas."
     },
     {
      "t": "citas",
@@ -9402,7 +9404,7 @@
      ]
     }
    ],
-   "version": "669ff839",
+   "version": "691e9e62",
    "preguntas": [
     {
      "id": "tubo",
@@ -13260,8 +13262,8 @@
    "version": "0f4f1754"
   }
  ],
- "version": "cb8b099cece08791",
- "generado": "2026-12-16",
+ "version": "d6974e535577bd49",
+ "generado": "2026-12-17",
  "contacto": {
   "whatsapp_seguimiento": "55 7215 5958"
  }
