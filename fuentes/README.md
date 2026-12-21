@@ -85,6 +85,7 @@ python3 fuentes/lipoescultura_y_combinadas_11dic.py
 python3 fuentes/construir_rehabilitacion_facial.py
 python3 fuentes/corregir_horario_rivaroxaban.py
 python3 fuentes/corregir_venda_se_quita_para_curar.py
+python3 fuentes/agregar_kitoscell_silicon.py
 ```
 
 Ya no hay ningún `cp` en la cadena: las dos mitades arrancan de un constructor
@@ -106,8 +107,8 @@ Al terminar, los dos archivos de la raíz deben quedar con el **mismo contenido*
 que los publicados —mismo catálogo, mismas versiones de hoja—. Si no quedan,
 algo cambió y hay que averiguar qué antes de subir nada.
 
-Hoy la cadena produce: indicaciones `cb8b099cece08791` (38 hojas) y recetas
-`b62d1aee35a6797c` (12 plantillas, 4 pliegos).
+Hoy la cadena produce: indicaciones `197c5a9dc79a2cb8` (38 hojas) y recetas
+`7c03558c71b641da` (29 plantillas, 4 pliegos).
 
 **Corra la cadena completa, siempre.** Si se salta un paso, el catálogo que
 suba no trae esa corrección y el texto viejo vuelve a producción sin que nadie

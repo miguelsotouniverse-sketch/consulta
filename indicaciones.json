@@ -123,10 +123,11 @@
     {
      "t": "ul",
      "x": [
-      "Limpie las incisiones 2 veces al día desde el primer día: quítese la venda, lave con agua y jabón neutro, seque con gasa, aplique una capa delgada del ungüento indicado en su receta y vuelva a ponerse la venda. Así hasta el retiro de todos los puntos. Hágalo siempre con las manos recién lavadas.",
+      "Limpie las incisiones 2 veces al día desde el primer día: quítese la venda, lave con agua y jabón neutro, seque con gasa, a partir del día 3 aplique una capa delgada de Kitoscell Q gel y vuelva a ponerse la venda. Así hasta el retiro de todos los puntos. Hágalo siempre con las manos recién lavadas.",
       "No aplique cremas, aceites, remedios caseros ni maquillaje sobre las incisiones hasta que su médico lo autorice en consulta.",
       "No retire costras; se caen solas.",
-      "A partir de su cita del mes 1 inicie gel o parches de silicona sobre las cicatrices, 2 veces al día, durante 3 meses."
+      "Kitoscell Q gel: a partir del día 3, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14 —aunque ya se le hayan retirado los puntos—. Es lo único que se aplica sobre las heridas.",
+      "Gel de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece el gel de silicón. Aplique una capa delgada sobre las cicatrices 2 veces al día y déjelo secar; no lo combine con el Kitoscell. Úselo mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndalo y avísenos."
      ]
     },
     {
@@ -267,7 +268,7 @@
       },
       {
        "cita": "Mes 1",
-       "que": "Revisión de cicatrices, inicio de silicona y fotografías"
+       "que": "Revisión de cicatrices y fotografías"
       },
       {
        "cita": "Mes 3",
@@ -383,7 +384,7 @@
      ]
     }
    ],
-   "version": "283749dc",
+   "version": "f6567172",
    "preguntas": [
     {
      "id": "tubo",
@@ -520,10 +521,11 @@
     {
      "t": "ul",
      "x": [
-      "Limpie las incisiones 2 veces al día desde el primer día: quítese la venda, lave con agua y jabón neutro, seque con gasa, aplique una capa delgada del ungüento indicado en su receta y vuelva a ponerse la venda. Así hasta el retiro de todos los puntos. Hágalo siempre con las manos recién lavadas.",
+      "Limpie las incisiones 2 veces al día desde el primer día: quítese la venda, lave con agua y jabón neutro, seque con gasa, a partir del día 3 aplique una capa delgada de Kitoscell Q gel y vuelva a ponerse la venda. Así hasta el retiro de todos los puntos. Hágalo siempre con las manos recién lavadas.",
       "No aplique cremas, aceites, remedios caseros ni maquillaje sobre las incisiones hasta que su médico lo autorice en consulta.",
       "No retire costras; se caen solas.",
-      "A partir de su cita del mes 1 inicie gel o parches de silicona sobre las cicatrices, 2 veces al día, durante 3 meses."
+      "Kitoscell Q gel: a partir del día 3, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14 —aunque ya se le hayan retirado los puntos—. Es lo único que se aplica sobre las heridas.",
+      "Gel de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece el gel de silicón. Aplique una capa delgada sobre las cicatrices 2 veces al día y déjelo secar; no lo combine con el Kitoscell. Úselo mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndalo y avísenos."
      ]
     },
     {
@@ -634,7 +636,7 @@
       },
       {
        "cita": "Mes 1",
-       "que": "Revisión de cicatrices, inicio de silicona y fotografías"
+       "que": "Revisión de cicatrices y fotografías"
       }
      ]
     },
@@ -738,7 +740,7 @@
      ]
     }
    ],
-   "version": "6b78ec47",
+   "version": "4eb06da4",
    "preguntas": [
     {
      "id": "tubo",
@@ -884,7 +886,9 @@
       "Jabón neutro; deje correr el agua sobre las incisiones sin tallarlas.",
       "Secado a toques con toalla limpia; seque bien las incisiones antes de volver a poner la faja.",
       "Incisiones: manténgalas limpias y secas. No aplique cremas, pomadas, alcohol ni remedios caseros salvo indicación.",
-      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel tratada tiene menos sensibilidad y puede quemarse sin que lo note."
+      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel tratada tiene menos sensibilidad y puede quemarse sin que lo note.",
+      "Kitoscell Q gel: a partir del día 3, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14 —aunque ya se le hayan retirado los puntos—. Es lo único que se aplica sobre las heridas.",
+      "Lámina de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece la lámina. Recórtela a la medida de cada cicatriz y úsela de 12 a 24 horas al día. Quítesela para bañarse, lave la cicatriz y la lámina con agua y jabón neutro, séquelas bien y vuelva a ponerla; no la pegue sobre ninguna crema. Úsela mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndala y avísenos."
      ]
     },
     {
@@ -1103,7 +1107,7 @@
      ]
     }
    ],
-   "version": "eaf957c4",
+   "version": "516a883f",
    "preguntas": [
     {
      "id": "tubo",
@@ -1254,7 +1258,9 @@
       "Jabón neutro; deje correr el agua sobre las incisiones sin tallarlas.",
       "Secado a toques con toalla limpia; seque bien las incisiones antes de volver a poner la faja.",
       "Incisiones: manténgalas limpias y secas. No aplique cremas, pomadas, alcohol ni remedios caseros salvo indicación.",
-      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel tratada tiene menos sensibilidad y puede quemarse sin que lo note."
+      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel tratada tiene menos sensibilidad y puede quemarse sin que lo note.",
+      "Kitoscell Q gel: a partir del día 3, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14 —aunque ya se le hayan retirado los puntos—. Es lo único que se aplica sobre las heridas.",
+      "Lámina de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece la lámina. Recórtela a la medida de cada cicatriz y úsela de 12 a 24 horas al día. Quítesela para bañarse, lave la cicatriz y la lámina con agua y jabón neutro, séquelas bien y vuelva a ponerla; no la pegue sobre ninguna crema. Úsela mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndala y avísenos."
      ]
     },
     {
@@ -1473,7 +1479,7 @@
      ]
     }
    ],
-   "version": "4023638a",
+   "version": "9627ef33",
    "preguntas": [
     {
      "id": "tubo",
@@ -1625,7 +1631,9 @@
       "Jabón neutro; deje correr el agua sobre las incisiones sin tallarlas.",
       "Secado a toques con toalla limpia; seque bien las incisiones antes de volver a poner la faja.",
       "Incisiones: manténgalas limpias y secas. No aplique cremas, pomadas, alcohol ni remedios caseros salvo indicación.",
-      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel tratada tiene menos sensibilidad y puede quemarse sin que lo note."
+      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel tratada tiene menos sensibilidad y puede quemarse sin que lo note.",
+      "Kitoscell Q gel: a partir del día 3, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14 —aunque ya se le hayan retirado los puntos—. Es lo único que se aplica sobre las heridas.",
+      "Lámina de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece la lámina. Recórtela a la medida de cada cicatriz y úsela de 12 a 24 horas al día. Quítesela para bañarse, lave la cicatriz y la lámina con agua y jabón neutro, séquelas bien y vuelva a ponerla; no la pegue sobre ninguna crema. Úsela mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndala y avísenos."
      ]
     },
     {
@@ -1868,7 +1876,7 @@
      ]
     }
    ],
-   "version": "bdffd021",
+   "version": "5abc8bef",
    "preguntas": [
     {
      "id": "tubo",
@@ -2014,7 +2022,9 @@
       "Jabón neutro; deje correr el agua sobre las incisiones sin tallarlas.",
       "Secado a toques con toalla limpia; seque bien las incisiones antes de volver a poner la faja.",
       "Incisiones: manténgalas limpias y secas. No aplique cremas, pomadas, alcohol ni remedios caseros salvo indicación.",
-      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel tratada tiene menos sensibilidad y puede quemarse sin que lo note."
+      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel tratada tiene menos sensibilidad y puede quemarse sin que lo note.",
+      "Kitoscell Q gel: a partir del día 3, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14 —aunque ya se le hayan retirado los puntos—. Es lo único que se aplica sobre las heridas.",
+      "Lámina de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece la lámina. Recórtela a la medida de cada cicatriz y úsela de 12 a 24 horas al día. Quítesela para bañarse, lave la cicatriz y la lámina con agua y jabón neutro, séquelas bien y vuelva a ponerla; no la pegue sobre ninguna crema. Úsela mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndala y avísenos."
      ]
     },
     {
@@ -2233,7 +2243,7 @@
      ]
     }
    ],
-   "version": "7c52f22b",
+   "version": "2da4837c",
    "preguntas": [
     {
      "id": "tubo",
@@ -2385,7 +2395,9 @@
       "Jabón neutro; deje correr el agua sobre las incisiones sin tallarlas.",
       "Secado a toques con toalla limpia; seque bien las incisiones antes de volver a poner la faja.",
       "Incisiones: manténgalas limpias y secas. No aplique cremas, pomadas, alcohol ni remedios caseros salvo indicación.",
-      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel tratada tiene menos sensibilidad y puede quemarse sin que lo note."
+      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel tratada tiene menos sensibilidad y puede quemarse sin que lo note.",
+      "Kitoscell Q gel: a partir del día 3, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14 —aunque ya se le hayan retirado los puntos—. Es lo único que se aplica sobre las heridas.",
+      "Lámina de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece la lámina. Recórtela a la medida de cada cicatriz y úsela de 12 a 24 horas al día. Quítesela para bañarse, lave la cicatriz y la lámina con agua y jabón neutro, séquelas bien y vuelva a ponerla; no la pegue sobre ninguna crema. Úsela mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndala y avísenos."
      ]
     },
     {
@@ -2604,7 +2616,7 @@
      ]
     }
    ],
-   "version": "1a2d2f26",
+   "version": "fda90e4b",
    "preguntas": [
     {
      "id": "tubo",
@@ -3101,7 +3113,9 @@
       "Jabón neutro; deje correr el agua sobre las incisiones sin tallarlas.",
       "Secado a toques con toalla limpia; seque bien las incisiones antes de volver a ponerse la faja y el corset.",
       "Incisiones: manténgalas limpias y secas. No aplique cremas, pomadas, alcohol ni remedios caseros salvo indicación.",
-      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel tratada tiene menos sensibilidad y puede quemarse sin que lo note."
+      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel tratada tiene menos sensibilidad y puede quemarse sin que lo note.",
+      "Kitoscell Q gel: a partir del día 3, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14 —aunque ya se le hayan retirado los puntos—. Es lo único que se aplica sobre las heridas.",
+      "Lámina de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece la lámina. Recórtela a la medida de cada cicatriz y úsela de 12 a 24 horas al día. Quítesela para bañarse, lave la cicatriz y la lámina con agua y jabón neutro, séquelas bien y vuelva a ponerla; no la pegue sobre ninguna crema. Úsela mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndala y avísenos."
      ]
     },
     {
@@ -3334,7 +3348,7 @@
      ]
     }
    ],
-   "version": "b117d9a8",
+   "version": "a5b05367",
    "requiere": [
     "lipoescultura",
     "ribxcar"
@@ -3477,7 +3491,9 @@
       "Cintas adhesivas (si las tiene): no las retire; se caen solas o se retiran por el equipo médico.",
       "Heridas: manténgalas limpias y secas. No aplique cremas, pomadas, alcohol ni remedios caseros salvo indicación.",
       "Cicatrices: una vez cerradas por completo, protéjalas del sol con ropa y protector FPS 50 durante 12 meses. Es normal que se vean rojizas y firmes los primeros meses.",
-      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel del pezón y la areola puede tener menos sensibilidad y quemarse sin que lo note."
+      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel del pezón y la areola puede tener menos sensibilidad y quemarse sin que lo note.",
+      "Kitoscell Q gel: a partir del día 3, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14 —aunque ya se le hayan retirado los puntos—. Es lo único que se aplica sobre las heridas.",
+      "Lámina de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece la lámina. Recórtela a la medida de cada cicatriz y úsela de 12 a 24 horas al día. Quítesela para bañarse, lave la cicatriz y la lámina con agua y jabón neutro, séquelas bien y vuelva a ponerla; no la pegue sobre ninguna crema. Úsela mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndala y avísenos."
      ]
     },
     {
@@ -3713,7 +3729,7 @@
      ]
     }
    ],
-   "version": "3805a85f",
+   "version": "a3c0b1fa",
    "preguntas": [
     {
      "id": "tubo",
@@ -3867,7 +3883,9 @@
       "Cintas adhesivas (si las tiene): no las retire; se caen solas o se retiran por el equipo médico.",
       "Heridas: manténgalas limpias y secas. No aplique cremas, pomadas, alcohol ni remedios caseros salvo indicación.",
       "Cicatrices: una vez cerradas por completo, protéjalas del sol con ropa y protector FPS 50 durante 12 meses. Es normal que se vean rojizas y firmes los primeros meses.",
-      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel del pezón y la areola puede tener menos sensibilidad y quemarse sin que lo note."
+      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel del pezón y la areola puede tener menos sensibilidad y quemarse sin que lo note.",
+      "Kitoscell Q gel: a partir del día 3, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14 —aunque ya se le hayan retirado los puntos—. Es lo único que se aplica sobre las heridas.",
+      "Lámina de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece la lámina. Recórtela a la medida de cada cicatriz y úsela de 12 a 24 horas al día. Quítesela para bañarse, lave la cicatriz y la lámina con agua y jabón neutro, séquelas bien y vuelva a ponerla; no la pegue sobre ninguna crema. Úsela mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndala y avísenos."
      ]
     },
     {
@@ -4103,7 +4121,7 @@
      ]
     }
    ],
-   "version": "9a99dc0f",
+   "version": "faa307dd",
    "preguntas": [
     {
      "id": "tubo",
@@ -4300,7 +4318,9 @@
       "Cintas adhesivas (si las tiene): no las retire; se caen solas o se retiran por el equipo médico.",
       "Heridas: manténgalas limpias y secas. No aplique cremas, pomadas, alcohol ni remedios caseros salvo indicación.",
       "Cicatrices: una vez cerradas por completo, protéjalas del sol con ropa y protector FPS 50 durante 12 meses. Es normal que se vean rojizas y firmes los primeros meses.",
-      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel del pezón y la areola puede tener menos sensibilidad y quemarse sin que lo note."
+      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel del pezón y la areola puede tener menos sensibilidad y quemarse sin que lo note.",
+      "Kitoscell Q gel: a partir del día 3, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14 —aunque ya se le hayan retirado los puntos—. Es lo único que se aplica sobre las heridas.",
+      "Lámina de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece la lámina. Recórtela a la medida de cada cicatriz y úsela de 12 a 24 horas al día. Quítesela para bañarse, lave la cicatriz y la lámina con agua y jabón neutro, séquelas bien y vuelva a ponerla; no la pegue sobre ninguna crema. Úsela mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndala y avísenos."
      ]
     },
     {
@@ -4536,7 +4556,7 @@
      ]
     }
    ],
-   "version": "e28bdc04",
+   "version": "ff8b80e0",
    "preguntas": [
     {
      "id": "tubo",
@@ -4695,7 +4715,9 @@
       "Cintas adhesivas (si las tiene): no las retire; se caen solas o se retiran por el equipo médico.",
       "Heridas: manténgalas limpias y secas. No aplique cremas, pomadas, alcohol ni remedios caseros salvo indicación.",
       "Cicatrices: una vez cerradas por completo, protéjalas del sol con ropa y protector FPS 50 durante 12 meses. Es normal que se vean rojizas y firmes los primeros meses.",
-      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel del pezón y la areola puede tener menos sensibilidad y quemarse sin que lo note."
+      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel del pezón y la areola puede tener menos sensibilidad y quemarse sin que lo note.",
+      "Kitoscell Q gel: a partir del día 3, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14 —aunque ya se le hayan retirado los puntos—. Es lo único que se aplica sobre las heridas.",
+      "Lámina de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece la lámina. Recórtela a la medida de cada cicatriz y úsela de 12 a 24 horas al día. Quítesela para bañarse, lave la cicatriz y la lámina con agua y jabón neutro, séquelas bien y vuelva a ponerla; no la pegue sobre ninguna crema. Úsela mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndala y avísenos."
      ]
     },
     {
@@ -4931,7 +4953,7 @@
      ]
     }
    ],
-   "version": "61fe9112",
+   "version": "e5be2bae",
    "preguntas": [
     {
      "id": "tubo",
@@ -5111,7 +5133,9 @@
       "Cintas adhesivas (si las tiene): no las retire; se caen solas o se retiran por el equipo médico.",
       "Heridas: manténgalas limpias y secas. No aplique cremas, pomadas, alcohol ni remedios caseros salvo indicación.",
       "Cicatrices: una vez cerradas por completo, protéjalas del sol con ropa y protector FPS 50 durante 12 meses. Es normal que se vean rojizas y firmes los primeros meses.",
-      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel tratada tiene menos sensibilidad y pueden quemarse sin que lo note."
+      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel tratada tiene menos sensibilidad y pueden quemarse sin que lo note.",
+      "Kitoscell Q gel: a partir del día 3, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14 —aunque ya se le hayan retirado los puntos—. Es lo único que se aplica sobre las heridas.",
+      "Lámina de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece la lámina. Recórtela a la medida de cada cicatriz y úsela de 12 a 24 horas al día. Quítesela para bañarse, lave la cicatriz y la lámina con agua y jabón neutro, séquelas bien y vuelva a ponerla; no la pegue sobre ninguna crema. Úsela mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndala y avísenos."
      ]
     },
     {
@@ -5352,7 +5376,7 @@
      ]
     }
    ],
-   "version": "efacef33"
+   "version": "58ecc7d1"
   },
   {
    "id": "cuerpo_combinada",
@@ -5554,7 +5578,9 @@
       "Cintas adhesivas (si las tiene): no las retire; se caen solas o se retiran por el equipo médico.",
       "Heridas: manténgalas limpias y secas. No aplique cremas, pomadas, alcohol ni remedios caseros salvo indicación.",
       "Cicatrices: una vez cerradas por completo, protéjalas del sol con ropa y protector FPS 50 durante 12 meses. Es normal que se vean rojizas y firmes los primeros meses.",
-      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel tratada y la del pezón tienen menos sensibilidad y pueden quemarse sin que lo note."
+      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel tratada y la del pezón tienen menos sensibilidad y pueden quemarse sin que lo note.",
+      "Kitoscell Q gel: a partir del día 3, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14 —aunque ya se le hayan retirado los puntos—. Es lo único que se aplica sobre las heridas.",
+      "Lámina de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece la lámina. Recórtela a la medida de cada cicatriz y úsela de 12 a 24 horas al día. Quítesela para bañarse, lave la cicatriz y la lámina con agua y jabón neutro, séquelas bien y vuelva a ponerla; no la pegue sobre ninguna crema. Úsela mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndala y avísenos."
      ]
     },
     {
@@ -5805,7 +5831,7 @@
      ]
     }
    ],
-   "version": "14f6aa9e",
+   "version": "3bd5c763",
    "requiere": [
     "abdominoplastia",
     "mastopexia"
@@ -5907,7 +5933,9 @@
       "Anteojos: no los apoye sobre la nariz durante 6 semanas. Use lentes de contacto o péguelos con cinta a la frente.",
       "Presión sobre la nariz: nada de cubrebocas apretados, antifaces para dormir ni cargar a niños o mascotas que puedan golpearle la cara.",
       "Sol: la piel de la nariz se mancha con facilidad. Use gorra y protector FPS 50 durante 6 meses.",
-      "Después de retirar la férula: toque la nariz con suavidad; no la masajee ni la apriete salvo indicación."
+      "Después de retirar la férula: toque la nariz con suavidad; no la masajee ni la apriete salvo indicación.",
+      "Kitoscell Q gel: a partir del día 8, cuando termine el ungüento con antibiótico, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14. No use el ungüento y el Kitoscell juntos: uno sustituye al otro.",
+      "Gel de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece el gel de silicón. Aplique una capa delgada sobre las cicatrices 2 veces al día y déjelo secar; no lo combine con el Kitoscell. Úselo mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndalo y avísenos."
      ]
     },
     {
@@ -6134,7 +6162,7 @@
      ]
     }
    ],
-   "version": "0df1a710",
+   "version": "f7eac59e",
    "preguntas": [
     {
      "id": "tubo",
@@ -6569,10 +6597,12 @@
      "x": [
       "Cintas o apósito: manténgalos secos. Si una orilla se despega, no la jale ni la vuelva a pegar; llámenos.",
       "Baño: puede bañarse a partir de las 24–48 horas. Lave la cara con una toallita húmeda evitando la herida, y seque a toques.",
-      "A partir de que le retiremos las cintas, limpie la herida 2 veces al día con agua y jabón neutro, seque con gasa y aplique una capa delgada del ungüento indicado en su receta, hasta el retiro de los puntos.",
+      "A partir de que le retiremos las cintas, limpie la herida 2 veces al día con agua y jabón neutro, seque con gasa y aplique una capa delgada de Kitoscell Q gel, hasta el retiro de los puntos.",
       "No retire costras; se caen solas. No aplique cremas, aceites, alcohol, remedios caseros ni maquillaje sobre la herida hasta que se lo autoricemos en consulta.",
       "Sol: use protector FPS 50 sobre la cicatriz todos los días durante 6 meses; la cicatriz nueva se mancha con facilidad.",
-      "Nada de masaje ni de aparatos sobre la zona (radiofrecuencia, ultrasonido, drenaje) salvo que el Dr. Soto lo indique."
+      "Nada de masaje ni de aparatos sobre la zona (radiofrecuencia, ultrasonido, drenaje) salvo que el Dr. Soto lo indique.",
+      "Kitoscell Q gel: a partir del día 3, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14 —aunque ya se le hayan retirado los puntos—. Es lo único que se aplica sobre las heridas.",
+      "Gel de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece el gel de silicón. Aplique una capa delgada sobre las cicatrices 2 veces al día y déjelo secar; no lo combine con el Kitoscell. Úselo mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndalo y avísenos."
      ]
     },
     {
@@ -6791,7 +6821,7 @@
      ]
     }
    ],
-   "version": "13a28b31",
+   "version": "a70ecfe2",
    "preguntas": [
     {
      "id": "tubo",
@@ -6894,10 +6924,12 @@
      "x": [
       "Cintas o apósito: manténgalos secos. Si una orilla se despega, no la jale ni la vuelva a pegar; llámenos.",
       "Baño: puede bañarse a partir de las 24–48 horas. Lave la cara con una toallita húmeda evitando la herida, y seque a toques.",
-      "A partir de que le retiremos las cintas, limpie la herida 2 veces al día con agua y jabón neutro, seque con gasa y aplique una capa delgada del ungüento indicado en su receta, hasta el retiro de los puntos.",
+      "A partir de que le retiremos las cintas, limpie la herida 2 veces al día con agua y jabón neutro, seque con gasa y aplique una capa delgada de Kitoscell Q gel, hasta el retiro de los puntos.",
       "No retire costras; se caen solas. No aplique cremas, aceites, alcohol, remedios caseros ni maquillaje sobre la herida hasta que se lo autoricemos en consulta.",
       "Sol: use protector FPS 50 sobre la cicatriz todos los días durante 6 meses; la cicatriz nueva se mancha con facilidad.",
-      "Nada de masaje ni de aparatos sobre la zona (radiofrecuencia, ultrasonido, drenaje) salvo que el Dr. Soto lo indique."
+      "Nada de masaje ni de aparatos sobre la zona (radiofrecuencia, ultrasonido, drenaje) salvo que el Dr. Soto lo indique.",
+      "Kitoscell Q gel: a partir del día 3, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14 —aunque ya se le hayan retirado los puntos—. Es lo único que se aplica sobre las heridas.",
+      "Gel de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece el gel de silicón. Aplique una capa delgada sobre las cicatrices 2 veces al día y déjelo secar; no lo combine con el Kitoscell. Úselo mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndalo y avísenos."
      ]
     },
     {
@@ -7116,7 +7148,7 @@
      ]
     }
    ],
-   "version": "5ccad2c9",
+   "version": "df998edc",
    "preguntas": [
     {
      "id": "tubo",
@@ -7225,7 +7257,9 @@
       "Maquillaje en los ojos (sombras, delineador, rímel) y pestañas postizas: no los use durante 2 semanas, ni sobre las heridas hasta que estén completamente cerradas.",
       "Lentes oscuros al salir: protegen del sol, el viento y el polvo.",
       "Cremas y remedios caseros: no aplique ninguno sobre las heridas salvo indicación.",
-      "Cicatrices: una vez cerradas, protéjalas del sol con lentes oscuros y protector FPS 50 durante 6 meses."
+      "Cicatrices: una vez cerradas, protéjalas del sol con lentes oscuros y protector FPS 50 durante 6 meses.",
+      "Kitoscell Q gel: a partir del día 3, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14 —aunque ya se le hayan retirado los puntos—. Es lo único que se aplica sobre las heridas. En los párpados, sólo sobre la herida y sin que le entre al ojo.",
+      "Gel de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece el gel de silicón. Aplique una capa delgada sobre las cicatrices 2 veces al día y déjelo secar; no lo combine con el Kitoscell. Úselo mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndalo y avísenos."
      ]
     },
     {
@@ -7446,7 +7480,7 @@
      ]
     }
    ],
-   "version": "fe7dd580",
+   "version": "cf37a9aa",
    "preguntas": [
     {
      "id": "tubo",
@@ -7569,7 +7603,9 @@
       "Maquillaje en los ojos (sombras, delineador, rímel) y pestañas postizas: no los use durante 2 semanas, ni sobre las heridas hasta que estén completamente cerradas.",
       "ANTEOJOS Y LENTES DE CONTACTO. Nada debe apoyarse sobre su nariz durante 6 semanas, y los lentes de contacto no se usan durante las 2 primeras. Esas dos semanas son las difíciles: si necesita sus anteojos de graduación, péguelos con cinta a la frente o use un soporte de frente, de modo que el armazón no toque la nariz en ningún momento. A partir de la semana 2 ya puede usar lentes de contacto, y los anteojos vuelven a apoyarse en la nariz a partir de la semana 6.",
       "Lentes oscuros al salir: protegen los ojos del sol, el viento y el polvo, pero tampoco se apoyan en la nariz las primeras 6 semanas — péguelos a la frente igual que los de graduación, o use una gorra de ala ancha mientras tanto.",
-      "Sol: la piel de la nariz y las cicatrices de los párpados se manchan con facilidad. Gorra y protector FPS 50 durante 6 meses, todos los días."
+      "Sol: la piel de la nariz y las cicatrices de los párpados se manchan con facilidad. Gorra y protector FPS 50 durante 6 meses, todos los días.",
+      "Kitoscell Q gel: a partir del día 8, cuando termine el ungüento con antibiótico, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14. No use el ungüento y el Kitoscell juntos: uno sustituye al otro. En los párpados, sólo sobre la herida y sin que le entre al ojo.",
+      "Gel de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece el gel de silicón. Aplique una capa delgada sobre las cicatrices 2 veces al día y déjelo secar; no lo combine con el Kitoscell. Úselo mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndalo y avísenos."
      ]
     },
     {
@@ -7822,7 +7858,7 @@
      ]
     }
    ],
-   "version": "8e299475",
+   "version": "d366844f",
    "requiere": [
     "rinoplastia",
     "blefaro"
@@ -7996,7 +8032,9 @@
       "Jabón neutro; deje correr el agua sobre las incisiones sin tallarlas.",
       "Secado a toques con toalla limpia; seque bien las incisiones antes de volver a poner la faja.",
       "Incisiones: manténgalas limpias y secas. No aplique cremas, pomadas, alcohol ni remedios caseros salvo indicación.",
-      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel tratada tiene menos sensibilidad y puede quemarse sin que lo note."
+      "Calor y frío local: no aplique compresas calientes, bolsas de agua ni hielo directo. La piel tratada tiene menos sensibilidad y puede quemarse sin que lo note.",
+      "Kitoscell Q gel: a partir del día 8, cuando termine el ungüento con antibiótico, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14. No use el ungüento y el Kitoscell juntos: uno sustituye al otro.",
+      "Lámina de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece la lámina. Recórtela a la medida de cada cicatriz y úsela de 12 a 24 horas al día. Quítesela para bañarse, lave la cicatriz y la lámina con agua y jabón neutro, séquelas bien y vuelva a ponerla; no la pegue sobre ninguna crema. Úsela mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndala y avísenos."
      ]
     },
     {
@@ -8254,7 +8292,7 @@
      ]
     }
    ],
-   "version": "8bd7787c"
+   "version": "3bdacba8"
   },
   {
    "id": "facial_combinada",
@@ -8411,7 +8449,8 @@
       "Limpie la herida bajo el mentón 2 veces al día con agua y jabón neutro, seque con gasa y aplique una capa delgada del ungüento indicado en su receta, hasta el retiro de los puntos.",
       "No aplique cremas, aceites, remedios caseros ni maquillaje sobre las incisiones hasta que su médico lo autorice en consulta.",
       "No retire costras; se caen solas.",
-      "A partir de su cita del mes 1 inicie gel o parches de silicona sobre las cicatrices, 2 veces al día, durante 3 meses.",
+      "Kitoscell Q gel: a partir del día 8, cuando termine el ungüento con antibiótico, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14. No use el ungüento y el Kitoscell juntos: uno sustituye al otro. Póngalo sólo en las heridas, nunca sobre la piel tratada con láser. En los párpados, sólo sobre la herida y sin que le entre al ojo.",
+      "Gel de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece el gel de silicón. Aplique una capa delgada sobre las cicatrices 2 veces al día y déjelo secar; no lo combine con el Kitoscell. Úselo mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndalo y avísenos.",
       "Use prendas que se abotonen o cierren por delante durante 14 días: pasar una prenda por la cabeza estira el cuello y roza la herida del mentón.",
       "Secadora, plancha y tenazas: sólo aire frío durante 4 semanas. El calor sobre la piel recién tratada con láser la mancha.",
       "Tinte, decoloración o keratina: no antes de 6 semanas. El producto escurre al cuello, y la piel tratada con láser lo absorbe."
@@ -8687,7 +8726,7 @@
       },
       {
        "cita": "Mes 1",
-       "que": "Revisión de cicatrices, inicio de silicona y fotografías"
+       "que": "Revisión de cicatrices y fotografías"
       },
       {
        "cita": "Mes 3",
@@ -8867,7 +8906,7 @@
      ]
     }
    ],
-   "version": "715a8c45",
+   "version": "df1df1d3",
    "preguntas": [
     {
      "id": "tubo",
@@ -9032,10 +9071,11 @@
     {
      "t": "ul",
      "x": [
-      "Limpie las incisiones 2 veces al día desde el primer día: quítese la venda, lave con agua y jabón neutro, seque con gasa, aplique una capa delgada del ungüento indicado en su receta y vuelva a ponerse la venda. Así hasta el retiro de todos los puntos. Hágalo siempre con las manos recién lavadas.",
+      "Limpie las incisiones 2 veces al día desde el primer día: quítese la venda, lave con agua y jabón neutro, seque con gasa, a partir del día 3 aplique una capa delgada de Kitoscell Q gel y vuelva a ponerse la venda. Así hasta el retiro de todos los puntos. Hágalo siempre con las manos recién lavadas.",
       "No aplique cremas, aceites, remedios caseros ni maquillaje sobre las incisiones hasta que su médico lo autorice en consulta.",
       "No retire costras; se caen solas.",
-      "A partir de su cita del mes 1 inicie gel o parches de silicona sobre las cicatrices, 2 veces al día, durante 3 meses."
+      "Kitoscell Q gel: a partir del día 3, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14 —aunque ya se le hayan retirado los puntos—. Es lo único que se aplica sobre las heridas. Póngalo sólo en las heridas, nunca sobre la piel tratada con láser.",
+      "Gel de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece el gel de silicón. Aplique una capa delgada sobre las cicatrices 2 veces al día y déjelo secar; no lo combine con el Kitoscell. Úselo mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndalo y avísenos."
      ]
     },
     {
@@ -9265,7 +9305,7 @@
       },
       {
        "cita": "Mes 1",
-       "que": "Revisión de cicatrices, inicio de silicona y fotografías"
+       "que": "Revisión de cicatrices y fotografías"
       },
       {
        "cita": "Mes 3",
@@ -9404,7 +9444,7 @@
      ]
     }
    ],
-   "version": "691e9e62",
+   "version": "ffa871a2",
    "preguntas": [
     {
      "id": "tubo",
@@ -11293,7 +11333,8 @@
       "Limpie las incisiones 2 veces al día con agua y jabón neutro, seque con gasa y aplique una capa delgada del ungüento indicado en su receta, hasta el retiro de todos los puntos.",
       "No aplique cremas, aceites, remedios caseros ni maquillaje sobre las incisiones hasta que su médico lo autorice en consulta.",
       "No retire costras; se caen solas.",
-      "A partir de su cita del mes 1 inicie gel o parches de silicona sobre las cicatrices, 2 veces al día, durante 3 meses."
+      "Kitoscell Q gel: a partir del día 8, cuando termine el ungüento con antibiótico, aplique una capa delgada sobre sus heridas 3 veces al día, después de limpiarlas, hasta el día 14. No use el ungüento y el Kitoscell juntos: uno sustituye al otro.",
+      "Gel de silicón para cicatrices: el día 14, con las heridas completamente cerradas —sin costras ni puntos—, suspenda el Kitoscell Q y empiece el gel de silicón. Aplique una capa delgada sobre las cicatrices 2 veces al día y déjelo secar; no lo combine con el Kitoscell. Úselo mínimo 3 meses. Si a los 3 meses la cicatriz sigue rosada, engrosada o con comezón, continúe hasta los 6 meses. Si le irrita la piel, suspéndalo y avísenos."
      ]
     },
     {
@@ -11422,7 +11463,7 @@
       },
       {
        "cita": "Mes 1",
-       "que": "Revisión de cicatrices, inicio de silicona y fotografías"
+       "que": "Revisión de cicatrices y fotografías"
       },
       {
        "cita": "Mes 3",
@@ -11531,7 +11572,7 @@
      ]
     }
    ],
-   "version": "01b610de",
+   "version": "ecad3278",
    "preguntas": [
     {
      "id": "tubo",
@@ -13262,8 +13303,8 @@
    "version": "0f4f1754"
   }
  ],
- "version": "d6974e535577bd49",
- "generado": "2026-12-17",
+ "version": "197c5a9dc79a2cb8",
+ "generado": "2026-12-20",
  "contacto": {
   "whatsapp_seguimiento": "55 7215 5958"
  }

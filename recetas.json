@@ -411,6 +411,28 @@
     },
     {
      "hoja": "general",
+     "nombre": "Pirfenidona 8 % / dialil óxido de disulfuro modificado, gel tópico (Kitoscell Q®), tubo de 40 g.",
+     "indicacion": "Aplicar una capa delgada sobre las heridas 3 veces al día, después de limpiarlas, del día 3 al día 14 posoperatorio. Sólo sobre las heridas.",
+     "cantidad": "1 tubo de 40 g",
+     "duracion": "Días 3 a 14",
+     "horario": {
+      "n": "Kitoscell Q en heridas",
+      "t": "Mañana, tarde y noche (días 3 a 14)"
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Gel de silicón para cicatrices, tubo de 15 g.",
+     "indicacion": "A partir del día 14, con las heridas cerradas y sin costras: suspender el Kitoscell Q y aplicar una capa delgada sobre las cicatrices 2 veces al día. Mínimo 3 meses; hasta 6 meses si la cicatriz sigue rosada, engrosada o con comezón.",
+     "cantidad": "1 tubo de 15 g (reponer al terminarse)",
+     "duracion": "3 a 6 meses",
+     "horario": {
+      "n": "Gel de silicón",
+      "t": "Mañana y noche, desde el día 14"
+     }
+    },
+    {
+     "hoja": "general",
      "nombre": "Senósidos A-B 8.6 mg, tabletas.",
      "indicacion": "Tomar 2 tabletas por la noche solo si no ha evacuado en 48 horas.",
      "cantidad": "20 tabletas",
@@ -579,7 +601,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "8b66dd7c",
+   "version": "9579c80e",
    "momento": "post"
   },
   {
@@ -905,6 +927,28 @@
     },
     {
      "hoja": "general",
+     "nombre": "Pirfenidona 8 % / dialil óxido de disulfuro modificado, gel tópico (Kitoscell Q®), tubo de 40 g.",
+     "indicacion": "Aplicar una capa delgada sobre las heridas 3 veces al día, después de limpiarlas, del día 3 al día 14 posoperatorio. Sólo sobre las heridas.",
+     "cantidad": "1 tubo de 40 g",
+     "duracion": "Días 3 a 14",
+     "horario": {
+      "n": "Kitoscell Q en heridas",
+      "t": "Mañana, tarde y noche (días 3 a 14)"
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Gel de silicón para cicatrices, tubo de 15 g.",
+     "indicacion": "A partir del día 14, con las heridas cerradas y sin costras: suspender el Kitoscell Q y aplicar una capa delgada sobre las cicatrices 2 veces al día. Mínimo 3 meses; hasta 6 meses si la cicatriz sigue rosada, engrosada o con comezón.",
+     "cantidad": "1 tubo de 15 g (reponer al terminarse)",
+     "duracion": "3 a 6 meses",
+     "horario": {
+      "n": "Gel de silicón",
+      "t": "Mañana y noche, desde el día 14"
+     }
+    },
+    {
+     "hoja": "general",
      "nombre": "Senósidos A-B 8.6 mg, tabletas.",
      "indicacion": "Tomar 2 tabletas por la noche solo si no ha evacuado en 48 horas.",
      "cantidad": "20 tabletas",
@@ -1073,7 +1117,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "399b0adb",
+   "version": "e6f81c02",
    "momento": "post"
   },
   {
@@ -1376,6 +1420,28 @@
     },
     {
      "hoja": "general",
+     "nombre": "Pirfenidona 8 % / dialil óxido de disulfuro modificado, gel tópico (Kitoscell Q®), tubo de 40 g.",
+     "indicacion": "Aplicar una capa delgada sobre las heridas 3 veces al día, después de limpiarlas, del día 3 al día 14 posoperatorio. Sólo sobre las heridas.",
+     "cantidad": "1 tubo de 40 g",
+     "duracion": "Días 3 a 14",
+     "horario": {
+      "n": "Kitoscell Q en heridas",
+      "t": "Mañana, tarde y noche (días 3 a 14)"
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Lámina de silicón para cicatrices, autoadherible y reutilizable.",
+     "indicacion": "A partir del día 14, con las heridas cerradas y sin costras: suspender el Kitoscell Q, recortar la lámina a la medida de cada cicatriz y usarla de 12 a 24 horas al día. Retirarla para el baño, lavarla con agua y jabón neutro y volver a colocarla. Mínimo 3 meses; hasta 6 meses si la cicatriz sigue rosada, engrosada o con comezón.",
+     "cantidad": "1 paquete (reponer cuando pierda adherencia)",
+     "duracion": "3 a 6 meses",
+     "horario": {
+      "n": "Lámina de silicón",
+      "t": "12 a 24 horas al día, desde el día 14"
+     }
+    },
+    {
+     "hoja": "general",
      "nombre": "Senósidos A-B 8.6 mg, tabletas.",
      "indicacion": "Tomar 2 tabletas por la noche solo si no ha evacuado en 48 horas.",
      "cantidad": "20 tabletas",
@@ -1529,7 +1595,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "2d492dbd",
+   "version": "cbfe7a41",
    "momento": "post",
    "requiere": [
     "lipoescultura",
@@ -1825,6 +1891,28 @@
     },
     {
      "hoja": "general",
+     "nombre": "Pirfenidona 8 % / dialil óxido de disulfuro modificado, gel tópico (Kitoscell Q®), tubo de 40 g.",
+     "indicacion": "Aplicar una capa delgada sobre las heridas 3 veces al día, después de limpiarlas, del día 3 al día 14 posoperatorio. Sólo sobre las heridas.",
+     "cantidad": "1 tubo de 40 g",
+     "duracion": "Días 3 a 14",
+     "horario": {
+      "n": "Kitoscell Q en heridas",
+      "t": "Mañana, tarde y noche (días 3 a 14)"
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Lámina de silicón para cicatrices, autoadherible y reutilizable.",
+     "indicacion": "A partir del día 14, con las heridas cerradas y sin costras: suspender el Kitoscell Q, recortar la lámina a la medida de cada cicatriz y usarla de 12 a 24 horas al día. Retirarla para el baño, lavarla con agua y jabón neutro y volver a colocarla. Mínimo 3 meses; hasta 6 meses si la cicatriz sigue rosada, engrosada o con comezón.",
+     "cantidad": "1 paquete (reponer cuando pierda adherencia)",
+     "duracion": "3 a 6 meses",
+     "horario": {
+      "n": "Lámina de silicón",
+      "t": "12 a 24 horas al día, desde el día 14"
+     }
+    },
+    {
+     "hoja": "general",
      "nombre": "Senósidos A-B 8.6 mg, tabletas.",
      "indicacion": "Tomar 2 tabletas por la noche solo si no ha evacuado en 48 horas.",
      "cantidad": "20 tabletas",
@@ -1978,7 +2066,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "d0e658c2",
+   "version": "13da0f98",
    "momento": "post"
   },
   {
@@ -2713,6 +2801,28 @@
     },
     {
      "hoja": "general",
+     "nombre": "Pirfenidona 8 % / dialil óxido de disulfuro modificado, gel tópico (Kitoscell Q®), tubo de 40 g.",
+     "indicacion": "Aplicar una capa delgada sobre las heridas 3 veces al día, después de limpiarlas, del día 3 al día 14 posoperatorio. Sólo sobre las heridas.",
+     "cantidad": "1 tubo de 40 g",
+     "duracion": "Días 3 a 14",
+     "horario": {
+      "n": "Kitoscell Q en heridas",
+      "t": "Mañana, tarde y noche (días 3 a 14)"
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Lámina de silicón para cicatrices, autoadherible y reutilizable.",
+     "indicacion": "A partir del día 14, con las heridas cerradas y sin costras: suspender el Kitoscell Q, recortar la lámina a la medida de cada cicatriz y usarla de 12 a 24 horas al día. Retirarla para el baño, lavarla con agua y jabón neutro y volver a colocarla. Mínimo 3 meses; hasta 6 meses si la cicatriz sigue rosada, engrosada o con comezón.",
+     "cantidad": "1 paquete (reponer cuando pierda adherencia)",
+     "duracion": "3 a 6 meses",
+     "horario": {
+      "n": "Lámina de silicón",
+      "t": "12 a 24 horas al día, desde el día 14"
+     }
+    },
+    {
+     "hoja": "general",
      "nombre": "Senósidos A-B 8.6 mg, tabletas.",
      "indicacion": "Tomar 2 tabletas por la noche solo si no ha evacuado en 48 horas.",
      "cantidad": "20 tabletas",
@@ -2873,7 +2983,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "e4043e0e",
+   "version": "a1dd6928",
    "momento": "post",
    "requiere": [
     "lipoescultura",
@@ -3210,6 +3320,28 @@
     },
     {
      "hoja": "general",
+     "nombre": "Pirfenidona 8 % / dialil óxido de disulfuro modificado, gel tópico (Kitoscell Q®), tubo de 40 g.",
+     "indicacion": "Aplicar una capa delgada sobre las heridas 3 veces al día, después de limpiarlas, del día 3 al día 14 posoperatorio. Sólo sobre las heridas.",
+     "cantidad": "1 tubo de 40 g",
+     "duracion": "Días 3 a 14",
+     "horario": {
+      "n": "Kitoscell Q en heridas",
+      "t": "Mañana, tarde y noche (días 3 a 14)"
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Lámina de silicón para cicatrices, autoadherible y reutilizable.",
+     "indicacion": "A partir del día 14, con las heridas cerradas y sin costras: suspender el Kitoscell Q, recortar la lámina a la medida de cada cicatriz y usarla de 12 a 24 horas al día. Retirarla para el baño, lavarla con agua y jabón neutro y volver a colocarla. Mínimo 3 meses; hasta 6 meses si la cicatriz sigue rosada, engrosada o con comezón.",
+     "cantidad": "1 paquete (reponer cuando pierda adherencia)",
+     "duracion": "3 a 6 meses",
+     "horario": {
+      "n": "Lámina de silicón",
+      "t": "12 a 24 horas al día, desde el día 14"
+     }
+    },
+    {
+     "hoja": "general",
      "nombre": "Senósidos A-B 8.6 mg, tabletas.",
      "indicacion": "Tomar 2 tabletas por la noche solo si no ha evacuado en 48 horas.",
      "cantidad": "20 tabletas",
@@ -3359,7 +3491,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "8f8bddab",
+   "version": "e34fff5d",
    "momento": "post"
   },
   {
@@ -3694,6 +3826,28 @@
     },
     {
      "hoja": "general",
+     "nombre": "Pirfenidona 8 % / dialil óxido de disulfuro modificado, gel tópico (Kitoscell Q®), tubo de 40 g.",
+     "indicacion": "Aplicar una capa delgada sobre las heridas 3 veces al día, después de limpiarlas, del día 3 al día 14 posoperatorio. Sólo sobre las heridas.",
+     "cantidad": "1 tubo de 40 g",
+     "duracion": "Días 3 a 14",
+     "horario": {
+      "n": "Kitoscell Q en heridas",
+      "t": "Mañana, tarde y noche (días 3 a 14)"
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Lámina de silicón para cicatrices, autoadherible y reutilizable.",
+     "indicacion": "A partir del día 14, con las heridas cerradas y sin costras: suspender el Kitoscell Q, recortar la lámina a la medida de cada cicatriz y usarla de 12 a 24 horas al día. Retirarla para el baño, lavarla con agua y jabón neutro y volver a colocarla. Mínimo 3 meses; hasta 6 meses si la cicatriz sigue rosada, engrosada o con comezón.",
+     "cantidad": "1 paquete (reponer cuando pierda adherencia)",
+     "duracion": "3 a 6 meses",
+     "horario": {
+      "n": "Lámina de silicón",
+      "t": "12 a 24 horas al día, desde el día 14"
+     }
+    },
+    {
+     "hoja": "general",
      "nombre": "Senósidos A-B 8.6 mg, tabletas.",
      "indicacion": "Tomar 2 tabletas por la noche solo si no ha evacuado en 48 horas.",
      "cantidad": "20 tabletas",
@@ -3843,7 +3997,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "e4567f4a",
+   "version": "db6b48c2",
    "momento": "post"
   },
   {
@@ -4177,6 +4331,28 @@
     },
     {
      "hoja": "general",
+     "nombre": "Pirfenidona 8 % / dialil óxido de disulfuro modificado, gel tópico (Kitoscell Q®), tubo de 40 g.",
+     "indicacion": "Aplicar una capa delgada sobre las heridas 3 veces al día, después de limpiarlas, del día 3 al día 14 posoperatorio. Sólo sobre las heridas.",
+     "cantidad": "1 tubo de 40 g",
+     "duracion": "Días 3 a 14",
+     "horario": {
+      "n": "Kitoscell Q en heridas",
+      "t": "Mañana, tarde y noche (días 3 a 14)"
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Lámina de silicón para cicatrices, autoadherible y reutilizable.",
+     "indicacion": "A partir del día 14, con las heridas cerradas y sin costras: suspender el Kitoscell Q, recortar la lámina a la medida de cada cicatriz y usarla de 12 a 24 horas al día. Retirarla para el baño, lavarla con agua y jabón neutro y volver a colocarla. Mínimo 3 meses; hasta 6 meses si la cicatriz sigue rosada, engrosada o con comezón.",
+     "cantidad": "1 paquete (reponer cuando pierda adherencia)",
+     "duracion": "3 a 6 meses",
+     "horario": {
+      "n": "Lámina de silicón",
+      "t": "12 a 24 horas al día, desde el día 14"
+     }
+    },
+    {
+     "hoja": "general",
      "nombre": "Senósidos A-B 8.6 mg, tabletas.",
      "indicacion": "Tomar 2 tabletas por la noche solo si no ha evacuado en 48 horas.",
      "cantidad": "20 tabletas",
@@ -4326,7 +4502,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "725150cf",
+   "version": "7da93d3d",
    "momento": "post"
   },
   {
@@ -4660,6 +4836,28 @@
     },
     {
      "hoja": "general",
+     "nombre": "Pirfenidona 8 % / dialil óxido de disulfuro modificado, gel tópico (Kitoscell Q®), tubo de 40 g.",
+     "indicacion": "Aplicar una capa delgada sobre las heridas 3 veces al día, después de limpiarlas, del día 3 al día 14 posoperatorio. Sólo sobre las heridas.",
+     "cantidad": "1 tubo de 40 g",
+     "duracion": "Días 3 a 14",
+     "horario": {
+      "n": "Kitoscell Q en heridas",
+      "t": "Mañana, tarde y noche (días 3 a 14)"
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Lámina de silicón para cicatrices, autoadherible y reutilizable.",
+     "indicacion": "A partir del día 14, con las heridas cerradas y sin costras: suspender el Kitoscell Q, recortar la lámina a la medida de cada cicatriz y usarla de 12 a 24 horas al día. Retirarla para el baño, lavarla con agua y jabón neutro y volver a colocarla. Mínimo 3 meses; hasta 6 meses si la cicatriz sigue rosada, engrosada o con comezón.",
+     "cantidad": "1 paquete (reponer cuando pierda adherencia)",
+     "duracion": "3 a 6 meses",
+     "horario": {
+      "n": "Lámina de silicón",
+      "t": "12 a 24 horas al día, desde el día 14"
+     }
+    },
+    {
+     "hoja": "general",
      "nombre": "Senósidos A-B 8.6 mg, tabletas.",
      "indicacion": "Tomar 2 tabletas por la noche solo si no ha evacuado en 48 horas.",
      "cantidad": "20 tabletas",
@@ -4815,7 +5013,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "29270da6",
+   "version": "ec092b3a",
    "momento": "post"
   },
   {
@@ -5154,6 +5352,28 @@
     },
     {
      "hoja": "general",
+     "nombre": "Pirfenidona 8 % / dialil óxido de disulfuro modificado, gel tópico (Kitoscell Q®), tubo de 40 g.",
+     "indicacion": "Aplicar una capa delgada sobre las heridas 3 veces al día, después de limpiarlas, del día 3 al día 14 posoperatorio. Sólo sobre las heridas.",
+     "cantidad": "1 tubo de 40 g",
+     "duracion": "Días 3 a 14",
+     "horario": {
+      "n": "Kitoscell Q en heridas",
+      "t": "Mañana, tarde y noche (días 3 a 14)"
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Lámina de silicón para cicatrices, autoadherible y reutilizable.",
+     "indicacion": "A partir del día 14, con las heridas cerradas y sin costras: suspender el Kitoscell Q, recortar la lámina a la medida de cada cicatriz y usarla de 12 a 24 horas al día. Retirarla para el baño, lavarla con agua y jabón neutro y volver a colocarla. Mínimo 3 meses; hasta 6 meses si la cicatriz sigue rosada, engrosada o con comezón.",
+     "cantidad": "1 paquete (reponer cuando pierda adherencia)",
+     "duracion": "3 a 6 meses",
+     "horario": {
+      "n": "Lámina de silicón",
+      "t": "12 a 24 horas al día, desde el día 14"
+     }
+    },
+    {
+     "hoja": "general",
      "nombre": "Senósidos A-B 8.6 mg, tabletas.",
      "indicacion": "Tomar 2 tabletas por la noche solo si no ha evacuado en 48 horas.",
      "cantidad": "20 tabletas",
@@ -5334,7 +5554,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "332db688",
+   "version": "c0d09e01",
    "momento": "post",
    "requiere": [
     "abdominoplastia",
@@ -5632,6 +5852,28 @@
     },
     {
      "hoja": "general",
+     "nombre": "Pirfenidona 8 % / dialil óxido de disulfuro modificado, gel tópico (Kitoscell Q®), tubo de 40 g.",
+     "indicacion": "Aplicar una capa delgada sobre las heridas 3 veces al día, después de limpiarlas, del día 3 al día 14 posoperatorio. Sólo sobre las heridas.",
+     "cantidad": "1 tubo de 40 g",
+     "duracion": "Días 3 a 14",
+     "horario": {
+      "n": "Kitoscell Q en heridas",
+      "t": "Mañana, tarde y noche (días 3 a 14)"
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Lámina de silicón para cicatrices, autoadherible y reutilizable.",
+     "indicacion": "A partir del día 14, con las heridas cerradas y sin costras: suspender el Kitoscell Q, recortar la lámina a la medida de cada cicatriz y usarla de 12 a 24 horas al día. Retirarla para el baño, lavarla con agua y jabón neutro y volver a colocarla. Mínimo 3 meses; hasta 6 meses si la cicatriz sigue rosada, engrosada o con comezón.",
+     "cantidad": "1 paquete (reponer cuando pierda adherencia)",
+     "duracion": "3 a 6 meses",
+     "horario": {
+      "n": "Lámina de silicón",
+      "t": "12 a 24 horas al día, desde el día 14"
+     }
+    },
+    {
+     "hoja": "general",
      "nombre": "Senósidos A-B 8.6 mg, tabletas.",
      "indicacion": "Tomar 2 tabletas por la noche solo si no ha evacuado en 48 horas.",
      "cantidad": "20 tabletas",
@@ -5788,7 +6030,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "bf053ad8",
+   "version": "9520a11b",
    "momento": "post"
   },
   {
@@ -6077,6 +6319,28 @@
     },
     {
      "hoja": "general",
+     "nombre": "Pirfenidona 8 % / dialil óxido de disulfuro modificado, gel tópico (Kitoscell Q®), tubo de 40 g.",
+     "indicacion": "Aplicar una capa delgada sobre las heridas 3 veces al día, después de limpiarlas, del día 3 al día 14 posoperatorio. Sólo sobre las heridas.",
+     "cantidad": "1 tubo de 40 g",
+     "duracion": "Días 3 a 14",
+     "horario": {
+      "n": "Kitoscell Q en heridas",
+      "t": "Mañana, tarde y noche (días 3 a 14)"
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Gel de silicón para cicatrices, tubo de 15 g.",
+     "indicacion": "A partir del día 14, con las heridas cerradas y sin costras: suspender el Kitoscell Q y aplicar una capa delgada sobre las cicatrices 2 veces al día. Mínimo 3 meses; hasta 6 meses si la cicatriz sigue rosada, engrosada o con comezón.",
+     "cantidad": "1 tubo de 15 g (reponer al terminarse)",
+     "duracion": "3 a 6 meses",
+     "horario": {
+      "n": "Gel de silicón",
+      "t": "Mañana y noche, desde el día 14"
+     }
+    },
+    {
+     "hoja": "general",
      "nombre": "Senósidos A-B 8.6 mg, tabletas.",
      "indicacion": "Tomar 2 tabletas por la noche solo si no ha evacuado en 48 horas.",
      "cantidad": "20 tabletas",
@@ -6214,7 +6478,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "74d2f3e0",
+   "version": "57175548",
    "momento": "post"
   },
   {
@@ -6531,6 +6795,28 @@
     },
     {
      "hoja": "general",
+     "nombre": "Pirfenidona 8 % / dialil óxido de disulfuro modificado, gel tópico (Kitoscell Q®), tubo de 40 g.",
+     "indicacion": "Aplicar una capa delgada sobre las heridas 3 veces al día, después de limpiarlas, del día 8 al día 14 posoperatorio. Sólo sobre las heridas. Empieza cuando termina el ungüento con antibiótico; no se usan juntos.",
+     "cantidad": "1 tubo de 40 g",
+     "duracion": "Días 8 a 14",
+     "horario": {
+      "n": "Kitoscell Q en heridas",
+      "t": "Mañana, tarde y noche (días 8 a 14)"
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Gel de silicón para cicatrices, tubo de 15 g.",
+     "indicacion": "A partir del día 14, con las heridas cerradas y sin costras: suspender el Kitoscell Q y aplicar una capa delgada sobre las cicatrices 2 veces al día. Mínimo 3 meses; hasta 6 meses si la cicatriz sigue rosada, engrosada o con comezón.",
+     "cantidad": "1 tubo de 15 g (reponer al terminarse)",
+     "duracion": "3 a 6 meses",
+     "horario": {
+      "n": "Gel de silicón",
+      "t": "Mañana y noche, desde el día 14"
+     }
+    },
+    {
+     "hoja": "general",
      "nombre": "Senósidos A-B 8.6 mg, tabletas.",
      "indicacion": "Tomar 2 tabletas por la noche solo si no ha evacuado en 48 horas.",
      "cantidad": "20 tabletas",
@@ -6705,7 +6991,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "6a53f79c",
+   "version": "e7e23f8b",
    "momento": "post",
    "requiere": [
     "rinoplastia",
@@ -7019,6 +7305,28 @@
     },
     {
      "hoja": "general",
+     "nombre": "Pirfenidona 8 % / dialil óxido de disulfuro modificado, gel tópico (Kitoscell Q®), tubo de 40 g.",
+     "indicacion": "Aplicar una capa delgada sobre las heridas 3 veces al día, después de limpiarlas, del día 8 al día 14 posoperatorio. Sólo sobre las heridas. Empieza cuando termina el ungüento con antibiótico; no se usan juntos.",
+     "cantidad": "1 tubo de 40 g",
+     "duracion": "Días 8 a 14",
+     "horario": {
+      "n": "Kitoscell Q en heridas",
+      "t": "Mañana, tarde y noche (días 8 a 14)"
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Gel de silicón para cicatrices, tubo de 15 g.",
+     "indicacion": "A partir del día 14, con las heridas cerradas y sin costras: suspender el Kitoscell Q y aplicar una capa delgada sobre las cicatrices 2 veces al día. Mínimo 3 meses; hasta 6 meses si la cicatriz sigue rosada, engrosada o con comezón.",
+     "cantidad": "1 tubo de 15 g (reponer al terminarse)",
+     "duracion": "3 a 6 meses",
+     "horario": {
+      "n": "Gel de silicón",
+      "t": "Mañana y noche, desde el día 14"
+     }
+    },
+    {
+     "hoja": "general",
      "nombre": "Senósidos A-B 8.6 mg, tabletas.",
      "indicacion": "Tomar 2 tabletas por la noche solo si no ha evacuado en 48 horas.",
      "cantidad": "20 tabletas",
@@ -7166,7 +7474,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "001bec12",
+   "version": "e74e5d86",
    "momento": "post"
   },
   {
@@ -7485,6 +7793,28 @@
     },
     {
      "hoja": "general",
+     "nombre": "Pirfenidona 8 % / dialil óxido de disulfuro modificado, gel tópico (Kitoscell Q®), tubo de 40 g.",
+     "indicacion": "Aplicar una capa delgada sobre las heridas 3 veces al día, después de limpiarlas, del día 8 al día 14 posoperatorio. Sólo sobre las heridas. Empieza cuando termina el ungüento con antibiótico; no se usan juntos.",
+     "cantidad": "1 tubo de 40 g",
+     "duracion": "Días 8 a 14",
+     "horario": {
+      "n": "Kitoscell Q en heridas",
+      "t": "Mañana, tarde y noche (días 8 a 14)"
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Lámina de silicón para cicatrices, autoadherible y reutilizable.",
+     "indicacion": "A partir del día 14, con las heridas cerradas y sin costras: suspender el Kitoscell Q, recortar la lámina a la medida de cada cicatriz y usarla de 12 a 24 horas al día. Retirarla para el baño, lavarla con agua y jabón neutro y volver a colocarla. Mínimo 3 meses; hasta 6 meses si la cicatriz sigue rosada, engrosada o con comezón.",
+     "cantidad": "1 paquete (reponer cuando pierda adherencia)",
+     "duracion": "3 a 6 meses",
+     "horario": {
+      "n": "Lámina de silicón",
+      "t": "12 a 24 horas al día, desde el día 14"
+     }
+    },
+    {
+     "hoja": "general",
      "nombre": "Senósidos A-B 8.6 mg, tabletas.",
      "indicacion": "Tomar 2 tabletas por la noche solo si no ha evacuado en 48 horas.",
      "cantidad": "20 tabletas",
@@ -7674,7 +8004,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "151d3ddc",
+   "version": "ba6f264c",
    "momento": "post",
    "requiere": [
     "lipoescultura",
@@ -7841,6 +8171,28 @@
        "04:00*"
       ]
      }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Pirfenidona 8 % / dialil óxido de disulfuro modificado, gel tópico (Kitoscell Q®), tubo de 40 g.",
+     "indicacion": "Aplicar una capa delgada sobre las heridas 3 veces al día, después de limpiarlas, del día 3 al día 14 posoperatorio. Sólo sobre las heridas.",
+     "cantidad": "1 tubo de 40 g",
+     "duracion": "Días 3 a 14",
+     "horario": {
+      "n": "Kitoscell Q en heridas",
+      "t": "Mañana, tarde y noche (días 3 a 14)"
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Gel de silicón para cicatrices, tubo de 15 g.",
+     "indicacion": "A partir del día 14, con las heridas cerradas y sin costras: suspender el Kitoscell Q y aplicar una capa delgada sobre las cicatrices 2 veces al día. Mínimo 3 meses; hasta 6 meses si la cicatriz sigue rosada, engrosada o con comezón.",
+     "cantidad": "1 tubo de 15 g (reponer al terminarse)",
+     "duracion": "3 a 6 meses",
+     "horario": {
+      "n": "Gel de silicón",
+      "t": "Mañana y noche, desde el día 14"
+     }
     }
    ],
    "profilaxis": [
@@ -7923,7 +8275,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "cef21343",
+   "version": "88ff06c0",
    "momento": "post"
   },
   {
@@ -8086,6 +8438,28 @@
        "04:00*"
       ]
      }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Pirfenidona 8 % / dialil óxido de disulfuro modificado, gel tópico (Kitoscell Q®), tubo de 40 g.",
+     "indicacion": "Aplicar una capa delgada sobre las heridas 3 veces al día, después de limpiarlas, del día 3 al día 14 posoperatorio. Sólo sobre las heridas.",
+     "cantidad": "1 tubo de 40 g",
+     "duracion": "Días 3 a 14",
+     "horario": {
+      "n": "Kitoscell Q en heridas",
+      "t": "Mañana, tarde y noche (días 3 a 14)"
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Gel de silicón para cicatrices, tubo de 15 g.",
+     "indicacion": "A partir del día 14, con las heridas cerradas y sin costras: suspender el Kitoscell Q y aplicar una capa delgada sobre las cicatrices 2 veces al día. Mínimo 3 meses; hasta 6 meses si la cicatriz sigue rosada, engrosada o con comezón.",
+     "cantidad": "1 tubo de 15 g (reponer al terminarse)",
+     "duracion": "3 a 6 meses",
+     "horario": {
+      "n": "Gel de silicón",
+      "t": "Mañana y noche, desde el día 14"
+     }
     }
    ],
    "profilaxis": [
@@ -8168,7 +8542,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "3c9aa3b4",
+   "version": "c9a0e450",
    "momento": "post"
   },
   {
@@ -8852,6 +9226,28 @@
     },
     {
      "hoja": "general",
+     "nombre": "Pirfenidona 8 % / dialil óxido de disulfuro modificado, gel tópico (Kitoscell Q®), tubo de 40 g.",
+     "indicacion": "Aplicar una capa delgada sobre las heridas 3 veces al día, después de limpiarlas, del día 8 al día 14 posoperatorio. Sólo sobre las heridas. Empieza cuando termina el ungüento con antibiótico; no se usan juntos.",
+     "cantidad": "1 tubo de 40 g",
+     "duracion": "Días 8 a 14",
+     "horario": {
+      "n": "Kitoscell Q en heridas",
+      "t": "Mañana, tarde y noche (días 8 a 14)"
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Gel de silicón para cicatrices, tubo de 15 g.",
+     "indicacion": "A partir del día 14, con las heridas cerradas y sin costras: suspender el Kitoscell Q y aplicar una capa delgada sobre las cicatrices 2 veces al día. Mínimo 3 meses; hasta 6 meses si la cicatriz sigue rosada, engrosada o con comezón.",
+     "cantidad": "1 tubo de 15 g (reponer al terminarse)",
+     "duracion": "3 a 6 meses",
+     "horario": {
+      "n": "Gel de silicón",
+      "t": "Mañana y noche, desde el día 14"
+     }
+    },
+    {
+     "hoja": "general",
      "nombre": "Senósidos A-B 8.6 mg, tabletas.",
      "indicacion": "Tomar 2 tabletas por la noche solo si no ha evacuado en 48 horas.",
      "cantidad": "20 tabletas",
@@ -9052,7 +9448,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "86d93a0c",
+   "version": "0d6ce847",
    "momento": "post",
    "requiere": [
     "deep plane",
@@ -9433,6 +9829,28 @@
     },
     {
      "hoja": "general",
+     "nombre": "Pirfenidona 8 % / dialil óxido de disulfuro modificado, gel tópico (Kitoscell Q®), tubo de 40 g.",
+     "indicacion": "Aplicar una capa delgada sobre las heridas 3 veces al día, después de limpiarlas, del día 3 al día 14 posoperatorio. Sólo sobre las heridas.",
+     "cantidad": "1 tubo de 40 g",
+     "duracion": "Días 3 a 14",
+     "horario": {
+      "n": "Kitoscell Q en heridas",
+      "t": "Mañana, tarde y noche (días 3 a 14)"
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Gel de silicón para cicatrices, tubo de 15 g.",
+     "indicacion": "A partir del día 14, con las heridas cerradas y sin costras: suspender el Kitoscell Q y aplicar una capa delgada sobre las cicatrices 2 veces al día. Mínimo 3 meses; hasta 6 meses si la cicatriz sigue rosada, engrosada o con comezón.",
+     "cantidad": "1 tubo de 15 g (reponer al terminarse)",
+     "duracion": "3 a 6 meses",
+     "horario": {
+      "n": "Gel de silicón",
+      "t": "Mañana y noche, desde el día 14"
+     }
+    },
+    {
+     "hoja": "general",
      "nombre": "Senósidos A-B 8.6 mg, tabletas.",
      "indicacion": "Tomar 2 tabletas por la noche solo si no ha evacuado en 48 horas.",
      "cantidad": "20 tabletas",
@@ -9619,7 +10037,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "c003b4c9",
+   "version": "878ac982",
    "momento": "post",
    "requiere": [
     "deep plane",
@@ -11122,6 +11540,28 @@
     },
     {
      "hoja": "general",
+     "nombre": "Pirfenidona 8 % / dialil óxido de disulfuro modificado, gel tópico (Kitoscell Q®), tubo de 40 g.",
+     "indicacion": "Aplicar una capa delgada sobre las heridas 3 veces al día, después de limpiarlas, del día 8 al día 14 posoperatorio. Sólo sobre las heridas. Empieza cuando termina el ungüento con antibiótico; no se usan juntos.",
+     "cantidad": "1 tubo de 40 g",
+     "duracion": "Días 8 a 14",
+     "horario": {
+      "n": "Kitoscell Q en heridas",
+      "t": "Mañana, tarde y noche (días 8 a 14)"
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Gel de silicón para cicatrices, tubo de 15 g.",
+     "indicacion": "A partir del día 14, con las heridas cerradas y sin costras: suspender el Kitoscell Q y aplicar una capa delgada sobre las cicatrices 2 veces al día. Mínimo 3 meses; hasta 6 meses si la cicatriz sigue rosada, engrosada o con comezón.",
+     "cantidad": "1 tubo de 15 g (reponer al terminarse)",
+     "duracion": "3 a 6 meses",
+     "horario": {
+      "n": "Gel de silicón",
+      "t": "Mañana y noche, desde el día 14"
+     }
+    },
+    {
+     "hoja": "general",
      "nombre": "Senósidos A-B 8.6 mg, tabletas.",
      "indicacion": "Tomar 2 tabletas por la noche solo si no ha evacuado en 48 horas.",
      "cantidad": "20 tabletas",
@@ -11244,7 +11684,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "4d526c9e",
+   "version": "df12174c",
    "momento": "post"
   }
  ],
@@ -11289,6 +11729,6 @@
   "22:00",
   "24:00"
  ],
- "version": "744128884acc2944",
- "generado": "2026-12-17"
+ "version": "7c03558c71b641da",
+ "generado": "2026-12-20"
 }
