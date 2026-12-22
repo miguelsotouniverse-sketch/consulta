@@ -51,20 +51,44 @@
 function simulacroProvisionales() { return migrarProvisionales_(false); }
 function ejecutarProvisionales() { return migrarProvisionales_(true); }
 
-/** Compara nombres sin acentos, sin mayúsculas y sin espacios de más. */
+/**
+ * ¿Son la misma persona? Se usa SÓLO cuando el teléfono ya coincide, así que
+ * la pregunta no es si los nombres son idénticos sino si son compatibles.
+ *
+ * La primera versión comparaba el nombre completo carácter por carácter, y el
+ * simulacro la tumbó: dos variantes del mismo nombre —una con una letra de
+ * más— salían como dos personas distintas, y eso habría creado un renglón
+ * duplicado y sin teléfono en la base. Con un teléfono que coincide, un
+ * nombre casi igual es la misma persona; dos nombres sin una sola palabra en
+ * común, no.
+ */
 function mismoNombre_(a, b) {
-  function llano(s) {
+  function partes(s) {
     return String(s || '').toLowerCase()
       .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
-      .replace(/\s+/g, ' ').trim();
+      .replace(/[^a-z0-9 ]+/g, ' ')
+      .split(/\s+/).filter(function (w) { return w.length > 2; });
   }
-  return llano(a) === llano(b);
+  var A = partes(a), B = partes(b);
+  if (!A.length || !B.length) return false;
+  var juntas = 0;
+  A.forEach(function (w) { if (B.indexOf(w) >= 0) juntas++; });
+  // Dos palabras en común —normalmente los dos apellidos— bastan. Y si el
+  // nombre más corto está entero dentro del otro, también.
+  return juntas >= 2 || juntas === Math.min(A.length, B.length);
 }
 
-/** Acepta '1991-04-06' y también 'Sat Apr 06 1991 00:00:00 GMT-0600'. */
+/**
+ * Acepta '1991-04-06', 'Sat Apr 06 1991 00:00:00 GMT-0600' y el '06/04/1991'
+ * que usa la hoja. Devuelve siempre aaaa-mm-dd, o '' si no se entiende.
+ */
 function fechaISO_(v) {
   var s = String(v || '').trim();
   if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return s;
+  var dmy = s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+  if (dmy) {
+    return dmy[3] + '-' + ('0' + dmy[2]).slice(-2) + '-' + ('0' + dmy[1]).slice(-2);
+  }
   var d = new Date(s);
   if (!isNaN(d.getTime()) && d.getFullYear() > 1900 && d.getFullYear() < 2100) {
     function dd(n) { return (n < 10 ? '0' : '') + n; }
@@ -85,6 +109,30 @@ function migrarProvisionales_(deVerdad) {
   var cID = col('ID'), cPac = col('Paciente'), cTel = col('Teléfono'),
       cNorm = col('Telefono_Norm'), cPacID = col('Paciente_ID');
   var filas = hoja.getRange(2, 1, alto - 1, ancho).getValues();
+
+  /**
+   * Busca por NOMBRE. Es la red que faltaba: en la primera ejecución, un
+   * expediente cuyo teléfono resultó ser de otra paciente se dio por «no
+   * está en la base» y se le creó una fila nueva… cuando el paciente ya
+   * estaba registrado, con su propio teléfono, y hasta con un cobro hecho.
+   *
+   * Si las dos fechas de nacimiento se conocen, tienen que coincidir: con
+   * nombres parecidos eso es lo que distingue a dos personas distintas de
+   * la misma mal tecleada.
+   */
+  function porNombre(nombre, nac) {
+    if (!nombre) return -1;
+    var cNac = col('Fecha de nacimiento');
+    for (var i = 0; i < filas.length; i++) {
+      if (!mismoNombre_(filas[i][cPac - 1], nombre)) continue;
+      if (nac && cNac) {
+        var suya = fechaISO_(filas[i][cNac - 1]);
+        if (suya && suya !== nac) continue;
+      }
+      return i;
+    }
+    return -1;
+  }
 
   /** Devuelve el índice de la fila con ese teléfono, o -1. */
   function porTelefono(tel) {
@@ -134,10 +182,20 @@ function migrarProvisionales_(deVerdad) {
     var dueno = porTelefono(tel);
     var ajeno = null;
     if (dueno >= 0 && !mismoNombre_(filas[dueno][cPac - 1], nombre)) {
+      // El teléfono del expediente es de otra persona: no sirve ni para
+      // amarrar ni para dar de alta.
       ajeno = {
         nombre: String(filas[dueno][cPac - 1]).trim(),
         id: String(filas[dueno][cID - 1]).replace(/,/g, '').trim()
       };
+      dueno = -1;
+    }
+
+    // Antes de crear a nadie, buscarlo por su nombre. Un teléfono inservible
+    // no significa que el paciente no esté.
+    if (dueno < 0) {
+      var porNom = porNombre(nombre, nac);
+      if (porNom >= 0) { dueno = porNom; ajeno = null; linea.halladoPor = 'nombre'; }
     }
 
     if (ajeno) {
@@ -172,7 +230,17 @@ function migrarProvisionales_(deVerdad) {
         var nuevo = altaPacienteId_(new Date());
         linea.accion = 'rellenar su Paciente_ID, que estaba vacío, y amarrar';
         linea.paciente_id = nuevo;
-        if (deVerdad) hoja.getRange(dueno + 2, cPacID).setValue(nuevo);
+        if (deVerdad) {
+          hoja.getRange(dueno + 2, cPacID).setValue(nuevo);
+          // Y en la copia que se trae en memoria. Sin esto, un segundo
+          // expediente que resuelva a la MISMA fila la ve todavía vacía, le
+          // genera otro Paciente_ID y lo escribe encima: la hoja se queda
+          // con el último y el primer expediente queda huérfano, apuntando a
+          // un Paciente_ID que ya no existe. Pasó el 22-dic-2026 con dos
+          // expedientes de la misma paciente escritos con el apellido
+          // distinto, y costó unirlos a mano.
+          filas[dueno][cPacID - 1] = nuevo;
+        }
       }
 
     } else {
@@ -210,7 +278,8 @@ function migrarProvisionales_(deVerdad) {
       return '· ' + (l.paciente || '(sin nombre)') + '  [' + l.folio + ']\n' +
              '    documentos: ' + (l.docs === undefined ? '?' : l.docs) + '\n' +
              '    ya estaba en la base: ' + (l.estaba || '?') + '\n' +
-             '    acción: ' + l.accion + '\n' +
+             '    acción: ' + l.accion +
+                 (l.halladoPor ? ' (lo hallé por ' + l.halladoPor + ')' : '') + '\n' +
              '    Paciente_ID: ' + (l.paciente_id || '—') + '\n' +
              '    expediente: ' + (l.expediente || '—') +
              (l.faltaria ? '\n    le faltan: ' + l.faltaria : '') +

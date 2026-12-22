@@ -151,10 +151,24 @@ function altaPaciente_(datos, correoQuienCaptura, permitirIncompleto) {
     var pacID = altaPacienteId_(ahora);
 
     // ---- 3. el renglón, escrito por NOMBRE de encabezado ----
-    var fila = new Array(ancho).fill('');
+    // Se escribe CELDA POR CELDA, no la fila entera de un golpe.
+    //
+    // Varias columnas de esta hoja tienen listas de validación —`Asesor`
+    // sólo acepta los nombres del equipo, por ejemplo—. Un `setValues` de
+    // toda la fila le mete un '' a cada columna que no uso, y basta con que
+    // una de ellas rechace el valor para que Google tire la escritura
+    // completa y el alta se pierda. Pasó en la primera corrida de la
+    // migración: murió en la columna Asesor.
+    //
+    // Escribiendo sólo las celdas que de verdad lleno, las columnas con
+    // lista que no me interesan ni se tocan. Y de paso no se pisa ninguna
+    // fórmula que alguien tenga puesta en esa fila.
+    var aEscribir = [];
     function pon(nombreCol, valor) {
       var c = col(nombreCol);
-      if (c) fila[c - 1] = valor;
+      if (c && valor !== '' && valor !== null && valor !== undefined) {
+        aEscribir.push([c, valor]);
+      }
     }
     pon('ID', nuevoID);
     pon('Paciente', nombre);
@@ -166,15 +180,21 @@ function altaPaciente_(datos, correoQuienCaptura, permitirIncompleto) {
     pon('Estatus', p['Estatus'] || 'Valorado');
     pon('Timestamp_Alta', altaSello_(ahora));
     pon('Paciente_ID', pacID);
-    pon('Asesor', correoQuienCaptura || '');
+    // `Asesor` NO se escribe: su lista de validación sólo admite los nombres
+    // del equipo, y aquí lo que se tiene es un correo o el rastro de la
+    // migración. Quién capturó queda en Comentarios, que es texto libre.
     pon('Procedimiento(s) de interés', String(p['Procedimiento(s) de interés'] || '').trim());
     pon('Género', String(p['Género'] || '').trim());
     pon('Ciudad de donde nos visita', String(p['Ciudad de donde nos visita'] || '').trim());
-    pon('Comentarios', String(p['Comentarios'] || '').trim() ||
-                       'Alta automática desde el expediente clínico.');
+    var coment = String(p['Comentarios'] || '').trim() ||
+                 'Alta automática desde el expediente clínico.';
+    if (correoQuienCaptura) coment += ' (Capturó: ' + correoQuienCaptura + ')';
+    pon('Comentarios', coment);
 
     var renglon = alto + 1;
-    hoja.getRange(renglon, 1, 1, ancho).setValues([fila]);
+    aEscribir.forEach(function (par) {
+      hoja.getRange(renglon, par[0]).setValue(par[1]);
+    });
     SpreadsheetApp.flush();
 
     // ---- 4. verificar que el ID no quedó repetido ----
