@@ -4,12 +4,29 @@
 LIPOESCULTURA DE CUELLO + BICHECTOMÍA — HOJA Y RECETA
 ======================================================
 
+CORRECCIÓN DEL MISMO DÍA (22-dic-2026)
+--------------------------------------
+La primera versión de este script hacía un formato SÓLO para la combinación.
+Al probar el reconocimiento se vio que «lipoescultura de cuello» a secas
+seguía cayendo en la receta de contorno corporal, que lleva rivaroxabán 10
+días. El médico lo corrigió de inmediato: «lipoescultura de cuello no lleva
+rivaroxabán», y escogió que una lipo de cuello sola lleve los mismos
+medicamentos menos la clorhexidina.
+
+Así que esta plantilla cubre AHORA LOS DOS CASOS, con una pregunta de si se
+hicieron bolas de Bichat —el mismo mecanismo que su receta de Deep Plane ya
+usa—. Si se contesta que no: se apaga la clorhexidina, y de la hoja
+desaparecen la sección de la boca, la dieta blanda y lo que sólo tiene
+sentido con una herida intraoral. El id es `lipo_cuello`, no
+`lipo_cuello_bichat`, porque ya no es sólo de la combinación.
+
 Lo que pidió y lo que contestó (22-dic-2026)
 --------------------------------------------
 El médico pidió las indicaciones de alta y la receta de esta combinación.
 Antes de escribirlas contestó las cuatro cosas que no se pueden deducir:
 
-  · RECETA: la misma de implantes de pómulo, tal cual. Es su plantilla de
+  · RECETA: la misma de implantes de pómulo, tal cual —y sin la
+    clorhexidina cuando no hubo bichectomía—. Es su plantilla de
     abordaje intraoral: amoxicilina/clavulanato —o clindamicina si hay
     alergia a penicilina—, paracetamol, celecoxib en sus dos variantes
     según función renal, ketorolaco si hay alergia a sulfas, dexametasona y
@@ -57,15 +74,46 @@ import sys
 RUTA_IND = sys.argv[1] if len(sys.argv) > 1 else 'indicaciones.json'
 RUTA_REC = sys.argv[2] if len(sys.argv) > 2 else 'recetas.json'
 
-ID = 'lipo_cuello_bichat'
-PROC = ('Lipoescultura de cuello y lipectomía de bolas de Bichat por vía '
-        'intraoral')
+ID = 'lipo_cuello'
+PROC = 'Lipoescultura de cuello'
+PROC_BICHAT = ('Lipoescultura de cuello y lipectomía de bolas de Bichat por '
+               'vía intraoral')
 
-# Dos palabras cortas que aparecen escriba como escriba el procedimiento
-# —«lipoescultura de cuello + bichectomía», «lipo de cuello y bichat»—, y
-# que sumadas pesan más que «lipoescultura» sola: si no, esta combinación
-# caería en la receta de contorno corporal, que lleva rivaroxabán.
+# Tres términos que aparecen escriba como escriba la COMBINACIÓN: «lipo de
+# cuello y bichat», «bichectomía + lipoescultura de cuello». El motor le da
+# piso de 1000 a un `requiere` completo, así que esa vía gana siempre.
 REQUIERE = ['lipo', 'cuello', 'bich']
+
+# Y para la lipo de cuello SOLA, que no tiene un tercer término: hace falta
+# una frase más larga que «lipoescultura» (13 letras), que es la receta de
+# contorno corporal y lleva rivaroxabán.
+COINCIDE = [
+    'lipoescultura de cuello', 'lipo de cuello', 'liposuccion de cuello',
+    'lipectomia de cuello', 'lipoescultura de papada', 'lipo de papada',
+    'liposuccion de papada', 'lipoescultura submentoniana',
+    'liposuccion submentoniana',
+]
+
+# Lo que la descalifica. Dos familias, y las dos están aquí porque en ellas
+# la receta correcta lleva un medicamento que ésta no tiene:
+#
+#   · CONTORNO CORPORAL. Si el procedimiento nombra una zona del cuerpo, la
+#     cirugía es de contorno aunque también incluya el cuello, y ésa lleva
+#     rivaroxabán 10 días. Quitárselo es el error peligroso.
+#   · MAMA. Donde hay implante va montelukast 6 meses para profilaxis de
+#     contractura capsular, y esa receta lo pregunta. Ojo: «mamoplastia» no
+#     contiene «mama» —son letras distintas—, así que hay que nombrarla.
+#
+# Las combinaciones faciales (mentoplastía, rinoplastia) NO se excluyen: lo
+# que cambia ahí son analgésicos y gel de cicatriz, que el médico puede
+# deseleccionar renglón por renglón al armar la receta.
+EXCLUYE = [
+    'abdomen', 'abdominoplastia', 'espalda', 'flanco', 'brazo', 'muslo',
+    'pierna', 'cintura', 'cadera', 'gluteo', 'pectoral', 'axila',
+    'rodilla', 'pantorrilla', 'body', 'tummy', 'ribxcar', 'costal',
+    'lipotransferencia', 'lipoinjerto',
+    'mama', 'mamoplastia', 'mamaria', 'mastopexia', 'implante',
+]
 
 # ---------------------------------------------------------------------------
 # LA RECETA
@@ -78,11 +126,38 @@ if 'implantes_pomulo' not in P:
 
 nueva = copy.deepcopy(P['implantes_pomulo'])
 nueva['id'] = ID
-nueva['nombre'] = 'Lipoescultura de cuello + bichectomía'
+nueva['nombre'] = 'Lipoescultura de cuello (con o sin bichectomía)'
 nueva['procedimiento'] = PROC
-nueva['coincide'] = []
+nueva['procedimientoBichat'] = PROC_BICHAT
+nueva['coincide'] = COINCIDE
 nueva['requiere'] = REQUIERE
-nueva.pop('procedimientoBichat', None)
+nueva['excluye'] = EXCLUYE
+
+# La pregunta que decide los dos casos. Copiada del mecanismo que su receta
+# de Deep Plane ya usa, con la ayuda reescrita para esta cirugía.
+nueva['preguntas'] = [{
+    'id': 'bichat',
+    'etiqueta': 'Se retiraron las bolas de Bichat',
+    'tipo': 'sino',
+    'obligatoria': True,
+    'ayuda': 'Decide el enjuague bucal y el texto del procedimiento. Sin '
+             'bichectomía no hay herida dentro de la boca, así que la '
+             'clorhexidina no aplica. El antibiótico y lo demás van en los '
+             'dos casos.',
+}] + [q for q in nueva.get('preguntas', []) if q['id'] != 'bichat']
+
+for m in nueva['medicamentos']:
+    if 'Clorhexidina' in m['nombre']:
+        m['si'] = {'bichat': True}
+
+nueva['avisos'] = [a for a in nueva.get('avisos', [])
+                   if 'bichat' not in json.dumps(a, ensure_ascii=False).lower()]
+nueva['avisos'].append({
+    'si': {'bichat': False},
+    'tono': '',
+    'texto': 'Sin bichectomía: lleva antibiótico igual, pero no lleva '
+             'clorhexidina — el enjuague es para la incisión intraoral.',
+})
 
 rec['plantillas'] = [p for p in rec['plantillas'] if p['id'] != ID]
 rec['plantillas'].append(nueva)
@@ -137,20 +212,33 @@ FAJA = renglon_de(H['facial_combinada'], 'Faja facial: úsela las 24 horas')
 
 hoja = {
     'id': ID,
-    'nombre': 'Lipoescultura de cuello y bichectomía',
-    'titulo': 'Recomendaciones postoperatorias — Lipoescultura de cuello y '
-              'bichectomía',
-    'coincide': [],
+    'nombre': 'Lipoescultura de cuello',
+    'titulo': 'Recomendaciones postoperatorias — Lipoescultura de cuello',
+    'coincide': COINCIDE,
     'requiere': REQUIERE,
+    'excluye': EXCLUYE,
     'entrada': POM.get('entrada', ''),
-    'preguntas': [],
+    'preguntas': [{
+        'id': 'bichat',
+        'etiqueta': 'Se retiraron las bolas de Bichat',
+        'tipo': 'sino',
+        'obligatoria': True,
+        'enPie': True,
+        'pieSi': 'con bichectomía',
+        'pieNo': 'sin bichectomía',
+        'ayuda': 'Decide si la hoja lleva el cuidado de la boca y la dieta '
+                 'blanda de 14 días. Sin bichectomía no hay herida dentro '
+                 'de la boca y ese texto sobraría.',
+    }],
     'bloques': [
 
         {'t': 'h2', 'x': 'Datos del procedimiento'},
-        {'t': 'tabla', 'cols': ['Campo', 'Dato'],
+        {'t': 'tabla', 'cols': ['Campo', 'Dato'], 'si': {'bichat': False},
          'x': [['Procedimiento', PROC]]},
+        {'t': 'tabla', 'cols': ['Campo', 'Dato'], 'si': {'bichat': True},
+         'x': [['Procedimiento', PROC_BICHAT]]},
 
-        {'t': 'nota', 'x':
+        {'t': 'nota', 'si': {'bichat': True}, 'x':
             'SI HOY SÓLO PUEDE LEER UNA COSA, LEA ESTO. 1) Su faja no se '
             'quita: 24 horas al día los primeros 7 días, sólo para bañarse. '
             '2) Duerma boca arriba con la cabeza elevada. 3) Enjuague con '
@@ -158,14 +246,27 @@ hoja = {
             'va por dentro de la boca. 4) No hay puntos que quitar, ni en el '
             'cuello ni en la boca. 5) Hoy no se quede sola: llevó sedación. '
             'Lo demás de esta hoja lo puede leer con calma mañana.'},
+        {'t': 'nota', 'si': {'bichat': False}, 'x':
+            'SI HOY SÓLO PUEDE LEER UNA COSA, LEA ESTO. 1) Su faja no se '
+            'quita: 24 horas al día los primeros 7 días, sólo para bañarse. '
+            '2) Duerma boca arriba con la cabeza elevada. 3) Frío sobre el '
+            'cuello, 15 a 20 minutos cada hora las primeras 48 horas. '
+            '4) No hay puntos que quitar. 5) Hoy no se quede sola: llevó '
+            'sedación. Lo demás de esta hoja lo puede leer con calma '
+            'mañana.'},
 
         {'t': 'h', 'x': '1. Primeras 72 horas'},
-        {'t': 'p', 'x':
+        {'t': 'p', 'si': {'bichat': True}, 'x':
             'Se hicieron dos cosas: se retiró grasa del cuello con una cánula '
             'muy delgada, por punciones, y se retiraron las bolas de Bichat '
             'por dentro de la boca. Por eso esta hoja habla de dos zonas que '
             'se cuidan distinto: el cuello, que necesita compresión, y la '
             'boca, que necesita higiene. Las dos importan igual.'},
+        {'t': 'p', 'si': {'bichat': False}, 'x':
+            'Se retiró grasa del cuello con una cánula muy delgada, por '
+            'punciones. No hay cortes ni puntos: lo que define su resultado '
+            'estos días es que la piel del cuello se vuelva a pegar al '
+            'tejido de abajo, y eso lo hace la faja.'},
         {'t': 'ul', 'x': [
             'Duerma y descanse boca arriba, con la cabeza elevada a 30–45° '
             '(dos o tres almohadas firmes o un respaldo), día y noche, '
@@ -206,13 +307,13 @@ hoja = {
             'ajustarla.',
         ]},
 
-        {'t': 'h', 'x': '3. La boca'},
-        {'t': 'p', 'x':
+        {'t': 'h', 'x': '3. La boca', 'si': {'bichat': True}},
+        {'t': 'p', 'si': {'bichat': True}, 'x':
             'Su herida de las bolas de Bichat va por DENTRO DE LA BOCA, y eso '
             'cambia el cuidado: la boca cicatriza rápido pero está llena de '
             'bacterias, así que la higiene de estos días es parte del '
             'tratamiento y no una recomendación.'},
-        {'t': 'ul', 'x': [
+        {'t': 'ul', 'si': {'bichat': True}, 'x': [
             'Enjuague con clorhexidina al 0.12 %: haga buches suaves durante '
             '30 segundos y escupa, dos veces al día, después del desayuno y '
             'antes de dormir. No lo diluya y no coma ni beba en la media hora '
@@ -228,7 +329,8 @@ hoja = {
         {'t': 'h', 'x': '4. Las punciones del cuello'},
         {'t': 'ul', 'x': [
             'Las entradas de la cánula son punciones muy pequeñas y NO llevan '
-            'puntos de sutura. No hay nada que quitar después.',
+            'puntos de sutura. No hay nada que quitar después, ni aquí ni en '
+            'ningún otro sitio.',
             'Manténgalas limpias y secas. Si se forma una costrita, se cae '
             'sola: no se la quite.',
             'Si trae cintas o apósito, manténgalos secos.',
@@ -243,19 +345,22 @@ hoja = {
         ]},
 
         {'t': 'h', 'x': '5. Alimentación'},
-        {'t': 'p', 'x':
+        {'t': 'p', 'si': {'bichat': True}, 'x':
             'Su dieta es blanda durante 14 DÍAS, y eso no es una '
             'recomendación: la herida está dentro de la boca y masticar '
             'fuerte la abre.'},
+        {'t': 'ul', 'si': {'bichat': True}, 'x': [
+            DIETA_14, EVITE, TEMPERATURA, LIQUIDOS, DIA_15,
+        ]},
         {'t': 'ul', 'x': [
-            DIETA_14, EVITE, TEMPERATURA, LIQUIDOS, ESTRENIMIENTO,
+            'Tome al menos 2 litros de agua al día, a sorbos.',
+            ESTRENIMIENTO,
             'Sal: reduzca embutidos, enlatados, comida rápida, botanas y '
             'salsas, que retienen líquido y le inflaman más la cara.',
             'Alcohol: ninguno por al menos 2 semanas.',
             'Tabaco y vapeador: ninguno por al menos 4 semanas. La nicotina '
-            'reduce la circulación de la piel y en una herida dentro de la '
-            'boca es la primera causa de que se abra.',
-            DIA_15,
+            'reduce la circulación de la piel y es la primera causa de que '
+            'una herida no cierre bien.',
         ]},
 
         {'t': 'h', 'x': '6. Calendario de actividades'},
@@ -289,13 +394,15 @@ hoja = {
             'semanas. Es el tejido cicatrizando, y se suaviza solo.',
             'Zonas adormecidas o con hormigueo en el cuello y bajo la '
             'mandíbula. La sensibilidad regresa en semanas a meses.',
+            'Irregularidades o escalones al tacto en el cuello mientras baja '
+            'la inflamación.',
+        ]},
+        {'t': 'ul', 'si': {'bichat': True}, 'x': [
             'Las mejillas se ven más llenas los primeros días, no más '
             'delgadas: están inflamadas por dentro. El efecto de las bolas de '
             'Bichat se empieza a ver cuando eso baja, y tarda meses.',
             'Dificultad para abrir mucho la boca y molestia al masticar las '
             'primeras semanas.',
-            'Irregularidades o escalones al tacto en el cuello mientras baja '
-            'la inflamación.',
             MANCHA,
         ]},
 
@@ -319,13 +426,16 @@ hoja = {
             'Fiebre de 38 °C o más.',
             'Dolor que empeora en lugar de mejorar y no cede con sus '
             'medicamentos.',
-            'Enrojecimiento que se extiende, calor, pus o mal olor, en el '
-            'cuello o dentro de la boca.',
-            'Una herida de la boca que se abre o deja ver tejido.',
+            'Enrojecimiento que se extiende, calor, pus o mal olor en las '
+            'punciones del cuello.',
             'Piel del cuello que se torna oscura, morada o con ampollas.',
             'Náusea o vómito que no le permite tomar líquidos ni sus '
             'medicamentos.',
             'Pérdida de sensibilidad que en vez de mejorar va empeorando.',
+        ]},
+        {'t': 'ul', 'si': {'bichat': True}, 'x': [
+            'Enrojecimiento, pus o mal olor dentro de la boca.',
+            'Una herida de la boca que se abre o deja ver tejido.',
         ]},
 
         {'t': 'h', 'x': '9. Citas y constancia de entrega'},
@@ -402,17 +512,58 @@ for prohibido in ('Rivaroxab', 'Amlodipino', 'Metoprolol', 'Bencidamina',
     if any(prohibido in n for n in nombres):
         raise SystemExit('la receta no debe llevar %s' % prohibido)
 
-# 6. Que la combinación gane por nombre, y que no le robe el suyo a nadie.
-#    «lipoescultura» sola mide 13 y es la receta de contorno corporal, que
-#    lleva rivaroxabán: por eso el requiere suma tres términos.
-suma = sum(len(t) for t in REQUIERE)
-if suma <= len('lipoescultura'):
-    raise SystemExit('el requiere (%d) no le gana a «lipoescultura» (%d)'
-                     % (suma, len('lipoescultura')))
-if hoja['coincide'] or nueva['coincide']:
-    raise SystemExit('esta combinación se reconoce por requiere, no por '
-                     'coincide: un término suelto se la robaría a la lipo '
-                     'de cuerpo o a la receta de facelift')
+# 6. LA PREGUNTA que separa los dos casos, en la hoja y en la receta.
+for obj, donde in ((hoja, 'hoja'), (nueva, 'receta')):
+    q = [x for x in obj.get('preguntas', []) if x['id'] == 'bichat']
+    if len(q) != 1 or not q[0].get('obligatoria'):
+        raise SystemExit('a la %s le falta la pregunta de las bolas de '
+                         'Bichat, o es opcional' % donde)
+
+# 7. La clorhexidina SÓLO con bichectomía: es el enjuague de una herida
+#    intraoral, y sin esa herida no hay nada que enjuagar. Lo demás va en
+#    los dos casos, que es lo que él escogió.
+clor = [m for m in nueva['medicamentos'] if 'Clorhexidina' in m['nombre']]
+if len(clor) != 1 or clor[0].get('si') != {'bichat': True}:
+    raise SystemExit('la clorhexidina debe depender de la bichectomía')
+sueltos = [m['nombre'] for m in nueva['medicamentos']
+           if m.get('si', {}).get('bichat') is not None
+           and 'Clorhexidina' not in m['nombre']]
+if sueltos:
+    raise SystemExit('estos renglones no deberían depender de la '
+                     'bichectomía: %s' % ', '.join(sueltos))
+
+# 8. Que la lipo de cuello SOLA le gane a «lipoescultura», que es la receta
+#    de contorno corporal y lleva rivaroxabán 10 días. Sin esto, la
+#    corrección del médico —«lipoescultura de cuello no lleva rivaroxabán»—
+#    no se cumple.
+corto = min(len(c) for c in COINCIDE)
+if corto <= len('lipoescultura'):
+    raise SystemExit('«%s» mide %d y no le gana a «lipoescultura» (%d)'
+                     % (min(COINCIDE, key=len), corto, len('lipoescultura')))
+
+# 9. Y que una lipo de CUERPO que además incluya el cuello NO caiga aquí:
+#    ésa sí lleva rivaroxabán, y quitárselo es el error peligroso. El motor
+#    descalifica por `excluye`, que index.html estrena con este formato.
+for z in ('abdomen', 'espalda', 'mamoplastia', 'mastopexia', 'implante'):
+    if z not in EXCLUYE:
+        raise SystemExit('el excluye no cubre «%s»: ahí la receta correcta '
+                         'lleva un medicamento que ésta no tiene' % z)
+for obj, donde in ((hoja, 'hoja'), (nueva, 'receta')):
+    if obj.get('excluye') != EXCLUYE:
+        raise SystemExit('a la %s le falta el excluye' % donde)
+    if obj.get('coincide') != COINCIDE:
+        raise SystemExit('a la %s le falta el coincide de la lipo sola' % donde)
+
+# 10. Todo bloque que hable de la boca tiene que estar condicionado: una
+#     paciente sin bichectomía no puede recibir una hoja que le mande
+#     enjuagarse una herida que no tiene.
+BOCA = ('clorhexidina', 'popote', 'bolas de bichat', 'dieta blanda',
+        'dentro de la boca', 'cepíllese')
+for b in hoja['bloques']:
+    txt = json.dumps(b.get('x'), ensure_ascii=False).lower()
+    if any(k in txt for k in BOCA) and b.get('si') != {'bichat': True}:
+        raise SystemExit('este bloque habla de la boca y no está '
+                         'condicionado: %s' % txt[:110])
 
 # 7. Idempotencia: que correr la cadena dos veces no duplique nada.
 if len([h for h in ind['hojas'] if h['id'] == ID]) != 1:
@@ -445,9 +596,10 @@ rec['generado'] = datetime.date.today().isoformat()
 with open(RUTA_REC, 'w', encoding='utf-8') as f:
     json.dump(rec, f, ensure_ascii=False, indent=1)
 
-print('hoja    %s %s · faja 7 días · dieta blanda 14 · sin sutura'
+print('hoja    %s %s · faja 7 días · sin sutura · la boca sólo si hubo Bichat'
       % (ID, hoja['version']))
-print('receta  %s %s · %d renglones, clon de implantes de pómulo'
+print('receta  %s %s · %d renglones, clon de implantes de pómulo; la '
+      'clorhexidina depende de la bichectomía'
       % (ID, [p for p in rec['plantillas'] if p['id'] == ID][0]['version'],
          len(nombres)))
 print('catálogos: hojas %s (%d) · recetas %s (%d)'
