@@ -13303,17 +13303,65 @@
    "version": "0f4f1754"
   },
   {
-   "id": "lipo_cuello_bichat",
-   "nombre": "Lipoescultura de cuello y bichectomía",
-   "titulo": "Recomendaciones postoperatorias — Lipoescultura de cuello y bichectomía",
-   "coincide": [],
+   "id": "lipo_cuello",
+   "nombre": "Lipoescultura de cuello",
+   "titulo": "Recomendaciones postoperatorias — Lipoescultura de cuello",
+   "coincide": [
+    "lipoescultura de cuello",
+    "lipo de cuello",
+    "liposuccion de cuello",
+    "lipectomia de cuello",
+    "lipoescultura de papada",
+    "lipo de papada",
+    "liposuccion de papada",
+    "lipoescultura submentoniana",
+    "liposuccion submentoniana"
+   ],
    "requiere": [
     "lipo",
     "cuello",
     "bich"
    ],
+   "excluye": [
+    "abdomen",
+    "abdominoplastia",
+    "espalda",
+    "flanco",
+    "brazo",
+    "muslo",
+    "pierna",
+    "cintura",
+    "cadera",
+    "gluteo",
+    "pectoral",
+    "axila",
+    "rodilla",
+    "pantorrilla",
+    "body",
+    "tummy",
+    "ribxcar",
+    "costal",
+    "lipotransferencia",
+    "lipoinjerto",
+    "mama",
+    "mamoplastia",
+    "mamaria",
+    "mastopexia",
+    "implante"
+   ],
    "entrada": "Su recuperación forma parte del resultado. Estas indicaciones son generales; si alguna difiere de lo que el Dr. Soto le indicó en persona, siga siempre la indicación personal.",
-   "preguntas": [],
+   "preguntas": [
+    {
+     "id": "bichat",
+     "etiqueta": "Se retiraron las bolas de Bichat",
+     "tipo": "sino",
+     "obligatoria": true,
+     "enPie": true,
+     "pieSi": "con bichectomía",
+     "pieNo": "sin bichectomía",
+     "ayuda": "Decide si la hoja lleva el cuidado de la boca y la dieta blanda de 14 días. Sin bichectomía no hay herida dentro de la boca y ese texto sobraría."
+    }
+   ],
    "bloques": [
     {
      "t": "h2",
@@ -13325,6 +13373,25 @@
       "Campo",
       "Dato"
      ],
+     "si": {
+      "bichat": false
+     },
+     "x": [
+      [
+       "Procedimiento",
+       "Lipoescultura de cuello"
+      ]
+     ]
+    },
+    {
+     "t": "tabla",
+     "cols": [
+      "Campo",
+      "Dato"
+     ],
+     "si": {
+      "bichat": true
+     },
      "x": [
       [
        "Procedimiento",
@@ -13334,7 +13401,17 @@
     },
     {
      "t": "nota",
+     "si": {
+      "bichat": true
+     },
      "x": "SI HOY SÓLO PUEDE LEER UNA COSA, LEA ESTO. 1) Su faja no se quita: 24 horas al día los primeros 7 días, sólo para bañarse. 2) Duerma boca arriba con la cabeza elevada. 3) Enjuague con clorhexidina dos veces al día y dieta blanda 14 días: su herida va por dentro de la boca. 4) No hay puntos que quitar, ni en el cuello ni en la boca. 5) Hoy no se quede sola: llevó sedación. Lo demás de esta hoja lo puede leer con calma mañana."
+    },
+    {
+     "t": "nota",
+     "si": {
+      "bichat": false
+     },
+     "x": "SI HOY SÓLO PUEDE LEER UNA COSA, LEA ESTO. 1) Su faja no se quita: 24 horas al día los primeros 7 días, sólo para bañarse. 2) Duerma boca arriba con la cabeza elevada. 3) Frío sobre el cuello, 15 a 20 minutos cada hora las primeras 48 horas. 4) No hay puntos que quitar. 5) Hoy no se quede sola: llevó sedación. Lo demás de esta hoja lo puede leer con calma mañana."
     },
     {
      "t": "h",
@@ -13342,7 +13419,17 @@
     },
     {
      "t": "p",
+     "si": {
+      "bichat": true
+     },
      "x": "Se hicieron dos cosas: se retiró grasa del cuello con una cánula muy delgada, por punciones, y se retiraron las bolas de Bichat por dentro de la boca. Por eso esta hoja habla de dos zonas que se cuidan distinto: el cuello, que necesita compresión, y la boca, que necesita higiene. Las dos importan igual."
+    },
+    {
+     "t": "p",
+     "si": {
+      "bichat": false
+     },
+     "x": "Se retiró grasa del cuello con una cánula muy delgada, por punciones. No hay cortes ni puntos: lo que define su resultado estos días es que la piel del cuello se vuelva a pegar al tejido de abajo, y eso lo hace la faja."
     },
     {
      "t": "ul",
@@ -13386,14 +13473,23 @@
     },
     {
      "t": "h",
-     "x": "3. La boca"
+     "x": "3. La boca",
+     "si": {
+      "bichat": true
+     }
     },
     {
      "t": "p",
+     "si": {
+      "bichat": true
+     },
      "x": "Su herida de las bolas de Bichat va por DENTRO DE LA BOCA, y eso cambia el cuidado: la boca cicatriza rápido pero está llena de bacterias, así que la higiene de estos días es parte del tratamiento y no una recomendación."
     },
     {
      "t": "ul",
+     "si": {
+      "bichat": true
+     },
      "x": [
       "Enjuague con clorhexidina al 0.12 %: haga buches suaves durante 30 segundos y escupa, dos veces al día, después del desayuno y antes de dormir. No lo diluya y no coma ni beba en la media hora siguiente.",
       "Cepíllese los dientes desde el primer día, con cepillo suave, EVITANDO la zona de la herida. No use irrigador a presión.",
@@ -13410,7 +13506,7 @@
     {
      "t": "ul",
      "x": [
-      "Las entradas de la cánula son punciones muy pequeñas y NO llevan puntos de sutura. No hay nada que quitar después.",
+      "Las entradas de la cánula son punciones muy pequeñas y NO llevan puntos de sutura. No hay nada que quitar después, ni aquí ni en ningún otro sitio.",
       "Manténgalas limpias y secas. Si se forma una costrita, se cae sola: no se la quite.",
       "Si trae cintas o apósito, manténgalos secos.",
       "Puede bañarse a partir de las 24 a 48 horas: quítese la faja, báñese con agua tibia —nunca caliente—, seque bien la piel y el cabello y vuelva a ponerse la faja enseguida.",
@@ -13424,20 +13520,32 @@
     },
     {
      "t": "p",
+     "si": {
+      "bichat": true
+     },
      "x": "Su dieta es blanda durante 14 DÍAS, y eso no es una recomendación: la herida está dentro de la boca y masticar fuerte la abre."
     },
     {
      "t": "ul",
+     "si": {
+      "bichat": true
+     },
      "x": [
       "Días 1 a 14: dieta blanda. Purés, caldos tibios, huevo, pescado o pollo desmenuzado, pasta, yogur natural, plátano, papaya, avena. Nada que obligue a morder fuerte ni a abrir mucho la boca.",
       "Evite: manzana entera, elote, carne dura, pan con corteza, nueces, frituras, hielo y cualquier cosa que pueda clavarse en la herida.",
       "Temperatura: tibia o fría; evite bebidas y comidas muy calientes los primeros 3 días.",
       "Líquidos: 2 litros al día de agua natural, sin popote.",
+      "Desde el día 15 puede regresar a su dieta normal, aumentando poco a poco la consistencia."
+     ]
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Tome al menos 2 litros de agua al día, a sorbos.",
       "Estreñimiento: coma fibra (fruta, verdura, avena); pujar aumenta la presión en la cara.",
       "Sal: reduzca embutidos, enlatados, comida rápida, botanas y salsas, que retienen líquido y le inflaman más la cara.",
       "Alcohol: ninguno por al menos 2 semanas.",
-      "Tabaco y vapeador: ninguno por al menos 4 semanas. La nicotina reduce la circulación de la piel y en una herida dentro de la boca es la primera causa de que se abra.",
-      "Desde el día 15 puede regresar a su dieta normal, aumentando poco a poco la consistencia."
+      "Tabaco y vapeador: ninguno por al menos 4 semanas. La nicotina reduce la circulación de la piel y es la primera causa de que una herida no cierre bien."
      ]
     },
     {
@@ -13523,9 +13631,17 @@
       "Inflamación y moretones en el cuello, la mandíbula y las mejillas. Aumentan hasta el día 2 o 3 y después bajan.",
       "El cuello se siente duro, apretado o «acartonado» durante semanas. Es el tejido cicatrizando, y se suaviza solo.",
       "Zonas adormecidas o con hormigueo en el cuello y bajo la mandíbula. La sensibilidad regresa en semanas a meses.",
+      "Irregularidades o escalones al tacto en el cuello mientras baja la inflamación."
+     ]
+    },
+    {
+     "t": "ul",
+     "si": {
+      "bichat": true
+     },
+     "x": [
       "Las mejillas se ven más llenas los primeros días, no más delgadas: están inflamadas por dentro. El efecto de las bolas de Bichat se empieza a ver cuando eso baja, y tarda meses.",
       "Dificultad para abrir mucho la boca y molestia al masticar las primeras semanas.",
-      "Irregularidades o escalones al tacto en el cuello mientras baja la inflamación.",
       "Mal sabor de boca los primeros días, y los dientes manchados por la clorhexidina: la mancha se quita con limpieza dental después."
      ]
     },
@@ -13560,11 +13676,20 @@
      "x": [
       "Fiebre de 38 °C o más.",
       "Dolor que empeora en lugar de mejorar y no cede con sus medicamentos.",
-      "Enrojecimiento que se extiende, calor, pus o mal olor, en el cuello o dentro de la boca.",
-      "Una herida de la boca que se abre o deja ver tejido.",
+      "Enrojecimiento que se extiende, calor, pus o mal olor en las punciones del cuello.",
       "Piel del cuello que se torna oscura, morada o con ampollas.",
       "Náusea o vómito que no le permite tomar líquidos ni sus medicamentos.",
       "Pérdida de sensibilidad que en vez de mejorar va empeorando."
+     ]
+    },
+    {
+     "t": "ul",
+     "si": {
+      "bichat": true
+     },
+     "x": [
+      "Enrojecimiento, pus o mal olor dentro de la boca.",
+      "Una herida de la boca que se abre o deja ver tejido."
      ]
     },
     {
@@ -13587,10 +13712,10 @@
      ]
     }
    ],
-   "version": "79cd6644"
+   "version": "3cf82aa8"
   }
  ],
- "version": "70dff07030e718b1",
+ "version": "79e2d74205208f15",
  "generado": "2026-12-22",
  "contacto": {
   "whatsapp_seguimiento": "55 7215 5958"

@@ -2797,6 +2797,22 @@ function plano_(t){
 function masEspecifica_(lista, proc){
   var mejor = null, largo = -1, empate = false;
   (lista || []).forEach(function(x){
+    /* `excluye`: lo que descalifica a una candidata por más que acierte.
+       Lo pidió la lipoescultura de cuello (22-dic-2026). Para reconocerla
+       sola necesita el término «lipoescultura de cuello», de 23 letras, que
+       le gana a «lipoescultura» a secas —13— y está bien… salvo cuando el
+       procedimiento dice «lipoescultura de cuello Y ABDOMEN»: ahí la
+       cirugía es de contorno corporal, lleva rivaroxabán 10 días, y la del
+       cuello se lo quitaría sin que nadie se diera cuenta. Ninguna frase
+       más larga puede arreglarlo, porque el texto que sobra es el que
+       importa. Así que se nombra: si aparece una zona del cuerpo, la hoja
+       del cuello se hace a un lado y gana la de contorno, que es el lado
+       seguro de equivocarse. */
+    var exc = x.excluye || [];
+    for (var e = 0; e < exc.length; e++){
+      var pe = plano_(exc[e]);
+      if (pe && proc.indexOf(pe) >= 0) return;
+    }
     var suyo = -1;
     var req = x.requiere || [];
     if (req.length){

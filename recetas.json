@@ -11688,11 +11688,28 @@
    "momento": "post"
   },
   {
-   "id": "lipo_cuello_bichat",
-   "nombre": "Lipoescultura de cuello + bichectomía",
-   "procedimiento": "Lipoescultura de cuello y lipectomía de bolas de Bichat por vía intraoral",
-   "coincide": [],
+   "id": "lipo_cuello",
+   "nombre": "Lipoescultura de cuello (con o sin bichectomía)",
+   "procedimiento": "Lipoescultura de cuello",
+   "coincide": [
+    "lipoescultura de cuello",
+    "lipo de cuello",
+    "liposuccion de cuello",
+    "lipectomia de cuello",
+    "lipoescultura de papada",
+    "lipo de papada",
+    "liposuccion de papada",
+    "lipoescultura submentoniana",
+    "liposuccion submentoniana"
+   ],
    "preguntas": [
+    {
+     "id": "bichat",
+     "etiqueta": "Se retiraron las bolas de Bichat",
+     "tipo": "sino",
+     "obligatoria": true,
+     "ayuda": "Decide el enjuague bucal y el texto del procedimiento. Sin bichectomía no hay herida dentro de la boca, así que la clorhexidina no aplica. El antibiótico y lo demás van en los dos casos."
+    },
     {
      "id": "peni",
      "etiqueta": "Alergia a penicilina",
@@ -11867,6 +11884,9 @@
        "09:00",
        "22:00"
       ]
+     },
+     "si": {
+      "bichat": true
      }
     }
    ],
@@ -11929,6 +11949,13 @@
      },
      "tono": "ojo",
      "texto": "Paciente menor de 18 años: revise todas las dosis."
+    },
+    {
+     "si": {
+      "bichat": false
+     },
+     "tono": "",
+     "texto": "Sin bichectomía: lleva antibiótico igual, pero no lleva clorhexidina — el enjuague es para la incisión intraoral."
     }
    ],
    "alarma": [
@@ -11961,12 +11988,40 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "2921212c",
+   "version": "48fb25a8",
    "momento": "post",
+   "procedimientoBichat": "Lipoescultura de cuello y lipectomía de bolas de Bichat por vía intraoral",
    "requiere": [
     "lipo",
     "cuello",
     "bich"
+   ],
+   "excluye": [
+    "abdomen",
+    "abdominoplastia",
+    "espalda",
+    "flanco",
+    "brazo",
+    "muslo",
+    "pierna",
+    "cintura",
+    "cadera",
+    "gluteo",
+    "pectoral",
+    "axila",
+    "rodilla",
+    "pantorrilla",
+    "body",
+    "tummy",
+    "ribxcar",
+    "costal",
+    "lipotransferencia",
+    "lipoinjerto",
+    "mama",
+    "mamoplastia",
+    "mamaria",
+    "mastopexia",
+    "implante"
    ]
   }
  ],
@@ -12011,6 +12066,6 @@
   "22:00",
   "24:00"
  ],
- "version": "b8186d93977b6282",
+ "version": "58000441ad427eeb",
  "generado": "2026-12-22"
 }
