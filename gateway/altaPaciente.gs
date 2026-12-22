@@ -71,7 +71,7 @@ function altaSello_(t) {
  * No escribe si el teléfono ya existe: en ese caso devuelve la fila de antes,
  * que es justo lo que el expediente necesita para amarrarse a ella.
  */
-function altaPaciente_(datos, correoQuienCaptura) {
+function altaPaciente_(datos, correoQuienCaptura, permitirIncompleto) {
   var p = datos || {};
   var nombre = String(p['Paciente'] || '').trim();
   var tel = altaTel_(p['Teléfono']);
@@ -81,12 +81,20 @@ function altaPaciente_(datos, correoQuienCaptura) {
 
   // Los cinco que el médico fijó como indispensables. Si falta uno, el alta
   // no sirve para el resto del ecosistema y es mejor no escribir nada.
+  //
+  // `permitirIncompleto` lo usa SÓLO la migración de los expedientes
+  // provisionales que ya existían, donde los datos son los que son y no se
+  // pueden pedir otra vez. Para el alta de todos los días la regla no se
+  // afloja: ahí la ficha de apertura los exige antes de abrir.
   var faltan = [];
+  if (permitirIncompleto) faltan = (nombre.length < 4) ? ['nombre completo'] : [];
+  else {
   if (nombre.length < 4) faltan.push('nombre completo');
   if (tel.length !== 10) faltan.push('teléfono de 10 dígitos');
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(correo)) faltan.push('correo electrónico');
   if (!/^\d{4}-\d{2}-\d{2}$/.test(fdn)) faltan.push('fecha de nacimiento');
   if (!como) faltan.push('cómo nos ha conocido');
+  }
   if (faltan.length) return { ok: false, faltan: faltan };
 
   var id = prop_('HOJA_BASE_DATOS');
@@ -162,7 +170,8 @@ function altaPaciente_(datos, correoQuienCaptura) {
     pon('Procedimiento(s) de interés', String(p['Procedimiento(s) de interés'] || '').trim());
     pon('Género', String(p['Género'] || '').trim());
     pon('Ciudad de donde nos visita', String(p['Ciudad de donde nos visita'] || '').trim());
-    pon('Comentarios', 'Alta automática desde el expediente clínico.');
+    pon('Comentarios', String(p['Comentarios'] || '').trim() ||
+                       'Alta automática desde el expediente clínico.');
 
     var renglon = alto + 1;
     hoja.getRange(renglon, 1, 1, ancho).setValues([fila]);
