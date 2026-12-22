@@ -13301,10 +13301,297 @@
     }
    ],
    "version": "0f4f1754"
+  },
+  {
+   "id": "lipo_cuello_bichat",
+   "nombre": "Lipoescultura de cuello y bichectomía",
+   "titulo": "Recomendaciones postoperatorias — Lipoescultura de cuello y bichectomía",
+   "coincide": [],
+   "requiere": [
+    "lipo",
+    "cuello",
+    "bich"
+   ],
+   "entrada": "Su recuperación forma parte del resultado. Estas indicaciones son generales; si alguna difiere de lo que el Dr. Soto le indicó en persona, siga siempre la indicación personal.",
+   "preguntas": [],
+   "bloques": [
+    {
+     "t": "h2",
+     "x": "Datos del procedimiento"
+    },
+    {
+     "t": "tabla",
+     "cols": [
+      "Campo",
+      "Dato"
+     ],
+     "x": [
+      [
+       "Procedimiento",
+       "Lipoescultura de cuello y lipectomía de bolas de Bichat por vía intraoral"
+      ]
+     ]
+    },
+    {
+     "t": "nota",
+     "x": "SI HOY SÓLO PUEDE LEER UNA COSA, LEA ESTO. 1) Su faja no se quita: 24 horas al día los primeros 7 días, sólo para bañarse. 2) Duerma boca arriba con la cabeza elevada. 3) Enjuague con clorhexidina dos veces al día y dieta blanda 14 días: su herida va por dentro de la boca. 4) No hay puntos que quitar, ni en el cuello ni en la boca. 5) Hoy no se quede sola: llevó sedación. Lo demás de esta hoja lo puede leer con calma mañana."
+    },
+    {
+     "t": "h",
+     "x": "1. Primeras 72 horas"
+    },
+    {
+     "t": "p",
+     "x": "Se hicieron dos cosas: se retiró grasa del cuello con una cánula muy delgada, por punciones, y se retiraron las bolas de Bichat por dentro de la boca. Por eso esta hoja habla de dos zonas que se cuidan distinto: el cuello, que necesita compresión, y la boca, que necesita higiene. Las dos importan igual."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Duerma y descanse boca arriba, con la cabeza elevada a 30–45° (dos o tres almohadas firmes o un respaldo), día y noche, durante 2 semanas. No duerma de lado ni boca abajo: la cara amanece mucho más hinchada.",
+      "Frío local sobre el cuello y las mejillas: compresas frías o gel frío envueltos en un paño delgado, limpio y seco, 15 a 20 minutos cada hora mientras esté despierta, durante las primeras 48 a 72 horas. Nunca hielo directo sobre la piel, y nunca un paño que ya se usó. Colóquelo sobre la faja, sin apretar.",
+      "No se agache con la cabeza por debajo del corazón, no cargue nada de más de 2 kg y no puje.",
+      "Cuello: manténgalo recto. Para voltear, gire los hombros junto con la cabeza.",
+      "Camine dentro de casa varias veces al día desde hoy, suave.",
+      "Tome los medicamentos de su receta a sus horas, no «sólo si duele», y termine el antibiótico completo aunque ya se sienta bien."
+     ]
+    },
+    {
+     "t": "h2",
+     "x": "Hoy, porque llevó sedación"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Hoy no maneje, no tome decisiones importantes y no se quede sola: la sedación tarda el resto del día en salir de su cuerpo, aunque usted se sienta bien.",
+      "Que alguien la acompañe de regreso a casa y se quede con usted las primeras horas.",
+      "No tome alcohol hoy."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "2. La faja facial"
+    },
+    {
+     "t": "p",
+     "x": "La faja es lo que hace que la piel del cuello se pegue otra vez al tejido de abajo en su posición nueva. Una faja floja o que se quita «un ratito» no comprime: es el único tratamiento que depende por completo de usted."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Faja facial: úsela las 24 horas durante los primeros 7 días; solo se retira para bañarse. Del día 8 al 21 úsela únicamente para dormir.",
+      "Debe quedar firme pero sin lastimarle ni marcarle la piel, y sin que le estorbe para respirar o tragar. Si se le recorre, acomódela usted misma.",
+      "Puede lavarla a mano con jabón neutro y dejarla secar; mientras tanto use la de repuesto si le dimos dos.",
+      "Avísenos si le lastima, si le deja marca o si no logra ajustarla."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "3. La boca"
+    },
+    {
+     "t": "p",
+     "x": "Su herida de las bolas de Bichat va por DENTRO DE LA BOCA, y eso cambia el cuidado: la boca cicatriza rápido pero está llena de bacterias, así que la higiene de estos días es parte del tratamiento y no una recomendación."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Enjuague con clorhexidina al 0.12 %: haga buches suaves durante 30 segundos y escupa, dos veces al día, después del desayuno y antes de dormir. No lo diluya y no coma ni beba en la media hora siguiente.",
+      "Cepíllese los dientes desde el primer día, con cepillo suave, EVITANDO la zona de la herida. No use irrigador a presión.",
+      "No se levante el labio para verse la herida, no la toque con la lengua ni con el dedo, y no se asome a revisarla jalando el labio: es la forma más común de abrir los puntos.",
+      "No use popote durante 14 días, no escupa con fuerza y no se enjuague fuerte: la succión y la presión abren la herida.",
+      "No hay puntos que retirar. Si siente algún hilo dentro de la boca, se cae solo: no lo jale.",
+      "Enjuáguese la boca con agua después de cada comida, con buches suaves, además de la clorhexidina."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "4. Las punciones del cuello"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Las entradas de la cánula son punciones muy pequeñas y NO llevan puntos de sutura. No hay nada que quitar después.",
+      "Manténgalas limpias y secas. Si se forma una costrita, se cae sola: no se la quite.",
+      "Si trae cintas o apósito, manténgalos secos.",
+      "Puede bañarse a partir de las 24 a 48 horas: quítese la faja, báñese con agua tibia —nunca caliente—, seque bien la piel y el cabello y vuelva a ponerse la faja enseguida.",
+      "Es normal que salga un poco de líquido rosado o anaranjado por las punciones los primeros dos días. Si empapa la gasa, avísenos.",
+      "No aplique cremas, aceites ni remedios caseros sobre las punciones hasta que la revisemos."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "5. Alimentación"
+    },
+    {
+     "t": "p",
+     "x": "Su dieta es blanda durante 14 DÍAS, y eso no es una recomendación: la herida está dentro de la boca y masticar fuerte la abre."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Días 1 a 14: dieta blanda. Purés, caldos tibios, huevo, pescado o pollo desmenuzado, pasta, yogur natural, plátano, papaya, avena. Nada que obligue a morder fuerte ni a abrir mucho la boca.",
+      "Evite: manzana entera, elote, carne dura, pan con corteza, nueces, frituras, hielo y cualquier cosa que pueda clavarse en la herida.",
+      "Temperatura: tibia o fría; evite bebidas y comidas muy calientes los primeros 3 días.",
+      "Líquidos: 2 litros al día de agua natural, sin popote.",
+      "Estreñimiento: coma fibra (fruta, verdura, avena); pujar aumenta la presión en la cara.",
+      "Sal: reduzca embutidos, enlatados, comida rápida, botanas y salsas, que retienen líquido y le inflaman más la cara.",
+      "Alcohol: ninguno por al menos 2 semanas.",
+      "Tabaco y vapeador: ninguno por al menos 4 semanas. La nicotina reduce la circulación de la piel y en una herida dentro de la boca es la primera causa de que se abra.",
+      "Desde el día 15 puede regresar a su dieta normal, aumentando poco a poco la consistencia."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "6. Calendario de actividades"
+    },
+    {
+     "t": "tabla",
+     "cols": [
+      "Actividad",
+      "Desde",
+      "Nota"
+     ],
+     "x": [
+      [
+       "Caminar dentro de casa",
+       "Hoy",
+       "Varias veces al día, suave"
+      ],
+      [
+       "Bañarse",
+       "Día 2",
+       "Quitándose la faja y volviéndosela a poner"
+      ],
+      [
+       "Trabajo de escritorio / home office",
+       "Día 7",
+       "Antes, el cuello se ve hinchado y la faja estorba"
+      ],
+      [
+       "Manejar",
+       "Día 7",
+       "Sin analgésicos que den sueño"
+      ],
+      [
+       "Vida social",
+       "Día 14",
+       ""
+      ],
+      [
+       "Caminata al aire libre",
+       "Semana 2",
+       "Sin agacharse ni cargar"
+      ],
+      [
+       "Viaje en avión",
+       "Semana 2",
+       "Avísenos antes"
+      ],
+      [
+       "Alberca y mar",
+       "Semana 4",
+       ""
+      ],
+      [
+       "Pesas, correr, yoga, deportes de impacto",
+       "Semana 4",
+       ""
+      ],
+      [
+       "Sauna, vapor, temazcal, jacuzzi",
+       "Semana 6",
+       ""
+      ],
+      [
+       "Tratamientos faciales y masajes del cuello",
+       "Mes 3",
+       "Sólo con autorización del Dr. Soto"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "7. Lo que es normal y no debe preocuparle"
+    },
+    {
+     "t": "p",
+     "x": "La forma final del cuello tarda: la mayor parte de la inflamación baja en 4 a 6 semanas, y el contorno termina de asentarse entre los 3 y los 6 meses. Antes de eso no se puede juzgar el resultado, y no vale la pena fotografiarse para compararse."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Inflamación y moretones en el cuello, la mandíbula y las mejillas. Aumentan hasta el día 2 o 3 y después bajan.",
+      "El cuello se siente duro, apretado o «acartonado» durante semanas. Es el tejido cicatrizando, y se suaviza solo.",
+      "Zonas adormecidas o con hormigueo en el cuello y bajo la mandíbula. La sensibilidad regresa en semanas a meses.",
+      "Las mejillas se ven más llenas los primeros días, no más delgadas: están inflamadas por dentro. El efecto de las bolas de Bichat se empieza a ver cuando eso baja, y tarda meses.",
+      "Dificultad para abrir mucho la boca y molestia al masticar las primeras semanas.",
+      "Irregularidades o escalones al tacto en el cuello mientras baja la inflamación.",
+      "Mal sabor de boca los primeros días, y los dientes manchados por la clorhexidina: la mancha se quita con limpieza dental después."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "8. Signos de alarma",
+     "alarma": true
+    },
+    {
+     "t": "p",
+     "x": "Ante cualquiera de estos síntomas llámenos al teléfono de urgencias del consultorio, a cualquier hora. Lo suyo lo resolvemos nosotros, que sabemos exactamente cómo quedó."
+    },
+    {
+     "t": "h2",
+     "x": "Llámenos de inmediato, sin esperar"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Dificultad para respirar o para tragar, o sensación de que algo le aprieta la garganta por dentro.",
+      "Falta de aire, dolor en el pecho o desmayo.",
+      "Inflamación del cuello que crece rápido, se siente dura o tensa, o se acompaña de dolor intenso.",
+      "Sangrado que no se detiene con presión suave después de 15 minutos, o que empapa la gasa."
+     ]
+    },
+    {
+     "t": "h2",
+     "x": "Llámenos el mismo día"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Fiebre de 38 °C o más.",
+      "Dolor que empeora en lugar de mejorar y no cede con sus medicamentos.",
+      "Enrojecimiento que se extiende, calor, pus o mal olor, en el cuello o dentro de la boca.",
+      "Una herida de la boca que se abre o deja ver tejido.",
+      "Piel del cuello que se torna oscura, morada o con ampollas.",
+      "Náusea o vómito que no le permite tomar líquidos ni sus medicamentos.",
+      "Pérdida de sensibilidad que en vez de mejorar va empeorando."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "9. Citas y constancia de entrega"
+    },
+    {
+     "t": "p",
+     "x": "Sus citas de control se coordinan con recepción, que se las agenda y se las confirma por WhatsApp."
+    },
+    {
+     "t": "p",
+     "x": "Recibí esta hoja de indicaciones y mi receta."
+    },
+    {
+     "t": "firmas",
+     "x": [
+      "Paciente",
+      "Médico que entrega"
+     ]
+    }
+   ],
+   "version": "79cd6644"
   }
  ],
- "version": "197c5a9dc79a2cb8",
- "generado": "2026-12-20",
+ "version": "70dff07030e718b1",
+ "generado": "2026-12-22",
  "contacto": {
   "whatsapp_seguimiento": "55 7215 5958"
  }

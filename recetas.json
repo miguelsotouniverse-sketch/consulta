@@ -11686,6 +11686,288 @@
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
    "version": "df12174c",
    "momento": "post"
+  },
+  {
+   "id": "lipo_cuello_bichat",
+   "nombre": "Lipoescultura de cuello + bichectomía",
+   "procedimiento": "Lipoescultura de cuello y lipectomía de bolas de Bichat por vía intraoral",
+   "coincide": [],
+   "preguntas": [
+    {
+     "id": "peni",
+     "etiqueta": "Alergia a penicilina",
+     "tipo": "lista",
+     "obligatoria": true,
+     "opciones": [
+      [
+       "no",
+       "No alérgica"
+      ],
+      [
+       "leve",
+       "Leve — rash sin datos de gravedad"
+      ],
+      [
+       "grave",
+       "Grave — anafilaxia, angioedema, broncoespasmo o Stevens-Johnson"
+      ]
+     ]
+    },
+    {
+     "id": "sulfa",
+     "etiqueta": "Alergia a sulfonamidas",
+     "tipo": "sino",
+     "obligatoria": true,
+     "ayuda": "Si es sí, el celecoxib queda contraindicado."
+    },
+    {
+     "id": "renal",
+     "etiqueta": "Función renal disminuida",
+     "tipo": "sino",
+     "obligatoria": true,
+     "ayuda": "Cambia el celecoxib de cada 12 a cada 24 horas."
+    },
+    {
+     "id": "otras",
+     "etiqueta": "Otras alergias",
+     "tipo": "texto"
+    }
+   ],
+   "medicamentos": [
+    {
+     "hoja": "antibiotico",
+     "nombre": "Amoxicilina / ácido clavulánico 875/125 mg, tabletas.",
+     "indicacion": "Tomar 1 tableta vía oral cada 12 horas, con alimentos, durante 5 días.",
+     "si": {
+      "peni": [
+       "no"
+      ]
+     },
+     "cantidad": "10 tabletas",
+     "duracion": "5 días",
+     "horario": {
+      "n": "Amoxicilina / clavulanato",
+      "h": [
+       "09:00",
+       "21:00"
+      ]
+     }
+    },
+    {
+     "hoja": "antibiotico",
+     "nombre": "Clindamicina 300 mg, cápsulas.",
+     "indicacion": "Tomar 1 cápsula vía oral cada 8 horas, con un vaso completo de agua, durante 5 días. Si presenta diarrea frecuente o con moco, avise.",
+     "si": {
+      "peni": [
+       "leve",
+       "grave"
+      ]
+     },
+     "cantidad": "15 cápsulas",
+     "duracion": "5 días",
+     "horario": {
+      "n": "Clindamicina",
+      "h": [
+       "06:00",
+       "14:00",
+       "22:00"
+      ]
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Paracetamol 500 mg, tabletas.",
+     "indicacion": "Tomar 2 tabletas (1 g) vía oral cada 8 horas durante 7 días. No tome otros productos que contengan paracetamol.",
+     "cantidad": "42 tabletas",
+     "duracion": "7 días",
+     "horario": {
+      "n": "Paracetamol",
+      "h": [
+       "08:00",
+       "16:00",
+       "24:00"
+      ]
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Celecoxib 200 mg, cápsulas.",
+     "indicacion": "Tomar 1 cápsula vía oral cada 12 horas, con alimentos, durante 14 días.",
+     "si": {
+      "sulfa": false,
+      "c24": false
+     },
+     "cantidad": "28 cápsulas",
+     "duracion": "14 días",
+     "horario": {
+      "n": "Celecoxib",
+      "h": [
+       "12:00",
+       "20:00"
+      ]
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Celecoxib 200 mg, cápsulas.",
+     "indicacion": "Tomar 1 cápsula vía oral cada 24 horas, con alimentos, durante 14 días.",
+     "si": {
+      "sulfa": false,
+      "c24": true
+     },
+     "cantidad": "14 cápsulas",
+     "duracion": "14 días",
+     "horario": {
+      "n": "Celecoxib",
+      "h": [
+       "14:00"
+      ]
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Ketorolaco 10 mg, tabletas.",
+     "indicacion": "Tomar 1 tableta vía oral cada 8 horas, con alimentos, alternando con el paracetamol, durante 5 días. No tomar más de 5 días.",
+     "si": {
+      "sulfa": true
+     },
+     "cantidad": "15 tabletas",
+     "duracion": "5 días",
+     "horario": {
+      "n": "Ketorolaco",
+      "h": [
+       "12:00",
+       "20:00",
+       "04:00*"
+      ]
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Dexametasona 4 mg, tabletas (Decorex®).",
+     "indicacion": "Tomar 1 tableta (4 mg) vía oral cada 24 horas, por la mañana y con alimento, durante 10 días; al terminar los 10 días se suspende. Sirve para bajar la inflamación de los tejidos operados. No la alargue ni la suspenda antes por su cuenta, y si tiene diabetes avísenos: el esteroide sube el azúcar mientras lo toma.",
+     "cantidad": "10 tabletas",
+     "duracion": "10 días",
+     "horario": {
+      "n": "Dexametasona",
+      "h": [
+       "08:00"
+      ]
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Clorhexidina 0.12 %, solución para enjuague bucal.",
+     "indicacion": "Haga buches suaves con 15 mL durante 30 segundos y escupa, dos veces al día —después del desayuno y antes de dormir—, durante 14 días. No la diluya, no la trague y no coma ni beba en la media hora siguiente. Es normal que los dientes se manchen mientras la usa; la mancha se quita después con una limpieza dental.",
+     "cantidad": "1 frasco de 240 mL",
+     "duracion": "14 días",
+     "horario": {
+      "n": "Enjuague de clorhexidina",
+      "h": [
+       "09:00",
+       "22:00"
+      ]
+     }
+    }
+   ],
+   "profilaxis": [
+    {
+     "si": {
+      "peni": [
+       "grave"
+      ]
+     },
+     "texto": "Clindamicina 900 mg IV"
+    },
+    {
+     "si": {},
+     "texto": "Cefazolina 2 g IV"
+    }
+   ],
+   "profilaxisNota": "Repetir si la cirugía pasa de 4 h (cefazolina) o de 6 h (clindamicina).",
+   "avisos": [
+    {
+     "si": {},
+     "tono": "ojo",
+     "texto": "Abordaje INTRAORAL: el antibiótico se escogió por su cobertura contra anaerobios de boca. Si hay alergia a penicilina, la receta cambia sola a clindamicina, que también los cubre."
+    },
+    {
+     "si": {
+      "sulfa": true
+     },
+     "tono": "ojo",
+     "texto": "Alergia a sulfas: celecoxib contraindicado. Se usa ketorolaco, con tope de 5 días sumando lo intravenoso y lo oral."
+    },
+    {
+     "si": {
+      "c24": true
+     },
+     "tono": "",
+     "texto": "Celecoxib cada 24 horas por edad ≥ 65 años o función renal disminuida."
+    },
+    {
+     "si": {
+      "peni": [
+       "leve"
+      ]
+     },
+     "tono": "",
+     "texto": "Alergia leve a penicilina: cefazolina IV aceptable (reactividad cruzada menor al 2 %). Por vía oral, clindamicina, porque la amoxicilina sí está contraindicada."
+    },
+    {
+     "si": {
+      "peni": [
+       "grave"
+      ]
+     },
+     "tono": "ojo",
+     "texto": "Alergia grave a penicilina: ningún betalactámico."
+    },
+    {
+     "si": {
+      "menor": true
+     },
+     "tono": "ojo",
+     "texto": "Paciente menor de 18 años: revise todas las dosis."
+    }
+   ],
+   "alarma": [
+    {
+     "t": "Fiebre de 38 °C o más."
+    },
+    {
+     "t": "Dolor que empeora en lugar de mejorar y no cede con sus medicamentos."
+    },
+    {
+     "t": "Enrojecimiento que se extiende, calor, pus o mal olor en la herida."
+    },
+    {
+     "t": "Una herida que se abre o deja ver tejido."
+    },
+    {
+     "t": "Que el implante se sienta movido, se note un borde nuevo o la forma cambie de un día para otro."
+    },
+    {
+     "t": "Piel sobre el implante que se torna oscura, morada o con ampollas."
+    },
+    {
+     "t": "Inflamación que crece rápido y de un solo lado, con la piel tensa, brillante y muy dolorosa."
+    },
+    {
+     "t": "Una herida de dentro de la boca que se abre, sangra o deja ver el implante."
+    },
+    {
+     "t": "Mal sabor persistente, mal olor o salida de pus por la boca."
+    }
+   ],
+   "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
+   "version": "2921212c",
+   "momento": "post",
+   "requiere": [
+    "lipo",
+    "cuello",
+    "bich"
+   ]
   }
  ],
  "hojas": [
@@ -11729,6 +12011,6 @@
   "22:00",
   "24:00"
  ],
- "version": "7c03558c71b641da",
- "generado": "2026-12-20"
+ "version": "b8186d93977b6282",
+ "generado": "2026-12-22"
 }
