@@ -167,7 +167,7 @@ function altaPaciente_(datos, correoQuienCaptura, permitirIncompleto) {
     function pon(nombreCol, valor) {
       var c = col(nombreCol);
       if (c && valor !== '' && valor !== null && valor !== undefined) {
-        aEscribir.push([c, valor]);
+        aEscribir.push([c, valor, nombreCol]);
       }
     }
     pon('ID', nuevoID);
@@ -191,11 +191,31 @@ function altaPaciente_(datos, correoQuienCaptura, permitirIncompleto) {
     if (correoQuienCaptura) coment += ' (Capturó: ' + correoQuienCaptura + ')';
     pon('Comentarios', coment);
 
+    // Las que identifican a la paciente van PRIMERO, y cada celda se escribe
+    // dentro de su propio try. Si una columna con lista de validación rechaza
+    // un valor, se pierde ESA celda y nada más: la fila nunca queda a medias
+    // sin ID ni sin Paciente_ID, que es como quedó la fila 3110 el 22-dic-2026
+    // cuando la columna Asesor tiró la escritura completa.
+    var CRITICAS = { 'ID': 1, 'Paciente': 1, 'Paciente_ID': 1, 'Timestamp_Alta': 1 };
+    aEscribir.sort(function (a, b) {
+      return (CRITICAS[a[2]] ? 0 : 1) - (CRITICAS[b[2]] ? 0 : 1);
+    });
+
     var renglon = alto + 1;
+    var rechazadas = [];
     aEscribir.forEach(function (par) {
-      hoja.getRange(renglon, par[0]).setValue(par[1]);
+      try { hoja.getRange(renglon, par[0]).setValue(par[1]); }
+      catch (e) { rechazadas.push(par[2]); }
     });
     SpreadsheetApp.flush();
+
+    if (rechazadas.indexOf('Paciente_ID') >= 0 || rechazadas.indexOf('ID') >= 0) {
+      return {
+        ok: false,
+        error: 'La hoja no aceptó las columnas ' + rechazadas.join(', ') +
+               ' en el renglón ' + renglon + '. Revísalo a mano.'
+      };
+    }
 
     // ---- 4. verificar que el ID no quedó repetido ----
     var revisa = hoja.getRange(2, cID, hoja.getLastRow() - 1, 1).getValues();
@@ -209,10 +229,17 @@ function altaPaciente_(datos, correoQuienCaptura, permitirIncompleto) {
       id: String(nuevoID), paciente_id: pacID, paciente: nombre,
       fila: renglon,
       repetido: veces !== 1,
-      aviso: veces !== 1
-        ? 'El ID ' + nuevoID + ' quedó ' + veces + ' veces en la hoja. ' +
-          'Probablemente otra alta entró al mismo tiempo: revísalo.'
-        : ''
+      rechazadas: rechazadas,
+      aviso: [
+        veces !== 1
+          ? 'El ID ' + nuevoID + ' quedó ' + veces + ' veces en la hoja. ' +
+            'Probablemente otra alta entró al mismo tiempo: revísalo.'
+          : '',
+        rechazadas.length
+          ? 'La hoja no aceptó estas columnas: ' + rechazadas.join(', ') +
+            '. El alta quedó bien, pero esos datos no se guardaron.'
+          : ''
+      ].filter(function (x) { return x; }).join(' ')
     };
   } finally {
     candado.releaseLock();
