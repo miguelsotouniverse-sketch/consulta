@@ -515,9 +515,9 @@ pre.tx{white-space:pre-wrap;font-family:var(--sans);font-size:13px;color:var(--g
           <label for="manual">Nombre completo</label>
           <input type="text" id="manual" placeholder="Nombres Apellido Apellido" autocomplete="off">
         </div>
-        <button class="s" id="bManual">Abrir expediente provisional</button>
-        <div class="nota" style="margin-top:8px">Se abre con folio provisional. Dile a
-          recepción que la dé de alta para amarrarlo a su número definitivo.</div>
+        <button class="s" id="bManual">Continuar</button>
+        <div class="nota" style="margin-top:8px">En la siguiente pantalla se piden sus
+          datos y queda dada de alta con su número de expediente definitivo.</div>
       </div>
     </details>
   </div>
@@ -610,6 +610,68 @@ pre.tx{white-space:pre-wrap;font-family:var(--sans);font-size:13px;color:var(--g
       <div class="info" id="anuInfo"></div>
       <button class="s" id="anuNo">Cancelar</button>
       <button class="p" id="anuSi">Anular</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== ficha de alta de la paciente =====================
+     Ninguna paciente entra al expediente sin su número. Antes se abría un folio
+     provisional y se le encargaba a recepción amarrarlo despues; en diciembre de
+     2026 se reconciliaron veinte de esos, tres habían quedado colgados del folio
+     de OTRA paciente. Aquí se cierra la puerta: se piden los cinco datos que
+     AltaPacientes exige y el alta se escribe en el momento.
+     ====================================================================== -->
+<div class="capa oculto" id="capaAlta">
+  <div class="tarjeta" style="max-width:620px">
+    <div class="cab">
+      <h2 id="altTitulo">Dar de alta a la paciente</h2>
+    </div>
+    <div class="cuerpoc">
+      <div class="aviso ojo" id="altIntro"></div>
+
+      <div class="campo">
+        <label for="altNombre">Nombre completo <b>*</b></label>
+        <input type="text" id="altNombre" placeholder="Nombres Apellido Apellido"
+               autocomplete="off" autocapitalize="words">
+      </div>
+
+      <div class="dos">
+        <div class="campo">
+          <label for="altTel">Teléfono celular <b>*</b></label>
+          <input type="tel" id="altTel" inputmode="numeric" maxlength="20"
+                 placeholder="55 1234 5678" autocomplete="off">
+        </div>
+        <div class="campo">
+          <label for="altNac">Fecha de nacimiento <b>*</b></label>
+          <input type="date" id="altNac">
+        </div>
+      </div>
+
+      <div class="campo">
+        <label for="altCorreo">Correo electrónico <b>*</b></label>
+        <input type="email" id="altCorreo" placeholder="nombre@correo.com"
+               autocomplete="off" autocapitalize="off" spellcheck="false">
+      </div>
+
+      <div class="campo">
+        <label for="altComo">Cómo nos ha conocido <b>*</b></label>
+        <select id="altComo"></select>
+      </div>
+
+      <div class="aviso malo oculto" id="altError"></div>
+
+      <div class="consent oculto" id="altDuplicado">
+        <div id="altDuplicadoTexto"></div>
+        <div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap">
+          <button class="p" id="altMisma">Sí, es la misma persona</button>
+          <button class="s" id="altOtra">No, corregir el teléfono</button>
+        </div>
+      </div>
+    </div>
+    <div class="piec">
+      <div class="info" id="altInfo"></div>
+      <button class="s" id="altNo">Cancelar</button>
+      <button class="p" id="altSi">Dar de alta y abrir</button>
     </div>
   </div>
 </div>
@@ -1900,6 +1962,277 @@ $('bManual').onclick = function(){
   abreExpediente({ 'Paciente': n });
 };
 
+/* ============================================================
+   FICHA DE ALTA
+   ------------------------------------------------------------
+   El folio del expediente ES el Paciente_ID de la base. Si la paciente no
+   está dada de alta, no hay folio, y todo lo que cuelga de él —cotización,
+   fotos, cobros, laboratorios, Michelle— se queda sin a qué amarrarse.
+   Por eso el alta no se pospone: se pide aquí, antes de abrir.
+
+   El médico pidió (22-dic-2026) que se escriba sola, sin preguntar, con los
+   cinco datos que AltaPacientes exige: nombre completo, teléfono, correo,
+   fecha de nacimiento y cómo nos ha conocido. Lo único que sí interrumpe es
+   que el teléfono ya esté registrado a nombre de otra persona: ahí se
+   pregunta, porque amarrar el expediente a quien no es cuesta más caro que
+   un clic. Eso fue justo lo que pasó en la reconciliación de diciembre.
+   ============================================================ */
+
+/* Los valores que la columna «Cómo nos ha conocido» ya usa en la base. No se
+   inventan nuevos desde aquí: un valor nuevo rompe los cortes de procedencia
+   y puede chocar con la validación de la hoja. */
+var COMO_CONOCIDO = [
+  'Referido de Paciente',
+  'Referido de Médico',
+  'Referido de Colaboradora',
+  'Google Ads',
+  'Google My Bussines',
+  'Campaña Meta',
+  'Facebook',
+  'Instagram',
+  'TikTok',
+  'YouTube',
+  'TV',
+  'Sitio web',
+  'Subsecuente'
+];
+
+(function(){
+  var sel = $('altComo');
+  var v = document.createElement('option');
+  v.value = ''; v.textContent = '— elegir —';
+  sel.appendChild(v);
+  COMO_CONOCIDO.forEach(function(x){
+    var o = document.createElement('option');
+    o.value = x; o.textContent = x;
+    sel.appendChild(o);
+  });
+})();
+
+/* La cita trae la fecha como la guardó quien la capturó: a veces aaaa-mm-dd,
+   a veces dd/mm/aaaa, a veces el texto largo de una fecha de JavaScript. El
+   <input type="date"> sólo entiende la primera. */
+function fechaInput_(v){
+  var s = String(v == null ? '' : v).trim();
+  if (!s) return '';
+  var m = s.match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (m) return m[1] + '-' + m[2] + '-' + m[3];
+  m = s.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})/);
+  if (m) return m[3] + '-' + ('0' + m[2]).slice(-2) + '-' + ('0' + m[1]).slice(-2);
+  var d = new Date(s);
+  if (!isNaN(d.getTime()) && d.getFullYear() > 1900){
+    return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) +
+           '-' + ('0' + d.getDate()).slice(-2);
+  }
+  return '';
+}
+
+var ALTA_ESPERA = null;      // { listo, falla } de la promesa que detiene la apertura
+var ALTA_FORZAR = false;     // el teléfono repetido ya se confirmó a mano
+
+function altaCierra(){
+  $('capaAlta').classList.add('oculto');
+  $('altDuplicado').classList.add('oculto');
+  $('altError').classList.add('oculto');
+  $('altInfo').textContent = '';
+  $('altSi').disabled = false;
+  $('altNo').disabled = false;
+}
+
+function altaMuestraError(txt){
+  $('altError').textContent = txt;
+  $('altError').classList.remove('oculto');
+  $('altInfo').textContent = '';
+  $('altSi').disabled = false;
+  $('altNo').disabled = false;
+}
+
+/* Devuelve una promesa que no se resuelve hasta que la paciente tiene número.
+   Si el médico cancela, revienta con '__cancelado' y la apertura se deshace. */
+function pideAlta(p){
+  return new Promise(function(listo, falla){
+    ALTA_ESPERA = { listo: listo, falla: falla };
+    ALTA_FORZAR = false;
+
+    var vieneDeCita = !!(p && p._cita);
+    $('altIntro').innerHTML = vieneDeCita
+      ? 'Esta paciente está en la agenda pero <b>no en la base</b>. Con estos datos ' +
+        'se le abre su número de expediente definitivo, el mismo que usan la ' +
+        'cotización, las fotos, los cobros y los laboratorios.'
+      : 'Esta paciente <b>no está en la base</b>. Con estos datos se le abre su ' +
+        'número de expediente definitivo, el mismo que usan la cotización, las ' +
+        'fotos, los cobros y los laboratorios.';
+
+    $('altNombre').value = String((p && p['Paciente']) || '').trim();
+    $('altTel').value    = soloDigitos(p && p['Teléfono']).slice(-10);
+    $('altCorreo').value = String((p && p['Correo']) || '').trim();
+    $('altNac').value    = fechaInput_(p && p['Fecha de nacimiento']);
+    $('altComo').value   = '';
+
+    $('altDuplicado').classList.add('oculto');
+    $('altError').classList.add('oculto');
+    if ($('altProv')) $('altProv').classList.add('oculto');
+    $('altInfo').textContent = '';
+    $('altSi').disabled = false;
+    $('altSi').textContent = 'Dar de alta y abrir';
+    $('altNo').disabled = false;
+    $('capaAlta').classList.remove('oculto');
+
+    setTimeout(function(){
+      var primero = !$('altNombre').value ? 'altNombre'
+                  : !$('altTel').value ? 'altTel'
+                  : !$('altCorreo').value ? 'altCorreo' : 'altComo';
+      try { $(primero).focus(); } catch(e){}
+    }, 80);
+  });
+}
+
+function altaLee(){
+  return {
+    nombre: String($('altNombre').value || '').trim().replace(/\s+/g, ' '),
+    tel:    soloDigitos($('altTel').value).slice(-10),
+    correo: String($('altCorreo').value || '').trim(),
+    nac:    String($('altNac').value || '').trim(),
+    como:   String($('altComo').value || '').trim()
+  };
+}
+
+function altaRevisa(d){
+  if (d.nombre.length < 4 || d.nombre.split(' ').length < 2)
+    return 'Escribe el nombre completo: nombres y apellidos.';
+  if (d.tel.length !== 10)
+    return 'El teléfono debe tener 10 dígitos.';
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.correo))
+    return 'El correo no se ve bien.';
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(d.nac))
+    return 'Falta la fecha de nacimiento.';
+  var anio = parseInt(d.nac.slice(0, 4), 10);
+  var hoy = new Date();
+  if (anio < 1900 || d.nac > hoyISO())
+    return 'La fecha de nacimiento no puede ser esa.';
+  if (!d.como)
+    return 'Falta cómo nos ha conocido.';
+  return '';
+}
+
+$('altSi').onclick = function(){
+  if (!ALTA_ESPERA) return;
+  var d = altaLee();
+  var mal = altaRevisa(d);
+  if (mal){ altaMuestraError(mal); return; }
+
+  $('altError').classList.add('oculto');
+  $('altDuplicado').classList.add('oculto');
+  $('altSi').disabled = true;
+  $('altNo').disabled = true;
+  $('altInfo').textContent = 'Dándola de alta…';
+
+  pide('altaPaciente', { alta: {
+      'Paciente': d.nombre,
+      'Teléfono': d.tel,
+      'Correo': d.correo,
+      'Fecha de nacimiento': d.nac,
+      'Cómo nos ha conocido': d.como,
+      'Estatus': 'Valorado',
+      'Procedimiento(s) de interés': (PACIENTE && PACIENTE['Procedimiento(s) de interés']) || '',
+      'Ciudad de donde nos visita': (PACIENTE && PACIENTE['Ciudad de donde nos visita']) || ''
+  }})
+  .then(function(r){
+    if (!r || !r.ok){
+      var falta = (r && r.faltan && r.faltan.length)
+        ? 'Faltan datos: ' + r.faltan.join(', ') + '.'
+        : ((r && r.error) || 'La base no la aceptó.');
+      throw new Error(falta);
+    }
+
+    /* El teléfono ya estaba. Si es de alguien con otro nombre, se pregunta:
+       amarrar este expediente a la paciente equivocada es el error que esta
+       pantalla existe para no volver a cometer. */
+    if (r.duplicado && !ALTA_FORZAR && !mismaPersona_(d.nombre, r.paciente || '')){
+      $('altDuplicadoTexto').innerHTML =
+        'Ese teléfono ya está registrado a nombre de <b>' + (r.paciente || '(sin nombre)') +
+        '</b> (expediente ' + (r.paciente_id || r.id) + ').<br><br>' +
+        'Si es la misma persona con otro nombre, el expediente se abre en esa ficha. ' +
+        'Si no, corrige el teléfono: si lo dejas, este expediente se va a guardar ' +
+        'en la paciente equivocada.';
+      $('altDuplicado').classList.remove('oculto');
+      $('altInfo').textContent = '';
+      $('altSi').disabled = true;
+      $('altNo').disabled = false;
+      return;
+    }
+
+    PACIENTE['Paciente'] = d.nombre;
+    PACIENTE['Teléfono'] = d.tel;
+    PACIENTE['Correo'] = d.correo;
+    PACIENTE['Fecha de nacimiento'] = d.nac;
+    PACIENTE['Cómo nos ha conocido'] = d.como;
+    PACIENTE['Paciente_ID'] = r.paciente_id;
+    $('titulo').textContent = d.nombre;
+
+    var f = ALTA_ESPERA; ALTA_ESPERA = null;
+    altaCierra();
+    if (f) f.listo(r.duplicado ? 'ya estaba en la base' : 'dada de alta al abrir');
+  })
+  .catch(function(e){
+    /* Si el alta no se pudo —se cayó la red, Google tropezó—, la consulta no
+       se detiene: se deja abrir un folio provisional, que es lo que había
+       antes, pero sólo como salida de emergencia y diciéndolo. */
+    altaMuestraError(e.message);
+    $('altSi').textContent = 'Reintentar';
+    if (!$('altProv')){
+      var b = document.createElement('button');
+      b.className = 's'; b.id = 'altProv';
+      b.textContent = 'Abrir provisional de todos modos';
+      b.onclick = function(){
+        var f = ALTA_ESPERA; ALTA_ESPERA = null;
+        altaCierra();
+        if (f) f.listo('no se pudo dar de alta: queda provisional');
+      };
+      $('altError').parentNode.insertBefore(b, $('altError').nextSibling);
+    }
+    $('altProv').classList.remove('oculto');
+  });
+};
+
+/* Dos nombres son la misma persona si comparten al menos dos palabras largas.
+   Es flojo a propósito: sólo sirve para NO molestar cuando el teléfono repetido
+   es de la misma señora escrita distinto. Si duda, pregunta. */
+function mismaPersona_(a, b){
+  function partes(s){
+    return String(s || '')
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase().replace(/[^a-z0-9 ]+/g, ' ')
+      .split(/\s+/).filter(function(w){ return w.length > 2; });
+  }
+  var A = partes(a), B = partes(b);
+  if (!A.length || !B.length) return false;
+  var juntas = 0;
+  A.forEach(function(w){ if (B.indexOf(w) >= 0) juntas++; });
+  return juntas >= 2;
+}
+
+$('altMisma').onclick = function(){
+  ALTA_FORZAR = true;
+  $('altDuplicado').classList.add('oculto');
+  $('altSi').disabled = false;
+  $('altSi').click();
+};
+
+$('altOtra').onclick = function(){
+  ALTA_FORZAR = false;
+  $('altDuplicado').classList.add('oculto');
+  $('altSi').disabled = false;
+  $('altTel').value = '';
+  $('altTel').focus();
+};
+
+$('altNo').onclick = function(){
+  var f = ALTA_ESPERA; ALTA_ESPERA = null;
+  altaCierra();
+  if (f) f.falla(new Error('__cancelado'));
+};
+
 $('fechaAgenda').addEventListener('change', cargaAgenda);
 $('bSalir').onclick = salir;
 
@@ -1949,6 +2282,13 @@ function abreExpediente(p){
 
   enriquece()
     .then(function(como){
+      /* Sin número de paciente no hay expediente que valga: se pide la ficha
+         y la apertura espera a que quede dada de alta. */
+      if (PACIENTE['Paciente_ID']) return como;
+      $('yaHechos').innerHTML = '<div class="vacio">Esperando sus datos para darla de alta…</div>';
+      return pideAlta(PACIENTE);
+    })
+    .then(function(como){
       COMO_SE_IDENTIFICO = como;
       FOLIO = folioDe(PACIENTE);
       return pide('expedienteLeer', { folio: FOLIO });
@@ -1960,6 +2300,7 @@ function abreExpediente(p){
       cargaLabs(PACIENTE);
     })
     .catch(function(e){
+      if (e && e.message === '__cancelado'){ vistaLista(); return; }
       $('yaHechos').innerHTML = '';
       var v = document.createElement('div'); v.className = 'vacio';
       v.textContent = 'No pude abrir el expediente: ' + e.message;
