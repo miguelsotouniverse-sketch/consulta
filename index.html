@@ -393,7 +393,18 @@ pre.tx{white-space:pre-wrap;font-family:var(--sans);font-size:13px;color:var(--g
   gap:6px;margin:4px 0 10px}
 #impresion .ejHoja .ej{border:.5pt solid #BDB5AD;padding:6px 7px;text-align:center;
   page-break-inside:avoid;break-inside:avoid}
-#impresion .ejHoja .dib svg{height:21mm;width:auto;max-width:100%;display:block;margin:0 auto 3px}
+#impresion .ejHoja .dib svg{height:25mm;width:auto;max-width:100%;display:block;margin:0 auto 3px}
+/* La fotografía ocupa todo el ancho de la tarjeta y va al ras: el gesto se
+   copia mejor viéndolo hecho. Los masajes y las maniobras con ayuda se
+   quedan con dibujo a propósito —ahí lo que importa es dónde va la mano, y
+   en una foto la mano tapa justo la zona que se quiere enseñar—, así que las
+   dos cosas conviven en la misma hilera y tienen que medir igual de alto. */
+#impresion .ejHoja .ej.conFoto{padding:0 0 7px;overflow:hidden}
+#impresion .ejHoja .fot{margin-bottom:5px;background:#EFEDEB}
+#impresion .ejHoja .fot img{display:block;width:100%;height:25mm;object-fit:cover;
+  object-position:center 50%}
+#impresion .ejHoja .ej.conFoto b,
+#impresion .ejHoja .ej.conFoto .tx{padding:0 7px}
 #impresion .ejHoja b{display:block;font-size:9.5pt;font-weight:600;margin-bottom:2px}
 #impresion .ejHoja .tx{font-size:9pt;line-height:1.4}
 #impresion .firmasHoja{margin-top:10px}
@@ -784,6 +795,48 @@ function pide(accion, datos, reintento){
       }
       return d;
     });
+}
+
+/* ============================================================
+   LAS FOTOGRAFÍAS DE LA GUÍA DE REHABILITACIÓN FACIAL
+
+   No viven en este repositorio: es público y las imágenes tienen licencia.
+   Viven en una carpeta de Drive del consultorio y las sirve el gateway con
+   la acción `imagenesGuia`, igual que los PDF de laboratorio. El catálogo
+   sólo guarda el nombre del archivo.
+
+   Se piden TODAS de un viaje y se guardan en memoria mientras dure la
+   sesión: son trece, y trece viajes al gateway antes de imprimir harían
+   esperar al médico con la paciente enfrente.
+
+   Si no llegan —se cayó la red, Google tropezó— la hoja se imprime con los
+   dibujos SVG que el catálogo siempre trae. Nunca se detiene una impresión
+   por una fotografía.
+   ============================================================ */
+var IMAGENES_GUIA = null;     // { nombre: 'data:image/jpeg;base64,…' }
+var FOTOS_EN_VUELO = null;    // la promesa, para no pedirlas dos veces
+
+function hojaUsaFotos(){
+  var bs = (typeof HOJA !== 'undefined' && HOJA && HOJA.bloques) || [];
+  for (var i = 0; i < bs.length; i++){
+    if (bs[i].t !== 'ejercicios') continue;
+    var x = bs[i].x || [];
+    for (var j = 0; j < x.length; j++) if (x[j].foto) return true;
+  }
+  return false;
+}
+
+function fotosListas(){
+  if (!hojaUsaFotos()) return Promise.resolve();
+  if (IMAGENES_GUIA) return Promise.resolve();
+  if (FOTOS_EN_VUELO) return FOTOS_EN_VUELO;
+  FOTOS_EN_VUELO = pide('imagenesGuia')
+    .then(function(r){ IMAGENES_GUIA = (r && r.imagenes) || {}; })
+    .catch(function(e){
+      console.warn('[guía] no llegaron las fotos; van los dibujos', e);
+      IMAGENES_GUIA = {};
+    });
+  return FOTOS_EN_VUELO;
 }
 
 /* ============================================================
@@ -5213,6 +5266,15 @@ function cierraPrevia(){
 
 $('bVer').onclick = function(){
   if (!TIPO){ selloGuarda('No hay documento abierto', 'malo'); return; }
+  if (hojaUsaFotos() && !IMAGENES_GUIA){
+    var b = $('bVer'), antes = b.textContent;
+    b.disabled = true; b.textContent = 'Trayendo las fotos…';
+    fotosListas().then(function(){
+      b.disabled = false; b.textContent = antes;
+      $('bVer').onclick();
+    });
+    return;
+  }
   armaImpresion();
   var imp = $('impresion');
   if (!imp.innerHTML.trim()){
@@ -5898,7 +5960,22 @@ function pintaHojaImpresa(raiz, el){
       (b.x || []).forEach(function(e){
         var tarj = el('div', 'ej');
         var d = String(e.dibujo || '');
-        if (/^<svg[\s>]/.test(d) && !/<script|on\w+\s*=|javascript:/i.test(d)){
+        /* La foto manda si llegó; si no, el dibujo. Nunca las dos. */
+        var fot = (e.foto && IMAGENES_GUIA) ? IMAGENES_GUIA[e.foto] : null;
+        if (fot && /^data:image\/(jpeg|png|webp);base64,/.test(fot)){
+          var caja = el('div', 'fot');
+          var img = document.createElement('img');
+          img.src = fot;
+          img.alt = e.titulo || '';
+          /* El recorte se centra donde está el gesto: en las cejas, arriba;
+             en la boca, abajo. Centrado a ciegas deja fuera justo lo que la
+             paciente tiene que imitar. */
+          var k = parseInt(e.foco, 10);
+          if (k >= 0 && k <= 100) img.style.objectPosition = 'center ' + k + '%';
+          caja.appendChild(img);
+          tarj.appendChild(caja);
+          tarj.classList.add('conFoto');
+        } else if (/^<svg[\s>]/.test(d) && !/<script|on\w+\s*=|javascript:/i.test(d)){
           var dib = el('div', 'dib');
           dib.innerHTML = d;
           tarj.appendChild(dib);
@@ -6162,7 +6239,7 @@ $('bImprimir').onclick = function(){
   }
   $('estado').textContent = 'Guardando antes de imprimir…';
   IMPRIMIENDO = true;
-  guarda(true).then(function(){
+  guarda(true).then(fotosListas).then(function(){
     IMPRIMIENDO = false;
     armaImpresion();
     $('estado').textContent = 'Listo para imprimir.';
