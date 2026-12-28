@@ -6661,6 +6661,22 @@
     },
     {
      "hoja": "general",
+     "nombre": "Solución isotónica de agua de mar en atomizador (Sterimar®), frasco de 100 mL.",
+     "indicacion": "Aplicar 2 atomizaciones en cada fosa nasal 4 veces al día, empezando el día siguiente de su cirugía y durante 3 semanas. Sirve para reblandecer las costras del interior de la nariz y que salgan solas. Atomice con la cabeza derecha, apoyando la punta del frasco en la entrada de la nariz sin introducirla.",
+     "cantidad": "1 frasco de 100 mL",
+     "duracion": "3 semanas",
+     "horario": {
+      "n": "Sterimar (nasal)",
+      "h": [
+       "08:00",
+       "12:00",
+       "16:00",
+       "20:00"
+      ]
+     }
+    },
+    {
+     "hoja": "general",
      "nombre": "Oximetazolina 0.05 % (0.5 mg/mL), solución para atomización nasal, frasco de 20 mL.",
      "indicacion": "Aplicar 1 atomización en cada fosa nasal SOLO si hay congestión importante. NUNCA por más de 4 días seguidos: usarla más tiempo produce congestión de rebote que empeora la nariz.",
      "cantidad": "1 frasco de 20 mL",
@@ -6991,7 +7007,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "e7e23f8b",
+   "version": "08d94e06",
    "momento": "post",
    "requiere": [
     "rinoplastia",
@@ -7166,6 +7182,22 @@
       "n": "Avamys (nasal)",
       "h": [
        "22:00"
+      ]
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Solución isotónica de agua de mar en atomizador (Sterimar®), frasco de 100 mL.",
+     "indicacion": "Aplicar 2 atomizaciones en cada fosa nasal 4 veces al día, empezando el día siguiente de su cirugía y durante 3 semanas. Sirve para reblandecer las costras del interior de la nariz y que salgan solas. Atomice con la cabeza derecha, apoyando la punta del frasco en la entrada de la nariz sin introducirla.",
+     "cantidad": "1 frasco de 100 mL",
+     "duracion": "3 semanas",
+     "horario": {
+      "n": "Sterimar (nasal)",
+      "h": [
+       "08:00",
+       "12:00",
+       "16:00",
+       "20:00"
       ]
      }
     },
@@ -7474,7 +7506,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "e74e5d86",
+   "version": "b6d5eef0",
    "momento": "post"
   },
   {
@@ -7641,6 +7673,22 @@
       "n": "Avamys (nasal)",
       "h": [
        "22:00"
+      ]
+     }
+    },
+    {
+     "hoja": "general",
+     "nombre": "Solución isotónica de agua de mar en atomizador (Sterimar®), frasco de 100 mL.",
+     "indicacion": "Aplicar 2 atomizaciones en cada fosa nasal 4 veces al día, empezando el día siguiente de su cirugía y durante 3 semanas. Sirve para reblandecer las costras del interior de la nariz y que salgan solas. Atomice con la cabeza derecha, apoyando la punta del frasco en la entrada de la nariz sin introducirla.",
+     "cantidad": "1 frasco de 100 mL",
+     "duracion": "3 semanas",
+     "horario": {
+      "n": "Sterimar (nasal)",
+      "h": [
+       "08:00",
+       "12:00",
+       "16:00",
+       "20:00"
       ]
      }
     },
@@ -8004,7 +8052,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "ba6f264c",
+   "version": "ed7633f4",
    "momento": "post",
    "requiere": [
     "lipoescultura",
@@ -9032,6 +9080,22 @@
     },
     {
      "hoja": "general",
+     "nombre": "Solución isotónica de agua de mar en atomizador (Sterimar®), frasco de 100 mL.",
+     "indicacion": "Aplicar 2 atomizaciones en cada fosa nasal 4 veces al día, empezando el día siguiente de su cirugía y durante 3 semanas. Sirve para reblandecer las costras del interior de la nariz y que salgan solas. Atomice con la cabeza derecha, apoyando la punta del frasco en la entrada de la nariz sin introducirla.",
+     "cantidad": "1 frasco de 100 mL",
+     "duracion": "3 semanas",
+     "horario": {
+      "n": "Sterimar (nasal)",
+      "h": [
+       "08:00",
+       "12:00",
+       "16:00",
+       "20:00"
+      ]
+     }
+    },
+    {
+     "hoja": "general",
      "nombre": "Oximetazolina 0.05 % (0.5 mg/mL), solución para atomización nasal, frasco de 20 mL.",
      "indicacion": "Aplicar 1 atomización en cada fosa nasal SOLO si hay congestión importante. NUNCA por más de 4 días seguidos: usarla más tiempo produce congestión de rebote que empeora la nariz.",
      "cantidad": "1 frasco de 20 mL",
@@ -9448,7 +9512,7 @@
     }
    ],
    "horaNota": "Si la paciente está dormida, no la despierten: que tome esa dosis al despertar y continúe el horario.",
-   "version": "0d6ce847",
+   "version": "6be5084c",
    "momento": "post",
    "requiere": [
     "deep plane",
@@ -12066,6 +12130,6 @@
   "22:00",
   "24:00"
  ],
- "version": "58000441ad427eeb",
- "generado": "2026-12-22"
+ "version": "da23d83002c8385d",
+ "generado": "2026-12-28"
 }

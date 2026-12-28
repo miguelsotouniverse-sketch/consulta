@@ -5929,6 +5929,7 @@
       "Baño: puede bañarse a partir de las 24–48 horas, con la cabeza fuera del chorro. Lave el cabello con la cabeza hacia atrás, como en la estética, para no mojar la férula.",
       "Cara: lávela con una toallita húmeda evitando la nariz; seque a toques.",
       "Orillas de las fosas nasales: retire las costras de la entrada con un hisopo humedecido en agua, solo en la parte visible, sin introducirlo.",
+      "Sterimar (agua de mar) para las costras de adentro: desde el día siguiente de su cirugía, aplique 2 atomizaciones en cada fosa nasal 4 veces al día durante 3 semanas, aun con la férula puesta. Reblandece las costras del interior para que salgan solas. Atomice con la cabeza derecha y apoye la punta del frasco en la entrada de la nariz, sin introducirla. No jale ni arranque las costras de adentro: con las atomizaciones se caen solas.",
       "Herida de la columela (si se le hizo): manténgala limpia y seca. No aplique cremas, pomadas, alcohol ni remedios caseros salvo indicación.",
       "Anteojos: no los apoye sobre la nariz durante 6 semanas. Use lentes de contacto o péguelos con cinta a la frente.",
       "Presión sobre la nariz: nada de cubrebocas apretados, antifaces para dormir ni cargar a niños o mascotas que puedan golpearle la cara.",
@@ -6162,7 +6163,7 @@
      ]
     }
    ],
-   "version": "f7eac59e",
+   "version": "9e731ca2",
    "preguntas": [
     {
      "id": "tubo",
@@ -7596,6 +7597,7 @@
       "Baño: puede bañarse a partir de las 24–48 horas, con la cabeza fuera del chorro. Lave el cabello con la cabeza hacia atrás, como en la estética, para no mojar la férula.",
       "Cara: lávela con una toallita húmeda evitando la nariz; seque a toques.",
       "Orillas de las fosas nasales: retire las costras de la entrada con un hisopo humedecido en agua, solo en la parte visible, sin introducirlo.",
+      "Sterimar (agua de mar) para las costras de adentro: desde el día siguiente de su cirugía, aplique 2 atomizaciones en cada fosa nasal 4 veces al día durante 3 semanas, aun con la férula puesta. Reblandece las costras del interior para que salgan solas. Atomice con la cabeza derecha y apoye la punta del frasco en la entrada de la nariz, sin introducirla. No jale ni arranque las costras de adentro: con las atomizaciones se caen solas.",
       "Herida de la columela (si se le hizo): manténgala limpia y seca. No aplique cremas, pomadas, alcohol ni remedios caseros salvo indicación.",
       "Presión sobre la nariz: nada de cubrebocas apretados, antifaces para dormir ni cargar a niños o mascotas que puedan golpearle la cara.",
       "Después de retirar la férula: toque la nariz con suavidad; no la masajee ni la apriete salvo indicación.",
@@ -7858,7 +7860,7 @@
      ]
     }
    ],
-   "version": "d366844f",
+   "version": "79ebc7af",
    "requiere": [
     "rinoplastia",
     "blefaro"
@@ -8012,6 +8014,7 @@
       "Férula y cintas: manténgalas secas. Si una orilla se despega, no la jale ni la vuelva a pegar; llámenos.",
       "Cara: lávela con una toallita húmeda evitando la nariz; seque a toques.",
       "Orillas de las fosas nasales: retire las costras de la entrada con un hisopo humedecido en agua, solo en la parte visible, sin introducirlo.",
+      "Sterimar (agua de mar) para las costras de adentro: desde el día siguiente de su cirugía, aplique 2 atomizaciones en cada fosa nasal 4 veces al día durante 3 semanas, aun con la férula puesta. Reblandece las costras del interior para que salgan solas. Atomice con la cabeza derecha y apoye la punta del frasco en la entrada de la nariz, sin introducirla. No jale ni arranque las costras de adentro: con las atomizaciones se caen solas.",
       "Herida de la columela (si se le hizo): manténgala limpia y seca. No aplique cremas, pomadas, alcohol ni remedios caseros salvo indicación.",
       "Anteojos: no los apoye sobre la nariz durante 6 semanas. Use lentes de contacto o péguelos con cinta a la frente.",
       "Presión sobre la nariz: nada de cubrebocas apretados, antifaces para dormir ni cargar a niños o mascotas que puedan golpearle la cara.",
@@ -8292,7 +8295,7 @@
      ]
     }
    ],
-   "version": "3bdacba8"
+   "version": "d5b181a3"
   },
   {
    "id": "facial_combinada",
@@ -8482,6 +8485,7 @@
      "x": [
       "Férula y cintas: manténgalas secas. Si una orilla se despega, no la jale ni la vuelva a pegar; llámenos.",
       "Orillas de las fosas nasales: retire las costras de la entrada con un hisopo humedecido en agua, solo en la parte visible, sin introducirlo.",
+      "Sterimar (agua de mar) para las costras de adentro: desde el día siguiente de su cirugía, aplique 2 atomizaciones en cada fosa nasal 4 veces al día durante 3 semanas, aun con la férula puesta. Reblandece las costras del interior para que salgan solas. Atomice con la cabeza derecha y apoye la punta del frasco en la entrada de la nariz, sin introducirla. No jale ni arranque las costras de adentro: con las atomizaciones se caen solas.",
       "Herida de la columela (si se le hizo): manténgala limpia y seca. No aplique cremas, pomadas, alcohol ni remedios caseros salvo indicación.",
       "Presión sobre la nariz: nada de cubrebocas apretados, antifaces para dormir ni cargar a niños o mascotas que puedan golpearle la cara.",
       "Sol: la piel de la nariz se mancha con facilidad. Use gorra y protector FPS 50 durante 6 meses.",
@@ -8906,7 +8910,7 @@
      ]
     }
    ],
-   "version": "df1df1d3",
+   "version": "0127a413",
    "preguntas": [
     {
      "id": "tubo",
@@ -13739,8 +13743,8 @@
    "version": "3cf82aa8"
   }
  ],
- "version": "da41994c3de50079",
- "generado": "2026-12-24",
+ "version": "075bf4f62ae2a35f",
+ "generado": "2026-12-28",
  "contacto": {
   "whatsapp_seguimiento": "55 7215 5958"
  }
